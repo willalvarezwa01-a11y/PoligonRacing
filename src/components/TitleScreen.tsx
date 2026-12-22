@@ -1,4 +1,4 @@
-import { Car, Flag, Gauge, Maximize2, Minimize2, Play, Trophy } from 'lucide-react';
+import { Car, Flag, Gauge, Maximize2, Minimize2, Play, RefreshCw, Trophy } from 'lucide-react';
 import { CarDef, CarTuning } from '../game/racingTypes';
 import { PWAInstallButton } from './PWAInstallButton';
 import { Showroom3DCanvas } from './Showroom3DCanvas';
@@ -13,7 +13,9 @@ interface TitleScreenProps {
   totalCars: number;
   totalTracks: number;
   isFullscreen: boolean;
+  hasUpdate: boolean;
   onToggleFullscreen: () => void;
+  onOpenUpdates: () => void;
   onEnterGarage: () => void;
   onQuickRace: () => void;
 }
@@ -28,7 +30,9 @@ export function TitleScreen({
   totalCars,
   totalTracks,
   isFullscreen,
+  hasUpdate,
   onToggleFullscreen,
+  onOpenUpdates,
   onEnterGarage,
   onQuickRace,
 }: TitleScreenProps) {
@@ -65,6 +69,25 @@ export function TitleScreen({
             </span>
             <span className="text-white/25" aria-hidden="true">·</span>
             <span className="text-[#f59e0b] font-bold">${credits.toLocaleString('es-MX')}</span>
+            <button
+              type="button"
+              onClick={onOpenUpdates}
+              title={hasUpdate ? 'Nueva actualización disponible' : 'Buscar actualizaciones'}
+              aria-label="Actualizaciones"
+              className={`relative flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-sans font-semibold cursor-pointer ${
+                hasUpdate
+                  ? 'bg-[#f59e0b]/20 hover:bg-[#f59e0b]/30 border-[#f59e0b]/60 text-[#fde68a]'
+                  : 'bg-[#16202a] hover:bg-[#1e2c3a] border-white/10 text-[#eef2f5]'
+              }`}
+            >
+              <RefreshCw className="w-3.5 h-3.5 text-[#f59e0b]" />
+              <span className="hidden sm:inline">
+                {hasUpdate ? 'Actualizar' : 'Versión'}
+              </span>
+              {hasUpdate && (
+                <span className="w-2 h-2 rounded-full bg-[#f59e0b] animate-pulse" aria-hidden="true" />
+              )}
+            </button>
             <button
               type="button"
               onClick={onToggleFullscreen}

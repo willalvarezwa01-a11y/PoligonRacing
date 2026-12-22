@@ -1,12 +1,12 @@
 {
-	"appId": "com.gtm.grandtheftmadera",
-	"appName": "GT Madera",
+	"appId": "com.poligonracing.app",
+	"appName": "Poligon Racing",
 	"webDir": "dist",
 	"server": {
 		"androidScheme": "https"
 	},
 	"android": {
-		"backgroundColor": "#0b1014",
-		"allowMixedContent": true
+		"backgroundColor": "#090d11",
+		"allowMixedContent": false
 	}
 }

@@ -2,24 +2,65 @@ name: Build Android APK
 
 on:
   push:
+    branches:
+      - main
+      - master
+    tags:
+      - 'v*'
   workflow_dispatch:
     inputs:
       release_tag:
-        description: 'Etiqueta del Release (ej. v1.4.1) para publicar el APK'
+        description: 'Etiqueta del Release (ej. v1.0.1) para publicar y activar auto-actualización'
         required: false
         type: string
+      publish_release:
+        description: 'Publicar como GitHub Release (permite actualizar desde la app)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
 
 jobs:
   build-apk:
-    name: Build GT Madera APK
+    name: Build Poligon Racing APK
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Compute app version
+        id: version
+        env:
+          TAG_INPUT: ${{ inputs.release_tag }}
+          REF_NAME: ${{ github.ref_name }}
+          REF: ${{ github.ref }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          if [ -n "$TAG_INPUT" ]; then
+            RAW_TAG="$TAG_INPUT"
+          elif [[ "$REF" == refs/tags/v* ]]; then
+            RAW_TAG="$REF_NAME"
+          else
+            PKG_VER="$(node -p "require('./package.json').version")"
+            RAW_TAG="v${PKG_VER}"
+          fi
+          CLEAN_VER="${RAW_TAG#v}"
+          if [[ "$CLEAN_VER" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+) ]]; then
+            MAJ="${BASH_REMATCH[1]}"
+            MIN="${BASH_REMATCH[2]}"
+            PAT="${BASH_REMATCH[3]}"
+            CODE=$((MAJ * 10000 + MIN * 100 + PAT))
+          else
+            CODE="$RUN_NUMBER"
+          fi
+          if [ "$CODE" -lt 1 ]; then CODE=1; fi
+          echo "tag=${RAW_TAG}" >> "$GITHUB_OUTPUT"
+          echo "name=${CLEAN_VER}" >> "$GITHUB_OUTPUT"
+          echo "code=${CODE}" >> "$GITHUB_OUTPUT"
+          echo "Building Poligon Racing ${CLEAN_VER} (versionCode ${CODE})"
 
       - name: Setup Node.js 22
         uses: actions/setup-node@v4
@@ -49,10 +90,47 @@ jobs:
       - name: Setup Gradle cache
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Cache debug keystore for compatible in-app updates
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: poligon-racing-debug-keystore-v1
+
+      - name: Ensure persistent debug keystore exists
+        run: |
+          mkdir -p ~/.android
+          if [ ! -f ~/.android/debug.keystore ]; then
+            keytool -genkey -v \
+              -keystore ~/.android/debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Poligon Racing,O=Poligon Racing,C=MX"
+          fi
+
+      - name: Decode optional release keystore
+        id: signing
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+            echo "has_release_key=true" >> "$GITHUB_OUTPUT"
+            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+          else
+            echo "has_release_key=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
       - name: Build web bundle
+        env:
+          VITE_GITHUB_REPO: ${{ github.repository }}
+          VITE_APP_VERSION: ${{ steps.version.outputs.name }}
         run: npm run build
 
       - name: Sync Capacitor Android project
@@ -61,33 +139,38 @@ jobs:
       - name: Grant gradlew execute permission
         run: chmod +x android/gradlew
 
-      - name: Build Android Debug APK
+      - name: Build Android APK
         working-directory: android
-        run: ./gradlew assembleDebug --no-daemon
+        env:
+          APP_VERSION_NAME: ${{ steps.version.outputs.name }}
+          APP_VERSION_CODE: ${{ steps.version.outputs.code }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ "${{ steps.signing.outputs.has_release_key }}" = "true" ]; then
+            ./gradlew assembleRelease --no-daemon
+            cp app/build/outputs/apk/release/app-release.apk ../Poligon-Racing.apk
+          else
+            ./gradlew assembleDebug --no-daemon
+            cp app/build/outputs/apk/debug/app-debug.apk ../Poligon-Racing.apk
+          fi
 
-      - name: Prepare APK artifact
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk GT-Madera.apk
-
-      - name: Upload GT-Madera.apk
+      - name: Upload Poligon-Racing.apk artifact
         uses: actions/upload-artifact@v4
         with:
-          name: GT-Madera-APK
-          path: GT-Madera.apk
+          name: Poligon-Racing-APK
+          path: Poligon-Racing.apk
           if-no-files-found: error
 
       - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != '' || inputs.publish_release == true
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG_INPUT: ${{ inputs.release_tag }}
+          TAG: ${{ steps.version.outputs.tag }}
         run: |
-          if [ -n "$TAG_INPUT" ]; then
-            TAG="$TAG_INPUT"
-          else
-            TAG="${GITHUB_REF_NAME}"
-          fi
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" GT-Madera.apk --clobber
+            gh release upload "$TAG" Poligon-Racing.apk --clobber
           else
-            gh release create "$TAG" GT-Madera.apk --title "GT Madera $TAG" --generate-notes
+            gh release create "$TAG" Poligon-Racing.apk --title "Poligon Racing $TAG" --generate-notes
           fi

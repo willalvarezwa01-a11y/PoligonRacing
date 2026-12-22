@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
+import { AppUpdateModal } from './components/AppUpdateModal';
 import { GarageScreen } from './components/GarageScreen';
 import { HudLayoutModal } from './components/HudLayoutModal';
 import { OfflineIndicator } from './components/OfflineIndicator';
@@ -8,6 +9,11 @@ import { PitStopModal } from './components/PitStopModal';
 import { RaceFinishModal } from './components/RaceFinishModal';
 import { RaceHud } from './components/RaceHud';
 import { TitleScreen } from './components/TitleScreen';
+import {
+  checkForAppUpdate,
+  getActiveGithubRepo,
+  UpdateReleaseInfo,
+} from './game/appUpdater';
 import { RacingAudio } from './game/racingAudio';
 import {
   DEFAULT_CAR_TUNING,
@@ -39,6 +45,8 @@ export default function App() {
   const [isTouchDevice, setIsTouchDevice] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [radioLabel, setRadioLabel] = useState('Radio Apagada');
+  const [updateModalOpen, setUpdateModalOpen] = useState(false);
+  const [availableUpdate, setAvailableUpdate] = useState<UpdateReleaseInfo | null>(null);
   const [finishInfo, setFinishInfo] = useState<{
     prizeEarned: number;
     isNewRecord: boolean;
@@ -61,6 +69,26 @@ export default function App() {
     };
     document.addEventListener('fullscreenchange', onFsChange);
     return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
+
+  // Silent startup check for newer GitHub APK release (never interrupts offline play)
+  useEffect(() => {
+    const repo = getActiveGithubRepo();
+    if (!repo || (typeof navigator !== 'undefined' && !navigator.onLine)) return;
+    let cancelled = false;
+    const timer = window.setTimeout(() => {
+      checkForAppUpdate(repo)
+        .then((info) => {
+          if (!cancelled && info.hasUpdate) {
+            setAvailableUpdate(info);
+          }
+        })
+        .catch(() => undefined);
+    }, 1800);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
   }, []);
 
   const toggleFullscreen = useCallback(async () => {
@@ -377,7 +405,9 @@ export default function App() {
           totalCars={allCars.length}
           totalTracks={RACING_TRACKS.length}
           isFullscreen={isFullscreen}
+          hasUpdate={Boolean(availableUpdate)}
           onToggleFullscreen={toggleFullscreen}
+          onOpenUpdates={() => setUpdateModalOpen(true)}
           onEnterGarage={() => setScreen('garage')}
           onQuickRace={handleQuickRace}
         />
@@ -481,6 +511,7 @@ export default function App() {
               sfxEnabled={save.sfxEnabled}
               showTouchControls={showTouchControls}
               isFullscreen={isFullscreen}
+              hasUpdate={Boolean(availableUpdate)}
               onResume={() => {
                 setPaused(false);
                 engineRef.current?.setPaused(false);
@@ -501,6 +532,7 @@ export default function App() {
                 setEditingRaceLayout(true);
                 engineRef.current?.setPaused(true);
               }}
+              onOpenUpdates={() => setUpdateModalOpen(true)}
               onExitToGarage={() => {
                 commitOdometer();
                 setPaused(false);
@@ -549,6 +581,14 @@ export default function App() {
             </div>
           )}
         </>
+      )}
+
+      {updateModalOpen && (
+        <AppUpdateModal
+          initialRelease={availableUpdate}
+          onReleaseFound={setAvailableUpdate}
+          onClose={() => setUpdateModalOpen(false)}
+        />
       )}
 
       <OfflineIndicator />

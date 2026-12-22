@@ -5,6 +5,7 @@ import {
   Maximize2,
   Minimize2,
   Play,
+  RefreshCw,
   RotateCcw,
   SlidersHorizontal,
   Volume2,
@@ -19,6 +20,7 @@ interface PauseModalProps {
   sfxEnabled: boolean;
   showTouchControls: boolean;
   isFullscreen: boolean;
+  hasUpdate: boolean;
   onResume: () => void;
   onRestart: () => void;
   onToggleTrans: () => void;
@@ -26,6 +28,7 @@ interface PauseModalProps {
   onToggleTouch: () => void;
   onToggleFullscreen: () => void;
   onOpenLayoutEditor: () => void;
+  onOpenUpdates: () => void;
   onExitToGarage: () => void;
 }
 
@@ -36,6 +39,7 @@ export function PauseModal({
   sfxEnabled,
   showTouchControls,
   isFullscreen,
+  hasUpdate,
   onResume,
   onRestart,
   onToggleTrans,
@@ -43,6 +47,7 @@ export function PauseModal({
   onToggleTouch,
   onToggleFullscreen,
   onOpenLayoutEditor,
+  onOpenUpdates,
   onExitToGarage,
 }: PauseModalProps) {
   return (
@@ -131,6 +136,19 @@ export function PauseModal({
           >
             <SlidersHorizontal className="w-4 h-4" />
             Modificar Layout de la Interfaz
+          </button>
+
+          <button
+            type="button"
+            onClick={onOpenUpdates}
+            className={`w-full flex items-center justify-center gap-2 py-2.5 rounded-lg border text-xs font-bold cursor-pointer ${
+              hasUpdate
+                ? 'bg-[#f59e0b]/20 hover:bg-[#f59e0b]/30 border-[#f59e0b]/60 text-[#fde68a]'
+                : 'bg-[#16202a] hover:bg-[#1e2c3a] border-white/10 text-[#eef2f5]'
+            }`}
+          >
+            <RefreshCw className="w-4 h-4 text-[#f59e0b]" />
+            {hasUpdate ? 'Actualización disponible · Descargar' : 'Buscar actualización (GitHub)'}
           </button>
 
           <button

@@ -4,6 +4,7 @@ import { AppUpdateModal } from './components/AppUpdateModal';
 import { GarageScreen } from './components/GarageScreen';
 import { HudLayoutModal } from './components/HudLayoutModal';
 import { OfflineIndicator } from './components/OfflineIndicator';
+import { OnlineModal, OnlineModalTab } from './components/OnlineModal';
 import { PauseModal } from './components/PauseModal';
 import { PitStopModal } from './components/PitStopModal';
 import { RaceFinishModal } from './components/RaceFinishModal';
@@ -14,6 +15,12 @@ import {
   getActiveGithubRepo,
   UpdateReleaseInfo,
 } from './game/appUpdater';
+import {
+  ConnectionStatus,
+  loadSavedNickname,
+  MultiplayerClient,
+  saveNickname,
+} from './game/multiplayerClient';
 import { RacingAudio } from './game/racingAudio';
 import {
   DEFAULT_CAR_TUNING,
@@ -26,6 +33,9 @@ import { RacingEngine3D } from './game/racingEngine3d';
 import {
   CareerSave,
   HudLayout,
+  OnlineRoomSettings,
+  OnlineRoomState,
+  OnlineRoomSummary,
   RaceHudSnapshot,
   RaceSetup,
 } from './game/racingTypes';
@@ -52,14 +62,29 @@ export default function App() {
     isNewRecord: boolean;
   } | null>(null);
 
+  // Online multiplayer state
+  const [onlineOpen, setOnlineOpen] = useState(false);
+  const [onlineInitialTab, setOnlineInitialTab] = useState<OnlineModalTab>('rooms');
+  const [onlineStatus, setOnlineStatus] = useState<ConnectionStatus>('idle');
+  const [onlineError, setOnlineError] = useState<string | null>(null);
+  const [onlineNotice, setOnlineNotice] = useState<string | null>(null);
+  const [onlinePlayerId, setOnlinePlayerId] = useState<string | null>(null);
+  const [onlineRooms, setOnlineRooms] = useState<OnlineRoomSummary[]>([]);
+  const [onlineRoom, setOnlineRoom] = useState<OnlineRoomState | null>(null);
+  const [nickname, setNickname] = useState<string>(() => loadSavedNickname());
+
   const raceMountRef = useRef<HTMLDivElement | null>(null);
   const engineRef = useRef<RacingEngine3D | null>(null);
   const audioRef = useRef<RacingAudio | null>(null);
+  const mpRef = useRef<MultiplayerClient | null>(null);
   const rewardClaimedRef = useRef(false);
   const committedTripKmRef = useRef(0);
 
   if (!audioRef.current) {
     audioRef.current = new RacingAudio();
+  }
+  if (!mpRef.current) {
+    mpRef.current = new MultiplayerClient();
   }
 
   useEffect(() => {
@@ -218,6 +243,122 @@ export default function App() {
     });
   }, [allCars, save, startRace]);
 
+  // Refs so WebSocket callbacks always read latest car/tuning/startRace without reconnecting
+  const latestCarRef = useRef(selectedCar);
+  const latestColorRef = useRef(selectedColor);
+  const latestTuningRef = useRef(selectedTuning);
+  const latestSaveRef = useRef(save);
+  const latestNicknameRef = useRef(nickname);
+  const latestStartRaceRef = useRef(startRace);
+  latestCarRef.current = selectedCar;
+  latestColorRef.current = selectedColor;
+  latestTuningRef.current = selectedTuning;
+  latestSaveRef.current = save;
+  latestNicknameRef.current = nickname;
+  latestStartRaceRef.current = startRace;
+
+  // Bind MultiplayerClient WebSocket events once
+  useEffect(() => {
+    const client = mpRef.current;
+    if (!client) return;
+
+    client.setEvents({
+      onStatus: (st) => setOnlineStatus(st),
+      onWelcome: (pid, rooms) => {
+        if (pid) setOnlinePlayerId(pid);
+        setOnlineRooms(rooms);
+      },
+      onRoomsList: (rooms) => setOnlineRooms(rooms),
+      onRoomJoined: (pid, room) => {
+        if (pid) setOnlinePlayerId(pid);
+        setOnlineRoom(room);
+        setOnlineError(null);
+      },
+      onRoomLeft: () => {
+        setOnlineRoom(null);
+        setOnlineNotice(null);
+      },
+      onRoomState: (room, notice) => {
+        setOnlineRoom(room);
+        if (notice) setOnlineNotice(notice);
+      },
+      onReturnedLobby: (room) => {
+        setOnlineRoom(room);
+        setOnlineNotice('De vuelta en la sala de espera.');
+        setPaused(false);
+        setEditingRaceLayout(false);
+        setOnlineInitialTab('lobby');
+        setOnlineOpen(true);
+        setScreen('garage');
+      },
+      onRaceStart: ({ room, grid, matchId }) => {
+        const car = latestCarRef.current;
+        const color = latestColorRef.current;
+        const tuning = latestTuningRef.current;
+        const curSave = latestSaveRef.current;
+        const myId = client.getPlayerId() ?? '';
+        const trans = curSave.preferredTransByCar[car.id] ?? car.defaultTrans;
+
+        setOnlineRoom(room);
+        setOnlineError(null);
+        setOnlineOpen(false);
+        latestStartRaceRef.current({
+          carId: car.id,
+          carDef: car,
+          carColor: color,
+          tuning,
+          trans,
+          trackId: room.settings.trackId,
+          mode: room.settings.mode,
+          timeOfDay: room.settings.timeOfDay,
+          weather: room.settings.weather,
+          initialOdometerKm: curSave.odometerKmByCar[car.id] ?? 0,
+          online: {
+            roomCode: room.code,
+            matchId,
+            playerId: myId,
+            playerName: latestNicknameRef.current,
+            grid,
+            fillWithAi: room.settings.fillWithAi,
+          },
+        });
+      },
+      onRemoteTelemetry: (telemetry) => {
+        engineRef.current?.applyRemoteState(telemetry);
+      },
+      onPlayerLeft: (pid, name) => {
+        engineRef.current?.removeRemotePlayer(pid);
+        setOnlineNotice(`${name} abandonó la carrera.`);
+      },
+      onRaceResults: (room, finishedPlayer) => {
+        setOnlineRoom(room);
+        if (finishedPlayer && finishedPlayer.playerId !== client.getPlayerId()) {
+          engineRef.current?.markRemoteFinished(
+            finishedPlayer.playerId,
+            finishedPlayer.finishTimeMs,
+            finishedPlayer.bestLapMs
+          );
+        }
+      },
+      onError: (msg) => setOnlineError(msg),
+    });
+
+    return () => {
+      client.disconnect();
+    };
+  }, []);
+
+  // Sync car/color/nickname updates while waiting in an online lobby
+  useEffect(() => {
+    if (!onlineRoom || onlineRoom.phase !== 'lobby') return;
+    mpRef.current?.updatePlayer({
+      name: nickname,
+      carId: selectedCar.id,
+      carName: selectedCar.name,
+      color: selectedColor,
+    });
+  }, [nickname, selectedCar.id, selectedCar.name, selectedColor, onlineRoom?.code, onlineRoom?.phase]);
+
   // Mount and run 3D Race Engine when in 'race' screen
   useEffect(() => {
     if (screen !== 'race' || !raceSetup) return;
@@ -230,7 +371,12 @@ export default function App() {
       raceSetup,
       audio,
       (snap) => setHud(snap),
-      () => setContextLost(true)
+      () => setContextLost(true),
+      raceSetup.online
+        ? (finishTimeMs, bestLapMs) => {
+            mpRef.current?.sendFinish(finishTimeMs, bestLapMs);
+          }
+        : undefined
     );
     engineRef.current = engine;
 
@@ -240,6 +386,17 @@ export default function App() {
       setHud(null);
     };
   }, [screen, raceSetup, raceSessionKey]);
+
+  // Stream local telemetry at ~15 Hz during active online races
+  useEffect(() => {
+    if (screen !== 'race' || !raceSetup?.online) return;
+    const id = window.setInterval(() => {
+      const engine = engineRef.current;
+      if (!engine) return;
+      mpRef.current?.sendTelemetry(engine.getLocalTelemetry());
+    }, 66);
+    return () => window.clearInterval(id);
+  }, [screen, raceSetup]);
 
   // Award credits & save best lap when race finishes
   useEffect(() => {
@@ -382,6 +539,73 @@ export default function App() {
     startRace({ ...raceSetup, trackId: nextTrack.id });
   };
 
+  const handleOpenOnline = useCallback((tab: OnlineModalTab = 'rooms') => {
+    setOnlineInitialTab(onlineRoom && tab === 'rooms' ? 'lobby' : tab);
+    setOnlineError(null);
+    setOnlineOpen(true);
+    mpRef.current?.connect();
+    mpRef.current?.requestRooms();
+  }, [onlineRoom]);
+
+  const handleChangeNickname = useCallback((name: string) => {
+    const clean = name.slice(0, 20);
+    setNickname(clean);
+    saveNickname(clean);
+  }, []);
+
+  const getPlayerIdentity = useCallback(() => ({
+    name: nickname.trim() || 'Piloto',
+    carId: selectedCar.id,
+    carName: selectedCar.name,
+    color: selectedColor,
+  }), [nickname, selectedCar.id, selectedCar.name, selectedColor]);
+
+  const handleCreateOnlineRoom = useCallback((settings: OnlineRoomSettings) => {
+    setOnlineError(null);
+    mpRef.current?.createRoom(getPlayerIdentity(), settings);
+  }, [getPlayerIdentity]);
+
+  const handleQuickOnlineJoin = useCallback((settings: OnlineRoomSettings) => {
+    setOnlineError(null);
+    mpRef.current?.quickJoin(getPlayerIdentity(), settings);
+  }, [getPlayerIdentity]);
+
+  const handleJoinOnlineRoom = useCallback((code: string) => {
+    setOnlineError(null);
+    mpRef.current?.joinRoom(code, getPlayerIdentity());
+  }, [getPlayerIdentity]);
+
+  const handleLeaveOnlineRoom = useCallback(() => {
+    mpRef.current?.leaveRoom();
+    setOnlineRoom(null);
+    setOnlineNotice(null);
+  }, []);
+
+  const handleExitRaceToGarage = useCallback(() => {
+    commitOdometer();
+    if (raceSetup?.online) {
+      mpRef.current?.leaveRoom();
+      setOnlineRoom(null);
+    }
+    setPaused(false);
+    setEditingRaceLayout(false);
+    setScreen('garage');
+  }, [commitOdometer, raceSetup?.online]);
+
+  const handleReturnOnlineToLobby = useCallback(() => {
+    commitOdometer();
+    const isHost = Boolean(onlineRoom && onlinePlayerId && onlineRoom.hostId === onlinePlayerId);
+    if (isHost) {
+      mpRef.current?.resetLobby();
+    } else {
+      setOnlineInitialTab('lobby');
+      setOnlineOpen(true);
+      setPaused(false);
+      setEditingRaceLayout(false);
+      setScreen('garage');
+    }
+  }, [commitOdometer, onlineRoom, onlinePlayerId]);
+
   const activeRaceCar = raceSetup
     ? raceSetup.carDef ??
       allCars.find((c) => c.id === raceSetup.carId) ??
@@ -391,6 +615,11 @@ export default function App() {
   const activeRaceTrack = raceSetup
     ? RACING_TRACKS.find((t) => t.id === raceSetup.trackId) ?? RACING_TRACKS[0]
     : RACING_TRACKS[0];
+
+  const isOnlineRace = Boolean(raceSetup?.online);
+  const isOnlineHost = Boolean(
+    onlineRoom && onlinePlayerId && onlineRoom.hostId === onlinePlayerId
+  );
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#090d11]">
@@ -410,6 +639,7 @@ export default function App() {
           onOpenUpdates={() => setUpdateModalOpen(true)}
           onEnterGarage={() => setScreen('garage')}
           onQuickRace={handleQuickRace}
+          onOpenOnline={() => handleOpenOnline('rooms')}
         />
       )}
 
@@ -420,6 +650,7 @@ export default function App() {
             isFullscreen={isFullscreen}
             onToggleFullscreen={toggleFullscreen}
             onOpenLayoutEditor={() => setGarageLayoutOpen(true)}
+            onOpenOnline={() => handleOpenOnline('rooms')}
             onUpdateSave={updateSave}
             onBack={() => setScreen('title')}
             onStartRace={(opts) =>
@@ -533,12 +764,7 @@ export default function App() {
                 engineRef.current?.setPaused(true);
               }}
               onOpenUpdates={() => setUpdateModalOpen(true)}
-              onExitToGarage={() => {
-                commitOdometer();
-                setPaused(false);
-                setEditingRaceLayout(false);
-                setScreen('garage');
-              }}
+              onExitToGarage={handleExitRaceToGarage}
             />
           )}
 
@@ -552,13 +778,17 @@ export default function App() {
               isNewRecord={finishInfo.isNewRecord}
               prizeEarned={finishInfo.prizeEarned}
               standings={hud.standings}
+              isOnline={isOnlineRace}
+              isHost={isOnlineHost}
+              localPlayerId={onlinePlayerId}
+              onlineResults={isOnlineRace ? onlineRoom?.results : undefined}
+              onReturnToLobby={isOnlineRace ? handleReturnOnlineToLobby : undefined}
+              onOpenLeaderboard={
+                isOnlineRace ? () => handleOpenOnline('leaderboard') : undefined
+              }
               onRetry={() => startRace(raceSetup)}
               onNextTrack={handleNextTrack}
-              onBackToGarage={() => {
-                commitOdometer();
-                setEditingRaceLayout(false);
-                setScreen('garage');
-              }}
+              onBackToGarage={handleExitRaceToGarage}
             />
           )}
 
@@ -588,6 +818,34 @@ export default function App() {
           initialRelease={availableUpdate}
           onReleaseFound={setAvailableUpdate}
           onClose={() => setUpdateModalOpen(false)}
+        />
+      )}
+
+      {onlineOpen && (
+        <OnlineModal
+          initialTab={onlineInitialTab}
+          status={onlineStatus}
+          error={onlineError}
+          notice={onlineNotice}
+          playerId={onlinePlayerId}
+          nickname={nickname}
+          selectedCar={selectedCar}
+          selectedColor={selectedColor}
+          selectedTrackId={save.selectedTrackId}
+          rooms={onlineRooms}
+          room={onlineRoom}
+          onChangeNickname={handleChangeNickname}
+          onClearError={() => setOnlineError(null)}
+          onReconnect={() => mpRef.current?.reconnectNow()}
+          onRefreshRooms={() => mpRef.current?.requestRooms()}
+          onCreateRoom={handleCreateOnlineRoom}
+          onQuickJoin={handleQuickOnlineJoin}
+          onJoinRoom={handleJoinOnlineRoom}
+          onLeaveRoom={handleLeaveOnlineRoom}
+          onToggleReady={(ready) => mpRef.current?.setReady(ready)}
+          onUpdateSettings={(settings) => mpRef.current?.updateSettings(settings)}
+          onStartRace={() => mpRef.current?.startRace()}
+          onClose={() => setOnlineOpen(false)}
         />
       )}
 

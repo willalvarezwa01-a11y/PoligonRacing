@@ -24,6 +24,7 @@ import {
   Trash2,
   Trophy,
   Unlock,
+  Users,
   Volume2,
   VolumeX,
   Wrench,
@@ -76,6 +77,7 @@ interface GarageScreenProps {
   isFullscreen: boolean;
   onToggleFullscreen: () => void;
   onOpenLayoutEditor: () => void;
+  onOpenOnline: () => void;
   onUpdateSave: (updater: (prev: CareerSave) => CareerSave) => void;
   onBack: () => void;
   onStartRace: (opts: {
@@ -131,6 +133,7 @@ export function GarageScreen({
   isFullscreen,
   onToggleFullscreen,
   onOpenLayoutEditor,
+  onOpenOnline,
   onUpdateSave,
   onBack,
   onStartRace,
@@ -457,22 +460,32 @@ export function GarageScreen({
   return (
     <div className="w-full h-full flex flex-col bg-[#090d11] text-[#eef2f5] overflow-hidden">
       {/* Header Bar */}
-      <header className="flex items-center justify-between gap-2 px-3 sm:px-5 py-2.5 border-b border-white/10 bg-[#0d131a] shrink-0 overflow-x-auto racing-scroll">
-        <div className="flex items-center gap-2.5 shrink-0">
+      <header className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 safe-x safe-top pb-2 border-b border-white/10 bg-[#0d131a] shrink-0">
+        <div className="flex items-center gap-2 min-w-0">
           <button
             type="button"
             onClick={onBack}
-            className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-xs font-semibold cursor-pointer whitespace-nowrap"
+            className="flex items-center gap-1 px-2 py-1.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-xs font-semibold cursor-pointer whitespace-nowrap shrink-0"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            Inicio
+            <span className="hidden sm:inline">Inicio</span>
           </button>
-          <span className="font-display text-lg sm:text-2xl font-extrabold tracking-tight uppercase whitespace-nowrap">
+          <span className="font-display text-base sm:text-2xl font-extrabold tracking-tight uppercase truncate">
             Garaje y Tienda
           </span>
         </div>
 
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={onOpenOnline}
+            title="Jugar online con otras personas y ver marcadores"
+            className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#0b2a3c] hover:bg-[#113d57] border border-[#38bdf8]/60 text-xs font-extrabold text-[#e0f2fe] cursor-pointer whitespace-nowrap"
+          >
+            <Users className="w-3.5 h-3.5 text-[#38bdf8]" />
+            <span className="hidden sm:inline">Online</span>
+          </button>
+
           <button
             type="button"
             onClick={onOpenLayoutEditor}
@@ -542,9 +555,9 @@ export function GarageScreen({
       {/* Main Content Split: column on phone portrait, side-by-side on desktop AND landscape phones */}
       <div className="flex-1 min-h-0 flex flex-col lg:flex-row [@media(max-height:540px)_and_(min-width:540px)]:flex-row overflow-hidden">
         {/* Left: 3D Showroom + Selected Car Details & Transmission Config */}
-        <section className="lg:w-[44%] [@media(max-height:540px)_and_(min-width:540px)]:w-[42%] flex flex-col border-b lg:border-b-0 lg:border-r [@media(max-height:540px)_and_(min-width:540px)]:border-b-0 [@media(max-height:540px)_and_(min-width:540px)]:border-r border-white/10 shrink-0 lg:shrink bg-[#090d11] max-h-[44dvh] lg:max-h-none [@media(max-height:540px)_and_(min-width:540px)]:max-h-none overflow-y-auto racing-scroll">
+        <section className="lg:w-[44%] [@media(max-height:540px)_and_(min-width:540px)]:w-[40%] flex flex-col border-b lg:border-b-0 lg:border-r [@media(max-height:540px)_and_(min-width:540px)]:border-b-0 [@media(max-height:540px)_and_(min-width:540px)]:border-r border-white/10 shrink-0 lg:shrink bg-[#090d11] max-h-[41dvh] lg:max-h-none [@media(max-height:540px)_and_(min-width:540px)]:max-h-none overflow-y-auto racing-scroll">
           {/* 3D Viewport */}
-          <div className="relative h-[155px] sm:h-[210px] lg:flex-1 lg:min-h-[210px] [@media(max-height:540px)_and_(min-width:540px)]:flex-1 [@media(max-height:540px)_and_(min-width:540px)]:min-h-[140px] shrink-0">
+          <div className="relative h-[132px] sm:h-[200px] lg:flex-1 lg:min-h-[210px] [@media(max-height:540px)_and_(min-width:540px)]:flex-1 [@media(max-height:540px)_and_(min-width:540px)]:min-h-[120px] shrink-0">
             <Showroom3DCanvas
               carId={showroomCar.id}
               carDef={showroomCar}
@@ -590,7 +603,7 @@ export function GarageScreen({
             </p>
 
             {/* Tuned Stat Bars */}
-            <div className="grid grid-cols-4 gap-2 sm:gap-3 text-xs">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-3 gap-y-1.5 sm:gap-3 text-xs">
               <div>
                 <div className="flex justify-between text-[10px] sm:text-[11px] text-[#eef2f5]/65 mb-0.5">
                   <span>Vel. Máx</span>
@@ -1745,8 +1758,8 @@ export function GarageScreen({
           </div>
 
           {/* Sticky Bottom Race Launch Bar */}
-          <div className="px-3 sm:px-5 py-2.5 sm:py-3 border-t border-white/10 bg-[#0d131a] flex flex-wrap items-center justify-between gap-2 shrink-0">
-            <div className="text-xs text-[#eef2f5]/75 min-w-0">
+          <div className="safe-x safe-bottom pt-2 border-t border-white/10 bg-[#0d131a] flex flex-wrap items-center justify-between gap-2 shrink-0">
+            <div className="text-xs text-[#eef2f5]/75 min-w-0 flex-1 basis-[140px]">
               <div className="font-semibold text-[#eef2f5] truncate">
                 {selectedCar.name} ·{' '}
                 <span className="text-[#f59e0b]">
@@ -1759,7 +1772,7 @@ export function GarageScreen({
               </div>
             </div>
 
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex items-center justify-end gap-2 shrink-0 ml-auto">
               {rightTab !== 'tracks' && (
                 <button
                   type="button"

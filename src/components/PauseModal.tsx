@@ -51,8 +51,8 @@ export function PauseModal({
   onExitToGarage,
 }: PauseModalProps) {
   return (
-    <div className="fixed inset-0 z-40 flex items-center justify-center bg-[#090d11]/82 p-3 sm:p-4 overflow-y-auto racing-scroll">
-      <div className="w-full max-w-md max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up">
+    <div className="fixed inset-0 z-40 flex items-center justify-center bg-[#090d11]/82 safe-pad sm:p-4 overflow-y-auto racing-scroll">
+      <div className="w-full max-w-md max-h-[calc(100dvh-1rem)] sm:max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up">
         <div className="px-5 py-3.5 border-b border-white/10 bg-[#141d28] shrink-0">
           <div className="text-xs font-mono text-[#f59e0b] truncate">
             {trackName} · {carName}

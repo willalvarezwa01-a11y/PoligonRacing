@@ -113,7 +113,7 @@ export function GearShifterControl({
           aria-valuemin={-1}
           aria-valuemax={maxGears}
           aria-valuenow={activeIdx >= 0 ? gearsList[activeIdx].value : 0}
-          className="relative flex flex-col justify-between bg-[#06090c] border border-white/15 rounded-lg p-0.5 h-[116px] sm:h-[130px] [@media(max-height:460px)]:h-[100px] w-7 sm:w-8 touch-none cursor-ns-resize"
+          className="relative flex flex-col justify-between bg-[#06090c] border border-white/15 rounded-lg p-0.5 h-[112px] sm:h-[130px] [@media(max-height:460px)]:h-[96px] [@media(max-height:380px)]:h-[84px] w-7 sm:w-8 touch-none cursor-ns-resize"
         >
           <span
             className="pointer-events-none absolute left-1/2 -translate-x-1/2 w-[3px] top-2 bottom-2 bg-white/15 rounded-full"
@@ -265,7 +265,7 @@ export function PedalsControl({ trans, onGas, onBrake }: PedalsControlProps) {
         onPointerUp={(e) => releaseBrake(e.pointerId)}
         onPointerCancel={(e) => releaseBrake(e.pointerId)}
         onLostPointerCapture={() => releaseBrake()}
-        className={`relative w-[56px] sm:w-[66px] h-[74px] sm:h-[86px] [@media(max-height:460px)]:w-[50px] [@media(max-height:460px)]:h-[64px] rounded-xl border-2 flex flex-col items-center justify-between py-2 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${
+        className={`relative w-[52px] sm:w-[66px] h-[68px] sm:h-[86px] [@media(max-height:460px)]:w-[48px] [@media(max-height:460px)]:h-[60px] [@media(max-height:380px)]:h-[52px] rounded-xl border-2 flex flex-col items-center justify-between py-2 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${
           brakePressed
             ? 'bg-[#3b1216]/95 border-[#ff595e] scale-95 translate-y-1'
             : 'bg-[#1a1d22]/90 border-[#ef4444]/70'
@@ -304,7 +304,7 @@ export function PedalsControl({ trans, onGas, onBrake }: PedalsControlProps) {
         onPointerUp={(e) => releaseGas(e.pointerId)}
         onPointerCancel={(e) => releaseGas(e.pointerId)}
         onLostPointerCapture={() => releaseGas()}
-        className={`relative w-[54px] sm:w-[64px] h-[106px] sm:h-[124px] [@media(max-height:460px)]:w-[50px] [@media(max-height:460px)]:h-[90px] rounded-xl border-2 flex flex-col items-center justify-between py-2.5 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${
+        className={`relative w-[50px] sm:w-[64px] h-[98px] sm:h-[124px] [@media(max-height:460px)]:w-[48px] [@media(max-height:460px)]:h-[84px] [@media(max-height:380px)]:h-[74px] rounded-xl border-2 flex flex-col items-center justify-between py-2.5 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${
           gasPressed
             ? 'bg-[#103820]/95 border-[#4ade80] scale-95 translate-y-1'
             : 'bg-[#1a1d22]/90 border-[#22c55e]/75'

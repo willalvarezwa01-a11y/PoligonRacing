@@ -22,10 +22,12 @@ import {
   Zap,
 } from 'lucide-react';
 import {
+  computeHudViewportFactor,
   DEFAULT_HUD_LAYOUT,
   formatRaceTime,
   HUD_LAYOUT_PRESETS,
   HUD_WIDGET_LABELS,
+  resolveResponsiveHudLayout,
 } from '../game/racingCatalog';
 import {
   CameraMode,
@@ -274,7 +276,10 @@ export function RaceHud({
   const stageRef = useRef<HTMLDivElement | null>(null);
   const [draftLayout, setDraftLayout] = useState<HudLayout>(hudLayout);
   const [selectedWidget, setSelectedWidget] = useState<HudWidgetId>('steering');
-  const [viewportFactor, setViewportFactor] = useState(1);
+  const [viewportSize, setViewportSize] = useState(() => ({
+    w: typeof window !== 'undefined' ? window.innerWidth : 1280,
+    h: typeof window !== 'undefined' ? window.innerHeight : 720,
+  }));
 
   const dragRef = useRef<{
     id: HudWidgetId;
@@ -286,26 +291,36 @@ export function RaceHud({
 
   useEffect(() => {
     if (editingLayout) {
-      setDraftLayout(structuredClone(hudLayout));
+      setDraftLayout(
+        structuredClone(
+          resolveResponsiveHudLayout(hudLayout, viewportSize.w, viewportSize.h)
+        )
+      );
     }
-  }, [editingLayout, hudLayout]);
+  }, [editingLayout, hudLayout, viewportSize.w, viewportSize.h]);
 
-  // Responsive scale factor so portrait & landscape phones fit every widget cleanly
+  // Responsive scale factor & orientation listener so portrait, landscape phones, tablets & desktops never clip
   useEffect(() => {
-    const updateScale = () => {
-      const w = window.innerWidth;
-      const h = window.innerHeight;
-      if (w < 430) setViewportFactor(0.76);
-      else if (h < 440) setViewportFactor(0.78);
-      else if (w < 768 || h < 540) setViewportFactor(0.86);
-      else setViewportFactor(1);
+    const updateViewport = () => {
+      const stage = stageRef.current;
+      const w = stage?.clientWidth || window.innerWidth;
+      const h = stage?.clientHeight || window.innerHeight;
+      setViewportSize({ w, h });
     };
-    updateScale();
-    window.addEventListener('resize', updateScale);
-    return () => window.removeEventListener('resize', updateScale);
+    updateViewport();
+    window.addEventListener('resize', updateViewport);
+    window.addEventListener('orientationchange', updateViewport);
+    return () => {
+      window.removeEventListener('resize', updateViewport);
+      window.removeEventListener('orientationchange', updateViewport);
+    };
   }, []);
 
-  const activeLayout = editingLayout ? draftLayout : hudLayout;
+  const isPortraitPhone = viewportSize.w < 640 && viewportSize.h >= viewportSize.w;
+  const viewportFactor = computeHudViewportFactor(viewportSize.w, viewportSize.h);
+  const activeLayout = editingLayout
+    ? draftLayout
+    : resolveResponsiveHudLayout(hudLayout, viewportSize.w, viewportSize.h);
 
   // Draw crisp 2D circuit minimap with live racer positions
   useEffect(() => {
@@ -466,8 +481,10 @@ export function RaceHud({
 
   const widgetWrapperProps = (id: HudWidgetId, extraClass = '') => {
     const cfg = activeLayout[id];
-    const effectiveScale = cfg.scale * viewportFactor;
+    const effectiveScale = Math.min(1.5, Math.max(0.45, cfg.scale * viewportFactor));
     const isSel = editingLayout && selectedWidget === id;
+    const clampedX = Math.max(0, Math.min(100, cfg.xPct));
+    const clampedY = Math.max(0, Math.min(100, cfg.yPct));
     return {
       onPointerDown: (e: React.PointerEvent<HTMLDivElement>) =>
         handleWidgetDragStart(id, e),
@@ -476,10 +493,11 @@ export function RaceHud({
       onPointerUp: () => handleWidgetDragEnd(id),
       onPointerCancel: () => handleWidgetDragEnd(id),
       style: {
-        left: `${cfg.xPct}%`,
-        top: `${cfg.yPct}%`,
-        transform: `translate(-${cfg.xPct}%, -${cfg.yPct}%) scale(${effectiveScale})`,
-        transformOrigin: `${cfg.xPct}% ${cfg.yPct}%`,
+        left: `${clampedX}%`,
+        top: `${clampedY}%`,
+        transform: `translate(-${clampedX}%, -${clampedY}%) scale(${effectiveScale})`,
+        transformOrigin: `${clampedX}% ${clampedY}%`,
+        maxWidth: 'calc(100% - 4px)',
       } as React.CSSProperties,
       className: `absolute ${
         editingLayout
@@ -512,7 +530,7 @@ export function RaceHud({
   return (
     <div
       ref={stageRef}
-      className={`fixed inset-0 z-20 select-none overflow-hidden ${
+      className={`fixed safe-stage z-20 select-none overflow-hidden ${
         editingLayout ? 'bg-[#090d11]/45 pointer-events-auto' : 'pointer-events-none'
       }`}
     >
@@ -651,6 +669,17 @@ export function RaceHud({
                 {formatRaceTime(hud.bestLapMs)}
               </span>
             </div>
+            {hud.standings.some((s) => s.isRemote) && (
+              <div className="mt-1 pt-1 border-t border-white/10 flex items-center justify-between text-[9px] font-mono font-bold text-[#38bdf8]">
+                <span className="flex items-center gap-1">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#22c55e] animate-pulse" />
+                  EN LÍNEA
+                </span>
+                <span>
+                  {hud.standings.filter((s) => s.isPlayer || s.isRemote).length} pilotos
+                </span>
+              </div>
+            )}
           </div>
         </div>
       )}
@@ -684,9 +713,9 @@ export function RaceHud({
             </div>
           )}
           <div
-            className={`flex flex-wrap items-center justify-end gap-1.5 ${
-              editingLayout ? 'pointer-events-none' : ''
-            }`}
+            className={`flex flex-wrap items-center justify-end gap-1 sm:gap-1.5 ${
+              isPortraitPhone ? 'max-w-[148px]' : 'max-w-[60vw]'
+            } ${editingLayout ? 'pointer-events-none' : ''}`}
           >
             <button
               type="button"
@@ -837,9 +866,9 @@ export function RaceHud({
             </div>
           )}
           <div
-            className={`flex flex-col gap-2 ${
-              editingLayout ? 'pointer-events-none' : ''
-            }`}
+            className={`flex gap-1.5 sm:gap-2 ${
+              isPortraitPhone ? 'flex-row' : 'flex-col'
+            } ${editingLayout ? 'pointer-events-none' : ''}`}
           >
             <button
               type="button"
@@ -889,9 +918,9 @@ export function RaceHud({
             </div>
           )}
           <div
-            className={`bg-[#090d11]/88 border border-white/15 rounded-xl px-3 py-2 shadow-xl min-w-[186px] sm:min-w-[228px] ${
-              editingLayout ? 'pointer-events-none' : ''
-            }`}
+            className={`bg-[#090d11]/88 border border-white/15 rounded-xl px-2.5 py-1.5 sm:px-3 sm:py-2 shadow-xl ${
+              isPortraitPhone ? 'min-w-[168px]' : 'min-w-[186px] sm:min-w-[228px]'
+            } ${editingLayout ? 'pointer-events-none' : ''}`}
           >
             <div className="flex items-center gap-2.5">
               <div className="flex-1 min-w-0">
@@ -1076,7 +1105,7 @@ export function RaceHud({
       {editingLayout && (
         <div
           onPointerDown={(e) => e.stopPropagation()}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[min(94vw,520px)] rounded-xl bg-[#0d131a]/96 border border-[#f59e0b]/60 shadow-2xl p-3 sm:p-4 space-y-2.5 pointer-events-auto"
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[min(94vw,520px)] max-h-[82dvh] overflow-y-auto racing-scroll rounded-xl bg-[#0d131a]/96 border border-[#f59e0b]/60 shadow-2xl p-3 sm:p-4 space-y-2.5 pointer-events-auto"
         >
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">

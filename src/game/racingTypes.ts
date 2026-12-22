@@ -148,6 +148,7 @@ export interface RacerHudEntry {
   finished: boolean;
   finishTimeMs: number;
   carName: string;
+  isRemote?: boolean;
 }
 
 export type DamageZone = 'front' | 'rear' | 'left' | 'right';
@@ -237,6 +238,133 @@ export interface RaceSetup {
   timeOfDay: TimeOfDay;
   weather: WeatherMode;
   initialOdometerKm: number;
+  online?: OnlineRaceSetup;
+}
+
+export interface OnlineRoomSettings {
+  trackId: string;
+  mode: RaceMode;
+  timeOfDay: TimeOfDay;
+  weather: WeatherMode;
+  fillWithAi: boolean;
+}
+
+export interface OnlinePlayerInfo {
+  id: string;
+  name: string;
+  carId: string;
+  carName: string;
+  color: string;
+  ready: boolean;
+  isHost: boolean;
+  connected: boolean;
+  finished: boolean;
+  finishTimeMs: number;
+  bestLapMs: number | null;
+  slot: number;
+}
+
+export interface OnlineRoomSummary {
+  code: string;
+  hostName: string;
+  trackId: string;
+  mode: RaceMode;
+  phase: 'lobby' | 'countdown' | 'racing' | 'finished';
+  playerCount: number;
+  maxPlayers: number;
+  fillWithAi: boolean;
+}
+
+export interface OnlineRoomState {
+  code: string;
+  hostId: string;
+  phase: 'lobby' | 'countdown' | 'racing' | 'finished';
+  settings: OnlineRoomSettings;
+  players: OnlinePlayerInfo[];
+  startedAtMs: number | null;
+  matchId: string | null;
+  results: OnlineMatchResultEntry[];
+  maxPlayers: number;
+}
+
+export interface OnlineGridSlot {
+  playerId: string;
+  name: string;
+  carId: string;
+  carName: string;
+  color: string;
+  slot: number;
+  isHost: boolean;
+}
+
+export interface OnlineRaceSetup {
+  roomCode: string;
+  matchId: string;
+  playerId: string;
+  playerName: string;
+  grid: OnlineGridSlot[];
+  fillWithAi: boolean;
+}
+
+export interface RemotePlayerTelemetry {
+  playerId: string;
+  x: number;
+  y: number;
+  z: number;
+  yaw: number;
+  speed: number;
+  steerAngle: number;
+  driftAngle: number;
+  gear: number;
+  nitroActive: boolean;
+  lap: number;
+  sampleIdx: number;
+  totalProgress: number;
+  punctured: [boolean, boolean, boolean, boolean];
+  bodyHealth: number;
+  lightsOn: boolean;
+  sirenOn: boolean;
+}
+
+export interface OnlineMatchResultEntry {
+  playerId: string;
+  name: string;
+  carName: string;
+  color: string;
+  position: number;
+  finished: boolean;
+  finishTimeMs: number;
+  bestLapMs: number | null;
+}
+
+export interface OnlineLeaderboardPlayer {
+  name: string;
+  wins: number;
+  podiums: number;
+  races: number;
+  bestTimeMs: number | null;
+  bestTrackId: string | null;
+  lastCarName: string;
+  lastColor: string;
+  lastPlayedAt: string;
+}
+
+export interface OnlineLeaderboardMatch {
+  matchId: string;
+  roomCode: string;
+  trackId: string;
+  mode: RaceMode;
+  playedAt: string;
+  winnerName: string;
+  winnerCarName: string;
+  winnerTimeMs: number;
+  participants: OnlineMatchResultEntry[];
+}
+
+export interface OnlineLeaderboardResponse {
+  players: OnlineLeaderboardPlayer[];
+  matches: OnlineLeaderboardMatch[];
+  totalMatches: number;
 }
 
 export type HudWidgetId =

@@ -1513,6 +1513,74 @@ export const DEFAULT_HUD_LAYOUT: HudLayout = {
   pedals: { xPct: 98, yPct: 97, scale: 1, visible: true },
 };
 
+export const PORTRAIT_HUD_LAYOUT: HudLayout = {
+  topLeft: { xPct: 2, yPct: 2, scale: 0.92, visible: true },
+  minimap: { xPct: 48, yPct: 2, scale: 0.88, visible: true },
+  topRight: { xPct: 98, yPct: 2, scale: 0.92, visible: true },
+  actions: { xPct: 3, yPct: 73, scale: 0.92, visible: true },
+  cluster: { xPct: 97, yPct: 73, scale: 0.88, visible: true },
+  steering: { xPct: 2, yPct: 98, scale: 0.96, visible: true },
+  shifter: { xPct: 58, yPct: 98, scale: 0.9, visible: true },
+  pedals: { xPct: 98, yPct: 98, scale: 0.94, visible: true },
+};
+
+export const COMPACT_LANDSCAPE_HUD_LAYOUT: HudLayout = {
+  topLeft: { xPct: 1.5, yPct: 2.5, scale: 0.92, visible: true },
+  minimap: { xPct: 23, yPct: 2.5, scale: 0.86, visible: true },
+  topRight: { xPct: 98.5, yPct: 2.5, scale: 0.92, visible: true },
+  steering: { xPct: 1.5, yPct: 97.5, scale: 0.98, visible: true },
+  actions: { xPct: 23, yPct: 96.5, scale: 0.92, visible: true },
+  cluster: { xPct: 57, yPct: 97.5, scale: 0.9, visible: true },
+  shifter: { xPct: 81.5, yPct: 97, scale: 0.92, visible: true },
+  pedals: { xPct: 98.5, yPct: 97.5, scale: 0.96, visible: true },
+};
+
+export function computeHudViewportFactor(width: number, height: number): number {
+  const isPortrait = width < 640 && height >= width;
+  if (isPortrait) {
+    return Math.max(0.68, Math.min(0.95, width / 430));
+  }
+  if (height < 430) {
+    return Math.max(0.62, Math.min(0.78, Math.min(width / 900, height / 460)));
+  }
+  if (height < 540 || width < 960) {
+    return Math.max(0.72, Math.min(0.9, Math.min(width / 1040, height / 560)));
+  }
+  if (width < 1180) return 0.92;
+  return 1;
+}
+
+function isSameAsStandardLayout(layout: HudLayout): boolean {
+  const keys = Object.keys(DEFAULT_HUD_LAYOUT) as HudWidgetId[];
+  return keys.every((k) => {
+    const a = layout[k];
+    const b = DEFAULT_HUD_LAYOUT[k];
+    return (
+      Math.abs(a.xPct - b.xPct) < 0.2 &&
+      Math.abs(a.yPct - b.yPct) < 0.2 &&
+      Math.abs(a.scale - b.scale) < 0.02 &&
+      a.visible === b.visible
+    );
+  });
+}
+
+export function resolveResponsiveHudLayout(
+  saved: HudLayout,
+  width: number,
+  height: number
+): HudLayout {
+  if (!isSameAsStandardLayout(saved)) {
+    return saved;
+  }
+  if (width < 640 && height >= width) {
+    return PORTRAIT_HUD_LAYOUT;
+  }
+  if (height < 540 || width < 960) {
+    return COMPACT_LANDSCAPE_HUD_LAYOUT;
+  }
+  return DEFAULT_HUD_LAYOUT;
+}
+
 export const HUD_LAYOUT_PRESETS: Record<
   'estandar' | 'compacto' | 'zurdo' | 'limpio',
   { label: string; layout: HudLayout }

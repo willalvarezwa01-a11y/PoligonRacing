@@ -159,7 +159,7 @@ export function SteeringWheelControl({ onSteer }: SteeringWheelControlProps) {
       onPointerUp={handlePointerRelease}
       onPointerCancel={handlePointerRelease}
       onLostPointerCapture={forceRelease}
-      className={`relative w-[162px] h-[162px] sm:w-[196px] sm:h-[196px] [@media(max-height:460px)]:w-[138px] [@media(max-height:460px)]:h-[138px] rounded-full flex items-center justify-center pointer-events-auto touch-none select-none cursor-grab active:cursor-grabbing ${
+      className={`relative w-[134px] h-[134px] sm:w-[188px] sm:h-[188px] [@media(max-height:460px)]:w-[126px] [@media(max-height:460px)]:h-[126px] rounded-full flex items-center justify-center pointer-events-auto touch-none select-none cursor-grab active:cursor-grabbing ${
         active ? 'drop-shadow-[0_0_14px_rgba(245,184,65,0.5)]' : 'drop-shadow-[0_8px_18px_rgba(0,0,0,0.72)]'
       }`}
     >

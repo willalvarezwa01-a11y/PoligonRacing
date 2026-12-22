@@ -1,4 +1,4 @@
-import { Car, Gauge, Maximize2, Minimize2, Play, RefreshCw, Trophy } from 'lucide-react';
+import { Car, Gauge, Maximize2, Minimize2, Play, RefreshCw, Trophy, Users } from 'lucide-react';
 import { CarDef, CarTuning } from '../game/racingTypes';
 import { PWAInstallButton } from './PWAInstallButton';
 import { Showroom3DCanvas } from './Showroom3DCanvas';
@@ -18,6 +18,7 @@ interface TitleScreenProps {
   onOpenUpdates: () => void;
   onEnterGarage: () => void;
   onQuickRace: () => void;
+  onOpenOnline: () => void;
 }
 
 export function TitleScreen({
@@ -35,6 +36,7 @@ export function TitleScreen({
   onOpenUpdates,
   onEnterGarage,
   onQuickRace,
+  onOpenOnline,
 }: TitleScreenProps) {
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#090d11]">
@@ -55,7 +57,7 @@ export function TitleScreen({
       <div className="absolute inset-0 bg-gradient-to-t from-[#090d11]/90 via-transparent to-[#090d11]/70 pointer-events-none" />
 
       {/* Content overlay — scrollable on short landscape phones */}
-      <div className="relative z-10 h-full flex flex-col justify-between px-4 py-3 sm:px-10 sm:py-7 md:px-16 md:py-10 overflow-y-auto racing-scroll gap-4">
+      <div className="relative z-10 h-full flex flex-col justify-between safe-pad sm:px-10 sm:py-7 md:px-16 md:py-10 overflow-y-auto racing-scroll gap-3 sm:gap-4 [@media(max-height:460px)]:gap-2">
         {/* Quiet top bar */}
         <header className="flex flex-wrap items-center justify-between gap-2 sm:gap-4 border-b border-white/10 pb-2.5 shrink-0">
           <div className="flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-[#eef2f5]/90 font-semibold whitespace-nowrap">
@@ -124,7 +126,7 @@ export function TitleScreen({
 
           <h1
             className="font-display font-extrabold leading-[0.88] tracking-tight text-[#eef2f5] uppercase"
-            style={{ fontSize: 'clamp(2.3rem, min(9vw, 13dvh), 6.5rem)' }}
+            style={{ fontSize: 'clamp(2rem, min(10vw, 13dvh), 6.2rem)' }}
           >
             Poligon
             <br />
@@ -143,6 +145,15 @@ export function TitleScreen({
             >
               <Play className="w-4 h-4 fill-current" />
               Carrera Rápida
+            </button>
+
+            <button
+              type="button"
+              onClick={onOpenOnline}
+              className="flex items-center gap-2 bg-[#0b2a3c] hover:bg-[#113d57] text-[#e0f2fe] border border-[#38bdf8]/60 font-extrabold text-xs sm:text-sm px-4 py-2.5 sm:px-5 sm:py-3 rounded-lg transition-colors cursor-pointer whitespace-nowrap shadow-lg"
+            >
+              <Users className="w-4 h-4 text-[#38bdf8]" />
+              Online y Marcadores
             </button>
 
             <button

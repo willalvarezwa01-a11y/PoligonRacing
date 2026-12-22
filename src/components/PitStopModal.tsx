@@ -219,8 +219,8 @@ export function PitStopModal({
   ).length;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/92 p-2 sm:p-4 text-[#eef2f5]">
-      <div className="w-full max-w-4xl max-h-[96dvh] flex flex-col rounded-2xl bg-[#0e151d] border border-[#f59e0b]/45 shadow-2xl overflow-hidden">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/92 safe-pad sm:p-4 text-[#eef2f5]">
+      <div className="w-full max-w-4xl max-h-[calc(100dvh-1rem)] sm:max-h-[95dvh] flex flex-col rounded-2xl bg-[#0e151d] border border-[#f59e0b]/45 shadow-2xl overflow-hidden">
         {/* Top Pit Header */}
         <header className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 bg-[#121c26] border-b border-white/10 shrink-0">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -331,13 +331,13 @@ export function PitStopModal({
             {/* Interactive Tire & 5 Lug Nuts Workspace */}
             <div className="rounded-xl bg-[#111922] border border-white/10 p-3 flex flex-col sm:flex-row items-center gap-4">
               {/* Interactive Wheel / Brake Rotor + 5 Lug Nuts */}
-              <div className="relative w-48 h-48 sm:w-52 sm:h-52 shrink-0 flex items-center justify-center select-none">
+              <div className="relative w-40 h-40 sm:w-52 sm:h-52 shrink-0 flex items-center justify-center select-none">
                 {currentWheel.stage === 'dismounted' ? (
                   /* Exposed Brake Rotor, Caliper & 5 Naked Studs */
                   <button
                     type="button"
                     onClick={handleMountNew}
-                    className="relative w-40 h-40 rounded-full bg-[#1e293b] border-4 border-dashed border-[#38bdf8] flex items-center justify-center cursor-pointer hover:bg-[#243447] transition-colors"
+                    className="relative w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-[#1e293b] border-4 border-dashed border-[#38bdf8] flex items-center justify-center cursor-pointer hover:bg-[#243447] transition-colors"
                     title="Clic para montar llanta nueva"
                   >
                     {/* Brake Caliper */}
@@ -362,7 +362,7 @@ export function PitStopModal({
                 ) : (
                   /* Mounted Tire + Rim + 5 Interactive Lug Nuts */
                   <div
-                    className={`relative w-46 h-46 rounded-full flex items-center justify-center shadow-2xl ${
+                    className={`relative w-38 h-38 sm:w-46 sm:h-46 rounded-full flex items-center justify-center shadow-2xl ${
                       currentWheel.stage === 'mounted_old' && curPunctured
                         ? 'bg-[#1a1515] ring-4 ring-[#ef4444]/60'
                         : currentWheel.stage === 'mounted_new'
@@ -371,7 +371,7 @@ export function PitStopModal({
                     }`}
                   >
                     {/* Rubber Tread outer ring */}
-                    <div className="w-34 h-34 rounded-full bg-[#1e293b] border-[10px] border-[#0b0e12] flex items-center justify-center relative">
+                    <div className="w-30 h-30 sm:w-34 sm:h-34 rounded-full bg-[#1e293b] border-[9px] sm:border-[10px] border-[#0b0e12] flex items-center justify-center relative">
                       {/* Spokes */}
                       <div className="absolute inset-2 rounded-full border-2 border-[#475569]/70 pointer-events-none" />
                       <div className="w-20 h-20 rounded-full bg-[#0f172a] border border-[#64748b]/60 flex items-center justify-center">

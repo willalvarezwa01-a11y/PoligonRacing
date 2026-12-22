@@ -197,8 +197,8 @@ export function AppUpdateModal({
   const isBusy = uiState === 'checking' || uiState === 'downloading';
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/85 p-3 sm:p-4 overflow-y-auto racing-scroll">
-      <div className="w-full max-w-md max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up text-[#eef2f5]">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/85 safe-pad sm:p-4 overflow-y-auto racing-scroll">
+      <div className="w-full max-w-md max-h-[calc(100dvh-1rem)] sm:max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up text-[#eef2f5]">
         {/* Header */}
         <div className="flex items-center justify-between gap-3 px-4 py-3 sm:px-5 sm:py-3.5 border-b border-white/10 bg-[#141d28] shrink-0">
           <div className="flex items-center gap-2 min-w-0">

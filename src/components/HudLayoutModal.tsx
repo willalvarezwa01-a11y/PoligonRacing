@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   Check,
   Eye,
@@ -11,9 +11,11 @@ import {
   Zap,
 } from 'lucide-react';
 import {
+  computeHudViewportFactor,
   DEFAULT_HUD_LAYOUT,
   HUD_LAYOUT_PRESETS,
   HUD_WIDGET_LABELS,
+  resolveResponsiveHudLayout,
 } from '../game/racingCatalog';
 import { HudLayout, HudWidgetId } from '../game/racingTypes';
 
@@ -35,7 +37,19 @@ const WIDGET_IDS: HudWidgetId[] = [
 ];
 
 export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps) {
-  const [draft, setDraft] = useState<HudLayout>(() => structuredClone(layout));
+  const [stageSize, setStageSize] = useState(() => ({
+    w: typeof window !== 'undefined' ? window.innerWidth : 1280,
+    h: typeof window !== 'undefined' ? window.innerHeight : 720,
+  }));
+  const [draft, setDraft] = useState<HudLayout>(() =>
+    structuredClone(
+      resolveResponsiveHudLayout(
+        layout,
+        typeof window !== 'undefined' ? window.innerWidth : 1280,
+        typeof window !== 'undefined' ? window.innerHeight : 720
+      )
+    )
+  );
   const [selectedId, setSelectedId] = useState<HudWidgetId>('steering');
   const stageRef = useRef<HTMLDivElement | null>(null);
   const dragRef = useRef<{
@@ -46,6 +60,23 @@ export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps)
     origYPct: number;
   } | null>(null);
 
+  useEffect(() => {
+    const updateSize = () => {
+      const stage = stageRef.current;
+      const w = stage?.clientWidth || window.innerWidth;
+      const h = stage?.clientHeight || window.innerHeight;
+      setStageSize({ w, h });
+    };
+    updateSize();
+    window.addEventListener('resize', updateSize);
+    window.addEventListener('orientationchange', updateSize);
+    return () => {
+      window.removeEventListener('resize', updateSize);
+      window.removeEventListener('orientationchange', updateSize);
+    };
+  }, []);
+
+  const viewportFactor = computeHudViewportFactor(stageSize.w, stageSize.h);
   const selectedCfg = draft[selectedId];
 
   const handlePointerDownWidget = (
@@ -201,7 +232,7 @@ export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps)
   return (
     <div className="fixed inset-0 z-50 flex flex-col bg-[#090d11] text-[#eef2f5] overflow-hidden">
       {/* Top Bar */}
-      <header className="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-5 py-2.5 border-b border-white/10 bg-[#0d131a] shrink-0">
+      <header className="flex flex-wrap items-center justify-between gap-2 safe-x safe-top pb-2 border-b border-white/10 bg-[#0d131a] shrink-0">
         <div className="flex items-center gap-2 min-w-0">
           <SlidersHorizontal className="w-4 h-4 text-[#f59e0b] shrink-0" />
           <h2 className="font-display text-lg sm:text-xl font-extrabold uppercase tracking-tight truncate">
@@ -258,6 +289,9 @@ export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps)
         {WIDGET_IDS.map((id) => {
           const cfg = draft[id];
           const isSelected = selectedId === id;
+          const clampedX = Math.max(0, Math.min(100, cfg.xPct));
+          const clampedY = Math.max(0, Math.min(100, cfg.yPct));
+          const effectiveScale = Math.min(1.5, Math.max(0.45, cfg.scale * viewportFactor));
           return (
             <div
               key={id}
@@ -266,10 +300,10 @@ export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps)
               onPointerUp={() => handlePointerUpWidget(id)}
               onPointerCancel={() => handlePointerUpWidget(id)}
               style={{
-                left: `${cfg.xPct}%`,
-                top: `${cfg.yPct}%`,
-                transform: `translate(-${cfg.xPct}%, -${cfg.yPct}%) scale(${cfg.scale})`,
-                transformOrigin: `${cfg.xPct}% ${cfg.yPct}%`,
+                left: `${clampedX}%`,
+                top: `${clampedY}%`,
+                transform: `translate(-${clampedX}%, -${clampedY}%) scale(${effectiveScale})`,
+                transformOrigin: `${clampedX}% ${clampedY}%`,
               }}
               className={`absolute cursor-move touch-none rounded-xl p-1 transition-opacity ${
                 isSelected
@@ -290,15 +324,15 @@ export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps)
         })}
       </div>
 
-      {/* Bottom Inspector & Presets (scrollable horizontally on tiny screens) */}
-      <footer className="border-t border-white/10 bg-[#0d131a] px-3 sm:px-5 py-2.5 shrink-0 overflow-x-auto racing-scroll">
-        <div className="flex flex-wrap items-center justify-between gap-3 min-w-max sm:min-w-0">
+      {/* Bottom Inspector & Presets */}
+      <footer className="border-t border-white/10 bg-[#0d131a] safe-x safe-bottom pt-2 shrink-0 overflow-hidden">
+        <div className="flex flex-wrap items-center justify-between gap-2 w-full">
           {/* Selected Widget Controls */}
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2 min-w-0 max-w-full">
             <select
               value={selectedId}
               onChange={(e) => setSelectedId(e.target.value as HudWidgetId)}
-              className="bg-[#16202a] border border-white/15 rounded-lg px-2.5 py-1.5 text-xs font-bold text-[#eef2f5] cursor-pointer"
+              className="bg-[#16202a] border border-white/15 rounded-lg px-2 py-1.5 text-xs font-bold text-[#eef2f5] cursor-pointer max-w-[170px]"
             >
               {WIDGET_IDS.map((id) => (
                 <option key={id} value={id}>
@@ -348,14 +382,24 @@ export function HudLayoutModal({ layout, onSave, onClose }: HudLayoutModalProps)
           </div>
 
           {/* Presets */}
-          <div className="flex items-center gap-1.5">
-            <span className="text-[11px] text-[#eef2f5]/60 mr-1">Diseños:</span>
+          <div className="flex items-center gap-1.5 overflow-x-auto racing-scroll max-w-full pb-0.5">
+            <span className="text-[11px] text-[#eef2f5]/60 mr-0.5 shrink-0">Diseños:</span>
             {Object.entries(HUD_LAYOUT_PRESETS).map(([key, preset]) => (
               <button
                 key={key}
                 type="button"
-                onClick={() => setDraft(structuredClone(preset.layout))}
-                className="px-2.5 py-1 rounded-md bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[11px] font-semibold cursor-pointer whitespace-nowrap"
+                onClick={() =>
+                  setDraft(
+                    structuredClone(
+                      resolveResponsiveHudLayout(
+                        preset.layout,
+                        stageSize.w,
+                        stageSize.h
+                      )
+                    )
+                  )
+                }
+                className="px-2.5 py-1 rounded-md bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[11px] font-semibold cursor-pointer whitespace-nowrap shrink-0"
               >
                 {preset.label}
               </button>

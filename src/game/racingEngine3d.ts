@@ -15,6 +15,7 @@ import {
   RACING_TRACKS,
 } from './racingCatalog';
 import { RacingAudio } from './racingAudio';
+import { LocalTelemetryPayload } from './multiplayerClient';
 import {
   CameraMode,
   CarDef,
@@ -22,6 +23,7 @@ import {
   RaceHudSnapshot,
   RaceSetup,
   RacerHudEntry,
+  RemotePlayerTelemetry,
   TimeOfDay,
   TrackDef,
   TransmissionMode,
@@ -167,6 +169,10 @@ interface RacerState {
   hazardCooldown: number;
   lowFuelAlerted: boolean;
   slipstream: boolean;
+  isRemoteHuman?: boolean;
+  remoteId?: string;
+  remoteNameSprite?: THREE.Sprite;
+  remoteTarget?: RemotePlayerTelemetry & { receivedAt: number };
 }
 
 interface TrafficCar {
@@ -227,6 +233,7 @@ export class RacingEngine3D {
   private audio: RacingAudio;
   private onHud: (snap: RaceHudSnapshot) => void;
   private onContextLostCb?: () => void;
+  private onLocalFinishCb?: (finishTimeMs: number, bestLapMs: number | null) => void;
 
   private isSoftwareGl: boolean;
   private renderer: THREE.WebGLRenderer;
@@ -285,13 +292,15 @@ export class RacingEngine3D {
     setup: RaceSetup,
     audio: RacingAudio,
     onHud: (snap: RaceHudSnapshot) => void,
-    onContextLost?: () => void
+    onContextLost?: () => void,
+    onLocalFinish?: (finishTimeMs: number, bestLapMs: number | null) => void
   ) {
     this.mountEl = mountEl;
     this.setup = setup;
     this.audio = audio;
     this.onHud = onHud;
     this.onContextLostCb = onContextLost;
+    this.onLocalFinishCb = onLocalFinish;
     this.transMode = setup.trans;
 
     this.trackDef = RACING_TRACKS.find((t) => t.id === setup.trackId) ?? RACING_TRACKS[0];
@@ -391,29 +400,141 @@ export class RacingEngine3D {
     this.onContextLostCb?.();
   };
 
+  private createNameplateSprite(name: string, colorHex: string): THREE.Sprite {
+    const canvas = document.createElement('canvas');
+    canvas.width = 256;
+    canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+    if (ctx) {
+      ctx.clearRect(0, 0, 256, 64);
+      ctx.fillStyle = 'rgba(9, 13, 17, 0.84)';
+      ctx.strokeStyle = colorHex || '#f59e0b';
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      if (typeof ctx.roundRect === 'function') {
+        ctx.roundRect(12, 10, 232, 44, 12);
+      } else {
+        ctx.rect(12, 10, 232, 44);
+      }
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#eef2f5';
+      ctx.font = 'bold 24px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(name.slice(0, 16), 128, 33);
+    }
+    const texture = new THREE.CanvasTexture(canvas);
+    texture.colorSpace = THREE.SRGBColorSpace;
+    const mat = new THREE.SpriteMaterial({
+      map: texture,
+      transparent: true,
+      depthTest: true,
+      depthWrite: false,
+    });
+    const sprite = new THREE.Sprite(mat);
+    sprite.scale.set(3.2, 0.8, 1);
+    return sprite;
+  }
+
   private spawnGrid(nightMode: boolean) {
     const playerDef =
       this.setup.carDef ??
       RACING_CARS.find((c) => c.id === this.setup.carId) ??
       RACING_CARS[0];
-    const totalCount = this.setup.mode === 'race' ? 6 : 1;
+    const online = this.setup.online;
 
-    // Pick 5 varied real & custom-matched AI cars close in performance class
+    const N = this.builtTrack.samples.length;
+    const isClosed = this.builtTrack.closed;
+    const personalities: AiPersonality[] = ['aggressive', 'clean', 'technical'];
+
     const candidates = RACING_CARS.filter((c) => c.id !== playerDef.id);
     candidates.sort(
       (a, b) => Math.abs(a.maxKmh - playerDef.maxKmh) - Math.abs(b.maxKmh - playerDef.maxKmh)
     );
     const aiPool = candidates.slice(0, 10);
-    const personalities: AiPersonality[] = ['aggressive', 'clean', 'technical'];
 
-    const N = this.builtTrack.samples.length;
-    const isClosed = this.builtTrack.closed;
-    for (let slot = 0; slot < totalCount; slot++) {
-      const isPlayer = slot === totalCount - 1;
-      const carDef = isPlayer ? playerDef : aiPool[(slot * 2) % aiPool.length];
-      const color = isPlayer
-        ? this.setup.carColor
-        : PAINT_SWATCHES[(slot * 2 + 1) % PAINT_SWATCHES.length].hex;
+    type SpawnEntry = {
+      id: string;
+      name: string;
+      isPlayer: boolean;
+      isRemoteHuman: boolean;
+      remoteId?: string;
+      carDef: CarDef;
+      color: string;
+      slot: number;
+    };
+
+    const entries: SpawnEntry[] = [];
+
+    if (online && online.grid.length > 0) {
+      const sortedGrid = [...online.grid].sort((a, b) => a.slot - b.slot);
+      for (const g of sortedGrid) {
+        const isLocal = g.playerId === online.playerId;
+        const resolvedDef = isLocal
+          ? playerDef
+          : RACING_CARS.find((c) => c.id === g.carId) ?? RACING_CARS[0];
+        entries.push({
+          id: isLocal ? 'player' : `remote_${g.playerId}`,
+          name: g.name,
+          isPlayer: isLocal,
+          isRemoteHuman: !isLocal,
+          remoteId: isLocal ? undefined : g.playerId,
+          carDef: resolvedDef,
+          color: isLocal ? this.setup.carColor : g.color,
+          slot: g.slot,
+        });
+      }
+      if (!entries.some((e) => e.isPlayer)) {
+        entries.push({
+          id: 'player',
+          name: online.playerName || 'Tú',
+          isPlayer: true,
+          isRemoteHuman: false,
+          carDef: playerDef,
+          color: this.setup.carColor,
+          slot: entries.length,
+        });
+      }
+      if (online.fillWithAi && this.setup.mode === 'race') {
+        let aiIdx = 0;
+        while (entries.length < 6) {
+          const slot = entries.length;
+          entries.push({
+            id: `ai_${slot}`,
+            name: AI_NAMES[aiIdx % AI_NAMES.length],
+            isPlayer: false,
+            isRemoteHuman: false,
+            carDef: aiPool[(aiIdx * 2) % aiPool.length],
+            color: PAINT_SWATCHES[(slot * 2 + 1) % PAINT_SWATCHES.length].hex,
+            slot,
+          });
+          aiIdx += 1;
+        }
+      }
+    } else {
+      const totalCount = this.setup.mode === 'race' ? 6 : 1;
+      for (let slot = 0; slot < totalCount; slot++) {
+        const isPlayer = slot === totalCount - 1;
+        entries.push({
+          id: isPlayer ? 'player' : `ai_${slot}`,
+          name: isPlayer ? 'Tú' : AI_NAMES[slot % AI_NAMES.length],
+          isPlayer,
+          isRemoteHuman: false,
+          carDef: isPlayer ? playerDef : aiPool[(slot * 2) % aiPool.length],
+          color: isPlayer
+            ? this.setup.carColor
+            : PAINT_SWATCHES[(slot * 2 + 1) % PAINT_SWATCHES.length].hex,
+          slot,
+        });
+      }
+    }
+
+    for (let i = 0; i < entries.length; i++) {
+      const entry = entries[i];
+      const slot = i;
+      const { isPlayer, isRemoteHuman, carDef, color } = entry;
 
       const row = Math.floor(slot / 2);
       const col = slot % 2 === 0 ? -1 : 1;
@@ -434,17 +555,28 @@ export class RacingEngine3D {
         isPlayer,
         isSoftwareGl: this.isSoftwareGl,
         nightMode,
-        helmetColor: isPlayer ? '#f59e0b' : '#e2e8f0',
+        helmetColor: isPlayer ? '#f59e0b' : isRemoteHuman ? '#38bdf8' : '#e2e8f0',
         tuning: racerTuning,
       });
       built.group.position.set(x, y, z);
       built.group.rotation.y = -yaw;
+
+      let remoteNameSprite: THREE.Sprite | undefined;
+      if (isRemoteHuman) {
+        remoteNameSprite = this.createNameplateSprite(entry.name, color);
+        remoteNameSprite.position.set(0, carDef.shape === 'truck' ? 3.8 : 2.35, 0);
+        built.group.add(remoteNameSprite);
+      }
+
       this.scene.add(built.group);
 
       const racer: RacerState = {
-        id: isPlayer ? 'player' : `ai_${slot}`,
-        name: isPlayer ? 'Tú' : AI_NAMES[slot % AI_NAMES.length],
+        id: entry.id,
+        name: entry.name,
         isPlayer,
+        isRemoteHuman,
+        remoteId: entry.remoteId,
+        remoteNameSprite,
         carDef,
         tunedStats: computeTunedStats(carDef, racerTuning),
         color,
@@ -480,7 +612,7 @@ export class RacingEngine3D {
         aiNeedPit: false,
         tripMeters: 0,
         // Give AI varied starting fuel so multiple rivals legitimately visit Pits mid-race!
-        fuelPct: isPlayer ? 100 : 72 + (slot % 3) * 9,
+        fuelPct: isPlayer || isRemoteHuman ? 100 : 72 + (slot % 3) * 9,
         tires: [100, 100, 100, 100],
         punctured: [false, false, false, false],
         bodyHealth: 100,
@@ -992,7 +1124,9 @@ export class RacingEngine3D {
     for (const r of this.racers) {
       if (r.hazardCooldown > 0) r.hazardCooldown -= dt;
       if (r.damageCooldown > 0) r.damageCooldown -= dt;
-      if (r.isPlayer && !r.finished) {
+      if (r.isRemoteHuman) {
+        this.updateRemoteHuman(r, dt);
+      } else if (r.isPlayer && !r.finished) {
         this.updatePlayerPhysics(r, dt);
       } else {
         this.updateAiPhysics(r, dt);
@@ -1004,9 +1138,11 @@ export class RacingEngine3D {
     this.resolveCarCollisions();
 
     for (const r of this.racers) {
-      this.clampRacerInsideWalls(r);
+      if (!r.isRemoteHuman) {
+        this.clampRacerInsideWalls(r);
+        this.updateRacerProgress(r);
+      }
       this.updateRacerVisuals(r, dt);
-      this.updateRacerProgress(r);
     }
     this.syncTrafficVisuals();
 
@@ -1897,10 +2033,14 @@ export class RacingEngine3D {
         const { nx, nz, overlap } = hit;
         const totalM = a.carDef.mass + b.carDef.mass;
         const sep = overlap + 0.025;
-        a.x -= nx * sep * (b.carDef.mass / totalM);
-        a.z -= nz * sep * (b.carDef.mass / totalM);
-        b.x += nx * sep * (a.carDef.mass / totalM);
-        b.z += nz * sep * (a.carDef.mass / totalM);
+        const aRemote = Boolean(a.isRemoteHuman);
+        const bRemote = Boolean(b.isRemoteHuman);
+        const sepScaleA = aRemote ? 0 : bRemote ? 1 : b.carDef.mass / totalM;
+        const sepScaleB = bRemote ? 0 : aRemote ? 1 : a.carDef.mass / totalM;
+        a.x -= nx * sep * sepScaleA;
+        a.z -= nz * sep * sepScaleA;
+        b.x += nx * sep * sepScaleB;
+        b.z += nz * sep * sepScaleB;
 
         const afx = Math.cos(a.yaw);
         const afz = Math.sin(a.yaw);
@@ -1921,14 +2061,22 @@ export class RacingEngine3D {
           const dvbx = (jImp / b.carDef.mass) * nx;
           const dvbz = (jImp / b.carDef.mass) * nz;
 
-          a.speed = (vax + dvax) * afx + (vaz + dvaz) * afz;
-          b.speed = (vbx + dvbx) * bfx + (vbz + dvbz) * bfz;
+          if (!aRemote) {
+            a.speed = (vax + dvax) * afx + (vaz + dvaz) * afz;
+          }
+          if (!bRemote) {
+            b.speed = (vbx + dvbx) * bfx + (vbz + dvbz) * bfz;
+          }
 
           // Realistic yaw nudge on side-swipes & corner PIT tags
           const sideA = dvax * -afz + dvaz * afx;
           const sideB = dvbx * -bfz + dvbz * bfx;
-          a.yaw += THREE.MathUtils.clamp(sideA * 0.0045, -0.14, 0.14);
-          b.yaw += THREE.MathUtils.clamp(sideB * 0.0045, -0.14, 0.14);
+          if (!aRemote) {
+            a.yaw += THREE.MathUtils.clamp(sideA * 0.0045, -0.14, 0.14);
+          }
+          if (!bRemote) {
+            b.yaw += THREE.MathUtils.clamp(sideB * 0.0045, -0.14, 0.14);
+          }
         }
 
         const relSpeed = Math.abs(relVn) + Math.abs(a.speed - b.speed) * 0.25;
@@ -2087,12 +2235,112 @@ export class RacingEngine3D {
     r.totalProgress = (r.lap - 1) + t;
   }
 
+  private updateRemoteHuman(r: RacerState, dt: number) {
+    const t = r.remoteTarget;
+    if (!t) return;
+
+    const ageSec = Math.min(0.22, Math.max(0, (performance.now() - t.receivedAt) / 1000));
+    const predX = t.x + Math.cos(t.yaw) * t.speed * ageSec * 0.72;
+    const predZ = t.z + Math.sin(t.yaw) * t.speed * ageSec * 0.72;
+
+    const dist = Math.hypot(predX - r.x, predZ - r.z);
+    if (dist > 40) {
+      // Snap on very large correction/respawn
+      r.x = t.x;
+      r.y = t.y;
+      r.z = t.z;
+      r.yaw = t.yaw;
+    } else {
+      const k = 1 - Math.exp(-12 * dt);
+      r.x = THREE.MathUtils.lerp(r.x, predX, k);
+      r.y = THREE.MathUtils.lerp(r.y, t.y, k);
+      r.z = THREE.MathUtils.lerp(r.z, predZ, k);
+
+      let dyaw = t.yaw - r.yaw;
+      while (dyaw > Math.PI) dyaw -= Math.PI * 2;
+      while (dyaw < -Math.PI) dyaw += Math.PI * 2;
+      r.yaw += dyaw * k;
+    }
+
+    r.speed = THREE.MathUtils.lerp(r.speed, t.speed, Math.min(1, dt * 10));
+    r.steerAngle = THREE.MathUtils.lerp(r.steerAngle, t.steerAngle, Math.min(1, dt * 12));
+    r.driftAngle = THREE.MathUtils.lerp(r.driftAngle, t.driftAngle, Math.min(1, dt * 10));
+    r.gear = t.gear;
+    r.nitroActive = t.nitroActive;
+    r.lap = t.lap;
+    r.sampleIdx = t.sampleIdx;
+    if (!r.finished) {
+      r.totalProgress = t.totalProgress;
+    }
+    r.punctured = [...t.punctured] as [boolean, boolean, boolean, boolean];
+    r.bodyHealth = t.bodyHealth;
+    r.built.beamGroup.visible = t.lightsOn;
+  }
+
+  public getLocalTelemetry(): LocalTelemetryPayload {
+    const p = this.playerRacer;
+    return {
+      x: Number(p.x.toFixed(2)),
+      y: Number(p.y.toFixed(2)),
+      z: Number(p.z.toFixed(2)),
+      yaw: Number(p.yaw.toFixed(4)),
+      speed: Number(p.speed.toFixed(2)),
+      steerAngle: Number(p.steerAngle.toFixed(3)),
+      driftAngle: Number(p.driftAngle.toFixed(3)),
+      gear: p.gear,
+      nitroActive: p.nitroActive || p.boostTimer > 0,
+      lap: p.lap,
+      sampleIdx: p.sampleIdx,
+      totalProgress: Number(p.totalProgress.toFixed(4)),
+      punctured: [...p.punctured] as [boolean, boolean, boolean, boolean],
+      bodyHealth: Math.round(p.bodyHealth),
+      lightsOn: p.built.beamGroup.visible,
+      sirenOn: Boolean(p.built.sirenRedMat),
+    };
+  }
+
+  public applyRemoteState(t: RemotePlayerTelemetry): void {
+    const r = this.racers.find((x) => x.remoteId === t.playerId);
+    if (!r) return;
+    r.remoteTarget = { ...t, receivedAt: performance.now() };
+  }
+
+  public markRemoteFinished(
+    playerId: string,
+    finishTimeMs: number,
+    bestLapMs: number | null
+  ): void {
+    const r = this.racers.find((x) => x.remoteId === playerId);
+    if (!r) return;
+    r.finished = true;
+    r.finishTimeMs = finishTimeMs;
+    if (bestLapMs !== null) r.bestLapMs = bestLapMs;
+    r.totalProgress = this.builtTrack.closed
+      ? this.trackDef.laps + 1
+      : 1.5 + Math.max(0, 1 - finishTimeMs / 1e7);
+    this.emitHud();
+  }
+
+  public removeRemotePlayer(playerId: string): void {
+    const idx = this.racers.findIndex((x) => x.remoteId === playerId);
+    if (idx < 0) return;
+    const [removed] = this.racers.splice(idx, 1);
+    this.scene.remove(removed.built.group);
+    if (removed.remoteNameSprite) {
+      const mat = removed.remoteNameSprite.material as THREE.SpriteMaterial;
+      mat.map?.dispose();
+      mat.dispose();
+    }
+    this.emitHud();
+  }
+
   private finishPlayerRace() {
     this.phase = 'finished';
     const sorted = this.getSortedStandings();
     const pos = sorted.findIndex((s) => s.isPlayer) + 1;
     this.audio.playFinish(pos <= 3);
     this.showBanner(pos === 1 ? '¡1° LUGAR! ¡CAMPEÓN!' : `Meta · ${pos}° Lugar`, 4.0);
+    this.onLocalFinishCb?.(Math.round(this.raceTimeMs), this.playerRacer.bestLapMs ? Math.round(this.playerRacer.bestLapMs) : null);
     this.emitHud();
   }
 
@@ -2319,6 +2567,7 @@ export class RacingEngine3D {
       id: r.id,
       name: r.name,
       isPlayer: r.isPlayer,
+      isRemote: Boolean(r.isRemoteHuman),
       color: r.color,
       position: i + 1,
       lap: r.lap,
@@ -2429,8 +2678,12 @@ export class RacingEngine3D {
       const m = obj as THREE.Mesh;
       if (m.geometry) m.geometry.dispose();
       if (m.material) {
-        if (Array.isArray(m.material)) m.material.forEach((mat) => mat.dispose());
-        else m.material.dispose();
+        const mats = Array.isArray(m.material) ? m.material : [m.material];
+        mats.forEach((mat) => {
+          const sp = mat as THREE.SpriteMaterial;
+          if (sp.isSpriteMaterial && sp.map) sp.map.dispose();
+          mat.dispose();
+        });
       }
     });
 

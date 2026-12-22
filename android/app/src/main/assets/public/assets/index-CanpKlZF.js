@@ -11978,6 +11978,37 @@ var Cog = createLucideIcon("cog", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var Copy = createLucideIcon("copy", [["rect", {
+	width: "14",
+	height: "14",
+	x: "8",
+	y: "8",
+	rx: "2",
+	ry: "2",
+	key: "17jyea"
+}], ["path", {
+	d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2",
+	key: "zix9uf"
+}]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Crown = createLucideIcon("crown", [["path", {
+	d: "M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z",
+	key: "1vdc57"
+}], ["path", {
+	d: "M5 21h14",
+	key: "11awu3"
+}]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Disc = createLucideIcon("disc", [["circle", {
 	cx: "12",
 	cy: "12",
@@ -12227,6 +12258,46 @@ var Lock = createLucideIcon("lock", [["rect", {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var LogIn = createLucideIcon("log-in", [
+	["path", {
+		d: "m10 17 5-5-5-5",
+		key: "1bsop3"
+	}],
+	["path", {
+		d: "M15 12H3",
+		key: "6jk70r"
+	}],
+	["path", {
+		d: "M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4",
+		key: "u53s6r"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var LogOut = createLucideIcon("log-out", [
+	["path", {
+		d: "m16 17 5-5-5-5",
+		key: "1bji2h"
+	}],
+	["path", {
+		d: "M21 12H9",
+		key: "dn1m92"
+	}],
+	["path", {
+		d: "M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4",
+		key: "1uf3rs"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Maximize2 = createLucideIcon("maximize-2", [
 	["path", {
 		d: "M15 3h6v6",
@@ -12432,6 +12503,46 @@ var RotateCcw = createLucideIcon("rotate-ccw", [["path", {
 	d: "M3 3v5h5",
 	key: "1xhq8a"
 }]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Server = createLucideIcon("server", [
+	["rect", {
+		width: "20",
+		height: "8",
+		x: "2",
+		y: "2",
+		rx: "2",
+		ry: "2",
+		key: "ngkwjq"
+	}],
+	["rect", {
+		width: "20",
+		height: "8",
+		x: "2",
+		y: "14",
+		rx: "2",
+		ry: "2",
+		key: "iecqi9"
+	}],
+	["line", {
+		x1: "6",
+		x2: "6.01",
+		y1: "6",
+		y2: "6",
+		key: "16zg32"
+	}],
+	["line", {
+		x1: "6",
+		x2: "6.01",
+		y1: "18",
+		y2: "18",
+		key: "nzw8ys"
+	}]
+]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -12752,6 +12863,32 @@ var Truck = createLucideIcon("truck", [
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var Users = createLucideIcon("users", [
+	["path", {
+		d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2",
+		key: "1yyitq"
+	}],
+	["path", {
+		d: "M16 3.128a4 4 0 0 1 0 7.744",
+		key: "16gr8j"
+	}],
+	["path", {
+		d: "M22 21v-2a4 4 0 0 0-3-3.87",
+		key: "kshegd"
+	}],
+	["circle", {
+		cx: "9",
+		cy: "7",
+		r: "4",
+		key: "nufk8"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Volume2 = createLucideIcon("volume-2", [
 	["path", {
 		d: "M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z",
@@ -12826,6 +12963,30 @@ var WifiOff = createLucideIcon("wifi-off", [
 	["path", {
 		d: "m2 2 20 20",
 		key: "1ooewy"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Wifi = createLucideIcon("wifi", [
+	["path", {
+		d: "M12 20h.01",
+		key: "zekei9"
+	}],
+	["path", {
+		d: "M2 8.82a15 15 0 0 1 20 0",
+		key: "dnpr2z"
+	}],
+	["path", {
+		d: "M5 12.859a10 10 0 0 1 14 0",
+		key: "1x1e6c"
+	}],
+	["path", {
+		d: "M8.5 16.429a5 5 0 0 1 7 0",
+		key: "1bycff"
 	}]
 ]);
 /**
@@ -13648,9 +13809,9 @@ function AppUpdateModal({ initialRelease, onReleaseFound, onClose }) {
 	};
 	const isBusy = uiState === "checking" || uiState === "downloading";
 	return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-		className: "fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/85 p-3 sm:p-4 overflow-y-auto racing-scroll",
+		className: "fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/85 safe-pad sm:p-4 overflow-y-auto racing-scroll",
 		children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-			className: "w-full max-w-md max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up text-[#eef2f5]",
+			className: "w-full max-w-md max-h-[calc(100dvh-1rem)] sm:max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up text-[#eef2f5]",
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "flex items-center justify-between gap-3 px-4 py-3 sm:px-5 sm:py-3.5 border-b border-white/10 bg-[#141d28] shrink-0",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -16315,6 +16476,126 @@ var DEFAULT_HUD_LAYOUT = {
 		visible: true
 	}
 };
+var PORTRAIT_HUD_LAYOUT = {
+	topLeft: {
+		xPct: 2,
+		yPct: 2,
+		scale: .92,
+		visible: true
+	},
+	minimap: {
+		xPct: 48,
+		yPct: 2,
+		scale: .88,
+		visible: true
+	},
+	topRight: {
+		xPct: 98,
+		yPct: 2,
+		scale: .92,
+		visible: true
+	},
+	actions: {
+		xPct: 3,
+		yPct: 73,
+		scale: .92,
+		visible: true
+	},
+	cluster: {
+		xPct: 97,
+		yPct: 73,
+		scale: .88,
+		visible: true
+	},
+	steering: {
+		xPct: 2,
+		yPct: 98,
+		scale: .96,
+		visible: true
+	},
+	shifter: {
+		xPct: 58,
+		yPct: 98,
+		scale: .9,
+		visible: true
+	},
+	pedals: {
+		xPct: 98,
+		yPct: 98,
+		scale: .94,
+		visible: true
+	}
+};
+var COMPACT_LANDSCAPE_HUD_LAYOUT = {
+	topLeft: {
+		xPct: 1.5,
+		yPct: 2.5,
+		scale: .92,
+		visible: true
+	},
+	minimap: {
+		xPct: 23,
+		yPct: 2.5,
+		scale: .86,
+		visible: true
+	},
+	topRight: {
+		xPct: 98.5,
+		yPct: 2.5,
+		scale: .92,
+		visible: true
+	},
+	steering: {
+		xPct: 1.5,
+		yPct: 97.5,
+		scale: .98,
+		visible: true
+	},
+	actions: {
+		xPct: 23,
+		yPct: 96.5,
+		scale: .92,
+		visible: true
+	},
+	cluster: {
+		xPct: 57,
+		yPct: 97.5,
+		scale: .9,
+		visible: true
+	},
+	shifter: {
+		xPct: 81.5,
+		yPct: 97,
+		scale: .92,
+		visible: true
+	},
+	pedals: {
+		xPct: 98.5,
+		yPct: 97.5,
+		scale: .96,
+		visible: true
+	}
+};
+function computeHudViewportFactor(width, height) {
+	if (width < 640 && height >= width) return Math.max(.68, Math.min(.95, width / 430));
+	if (height < 430) return Math.max(.62, Math.min(.78, Math.min(width / 900, height / 460)));
+	if (height < 540 || width < 960) return Math.max(.72, Math.min(.9, Math.min(width / 1040, height / 560)));
+	if (width < 1180) return .92;
+	return 1;
+}
+function isSameAsStandardLayout(layout) {
+	return Object.keys(DEFAULT_HUD_LAYOUT).every((k) => {
+		const a = layout[k];
+		const b = DEFAULT_HUD_LAYOUT[k];
+		return Math.abs(a.xPct - b.xPct) < .2 && Math.abs(a.yPct - b.yPct) < .2 && Math.abs(a.scale - b.scale) < .02 && a.visible === b.visible;
+	});
+}
+function resolveResponsiveHudLayout(saved, width, height) {
+	if (!isSameAsStandardLayout(saved)) return saved;
+	if (width < 640 && height >= width) return PORTRAIT_HUD_LAYOUT;
+	if (height < 540 || width < 960) return COMPACT_LANDSCAPE_HUD_LAYOUT;
+	return DEFAULT_HUD_LAYOUT;
+}
 var HUD_LAYOUT_PRESETS = {
 	estandar: {
 		label: "Estándar",
@@ -29766,6 +30047,605 @@ var BufferGeometry = class BufferGeometry extends EventDispatcher {
 		this.dispatchEvent({ type: "dispose" });
 	}
 };
+/**
+* "Interleaved" means that multiple attributes, possibly of different types,
+* (e.g., position, normal, uv, color) are packed into a single array buffer.
+*
+* An introduction into interleaved arrays can be found here: [Interleaved array basics](https://blog.tojicode.com/2011/05/interleaved-array-basics.html)
+*/
+var InterleavedBuffer = class {
+	/**
+	* Constructs a new interleaved buffer.
+	*
+	* @param {TypedArray} array - A typed array with a shared buffer storing attribute data.
+	* @param {number} stride - The number of typed-array elements per vertex.
+	*/
+	constructor(array, stride) {
+		/**
+		* This flag can be used for type testing.
+		*
+		* @type {boolean}
+		* @readonly
+		* @default true
+		*/
+		this.isInterleavedBuffer = true;
+		/**
+		* A typed array with a shared buffer storing attribute data.
+		*
+		* @type {TypedArray}
+		*/
+		this.array = array;
+		/**
+		* The number of typed-array elements per vertex.
+		*
+		* @type {number}
+		*/
+		this.stride = stride;
+		/**
+		* The total number of elements in the array
+		*
+		* @type {number}
+		* @readonly
+		*/
+		this.count = array !== void 0 ? array.length / stride : 0;
+		/**
+		* Defines the intended usage pattern of the data store for optimization purposes.
+		*
+		* Note: After the initial use of a buffer, its usage cannot be changed. Instead,
+		* instantiate a new one and set the desired usage before the next render.
+		*
+		* @type {(StaticDrawUsage|DynamicDrawUsage|StreamDrawUsage|StaticReadUsage|DynamicReadUsage|StreamReadUsage|StaticCopyUsage|DynamicCopyUsage|StreamCopyUsage)}
+		* @default StaticDrawUsage
+		*/
+		this.usage = StaticDrawUsage;
+		/**
+		* This can be used to only update some components of stored vectors (for example, just the
+		* component related to color). Use the `addUpdateRange()` function to add ranges to this array.
+		*
+		* @type {Array<Object>}
+		*/
+		this.updateRanges = [];
+		/**
+		* A version number, incremented every time the `needsUpdate` is set to `true`.
+		*
+		* @type {number}
+		*/
+		this.version = 0;
+		/**
+		* The UUID of the interleaved buffer.
+		*
+		* @type {string}
+		* @readonly
+		*/
+		this.uuid = generateUUID();
+	}
+	/**
+	* A callback function that is executed after the renderer has transferred the attribute array
+	* data to the GPU.
+	*/
+	onUploadCallback() {}
+	/**
+	* Flag to indicate that this attribute has changed and should be re-sent to
+	* the GPU. Set this to `true` when you modify the value of the array.
+	*
+	* @type {number}
+	* @default false
+	* @param {boolean} value
+	*/
+	set needsUpdate(value) {
+		if (value === true) this.version++;
+	}
+	/**
+	* Sets the usage of this interleaved buffer.
+	*
+	* @param {(StaticDrawUsage|DynamicDrawUsage|StreamDrawUsage|StaticReadUsage|DynamicReadUsage|StreamReadUsage|StaticCopyUsage|DynamicCopyUsage|StreamCopyUsage)} value - The usage to set.
+	* @return {InterleavedBuffer} A reference to this interleaved buffer.
+	*/
+	setUsage(value) {
+		this.usage = value;
+		return this;
+	}
+	/**
+	* Adds a range of data in the data array to be updated on the GPU.
+	*
+	* @param {number} start - Position at which to start update.
+	* @param {number} count - The number of components to update.
+	*/
+	addUpdateRange(start, count) {
+		this.updateRanges.push({
+			start,
+			count
+		});
+	}
+	/**
+	* Clears the update ranges.
+	*/
+	clearUpdateRanges() {
+		this.updateRanges.length = 0;
+	}
+	/**
+	* Copies the values of the given interleaved buffer to this instance.
+	*
+	* @param {InterleavedBuffer} source - The interleaved buffer to copy.
+	* @return {InterleavedBuffer} A reference to this instance.
+	*/
+	copy(source) {
+		this.array = new source.array.constructor(source.array);
+		this.count = source.count;
+		this.stride = source.stride;
+		this.usage = source.usage;
+		return this;
+	}
+	/**
+	* Copies a vector from the given interleaved buffer to this one. The start
+	* and destination position in the attribute buffers are represented by the
+	* given indices.
+	*
+	* @param {number} index1 - The destination index into this interleaved buffer.
+	* @param {InterleavedBuffer} interleavedBuffer - The interleaved buffer to copy from.
+	* @param {number} index2 - The source index into the given interleaved buffer.
+	* @return {InterleavedBuffer} A reference to this instance.
+	*/
+	copyAt(index1, interleavedBuffer, index2) {
+		index1 *= this.stride;
+		index2 *= interleavedBuffer.stride;
+		for (let i = 0, l = this.stride; i < l; i++) this.array[index1 + i] = interleavedBuffer.array[index2 + i];
+		return this;
+	}
+	/**
+	* Sets the given array data in the interleaved buffer.
+	*
+	* @param {(TypedArray|Array)} value - The array data to set.
+	* @param {number} [offset=0] - The offset in this interleaved buffer's array.
+	* @return {InterleavedBuffer} A reference to this instance.
+	*/
+	set(value, offset = 0) {
+		this.array.set(value, offset);
+		return this;
+	}
+	/**
+	* Returns a new interleaved buffer with copied values from this instance.
+	*
+	* @param {Object} [data] - An object with shared array buffers that allows to retain shared structures.
+	* @return {InterleavedBuffer} A clone of this instance.
+	*/
+	clone(data) {
+		if (data.arrayBuffers === void 0) data.arrayBuffers = {};
+		const key = getArrayKey(this.array);
+		if (data.arrayBuffers[key] === void 0) data.arrayBuffers[key] = this.array.slice(0).buffer;
+		const array = new this.array.constructor(data.arrayBuffers[key]);
+		const ib = new this.constructor(array, this.stride);
+		ib.setUsage(this.usage);
+		return ib;
+	}
+	/**
+	* Sets the given callback function that is executed after the Renderer has transferred
+	* the array data to the GPU. Can be used to perform clean-up operations after
+	* the upload when data are not needed anymore on the CPU side.
+	*
+	* @param {Function} callback - The `onUpload()` callback.
+	* @return {InterleavedBuffer} A reference to this instance.
+	*/
+	onUpload(callback) {
+		this.onUploadCallback = callback;
+		return this;
+	}
+	/**
+	* Serializes the interleaved buffer into JSON.
+	*
+	* @param {Object} [data] - An optional value holding meta information about the serialization.
+	* @return {Object} A JSON object representing the serialized interleaved buffer.
+	*/
+	toJSON(data) {
+		if (data.arrayBuffers === void 0) data.arrayBuffers = {};
+		const key = getArrayKey(this.array);
+		if (data.arrayBuffers[key] === void 0) data.arrayBuffers[key] = Array.from(new Uint32Array(this.array.slice(0).buffer));
+		const json = {
+			uuid: this.uuid,
+			buffer: key,
+			type: this.array.constructor.name,
+			stride: this.stride
+		};
+		json.usage = this.usage;
+		return json;
+	}
+};
+function getArrayKey(array) {
+	if (array.buffer._uuid === void 0) array.buffer._uuid = generateUUID();
+	if (array.byteOffset === 0 && array.byteLength === array.buffer.byteLength) return array.buffer._uuid;
+	return array.buffer._uuid + ":" + array.byteOffset + ":" + array.byteLength;
+}
+var _vector$8 = /*@__PURE__*/ new Vector3();
+/**
+* An alternative version of a buffer attribute with interleaved data. Interleaved
+* attributes share a common interleaved data storage ({@link InterleavedBuffer}) and refer with
+* different offsets into the buffer.
+*/
+var InterleavedBufferAttribute = class InterleavedBufferAttribute {
+	/**
+	* Constructs a new interleaved buffer attribute.
+	*
+	* @param {InterleavedBuffer} interleavedBuffer - The buffer holding the interleaved data.
+	* @param {number} itemSize - The item size.
+	* @param {number} offset - The attribute offset into the buffer.
+	* @param {boolean} [normalized=false] - Whether the data are normalized or not.
+	*/
+	constructor(interleavedBuffer, itemSize, offset, normalized = false) {
+		/**
+		* This flag can be used for type testing.
+		*
+		* @type {boolean}
+		* @readonly
+		* @default true
+		*/
+		this.isInterleavedBufferAttribute = true;
+		/**
+		* The name of the buffer attribute.
+		*
+		* @type {string}
+		*/
+		this.name = "";
+		/**
+		* The buffer holding the interleaved data.
+		*
+		* @type {InterleavedBuffer}
+		*/
+		this.data = interleavedBuffer;
+		/**
+		* The item size, see {@link BufferAttribute#itemSize}.
+		*
+		* @type {number}
+		*/
+		this.itemSize = itemSize;
+		/**
+		* The attribute offset into the buffer.
+		*
+		* @type {number}
+		*/
+		this.offset = offset;
+		/**
+		* Whether the data are normalized or not, see {@link BufferAttribute#normalized}
+		*
+		* @type {InterleavedBuffer}
+		*/
+		this.normalized = normalized;
+		/**
+		* Cached normalization factor, see {@link MathUtils#getNormalizationScale}.
+		*
+		* @private
+		* @type {number|undefined}
+		*/
+		this._normalizationScale = interleavedBuffer !== void 0 ? getNormalizationScale(interleavedBuffer.array) : void 0;
+	}
+	/**
+	* The item count of this buffer attribute.
+	*
+	* @type {number}
+	* @readonly
+	*/
+	get count() {
+		return this.data.count;
+	}
+	/**
+	* The array holding the interleaved buffer attribute data.
+	*
+	* @type {TypedArray}
+	*/
+	get array() {
+		return this.data.array;
+	}
+	/**
+	* Flag to indicate that this attribute has changed and should be re-sent to
+	* the GPU. Set this to `true` when you modify the value of the array.
+	*
+	* @type {number}
+	* @default false
+	* @param {boolean} value
+	*/
+	set needsUpdate(value) {
+		this.data.needsUpdate = value;
+	}
+	/**
+	* Applies the given 4x4 matrix to the given attribute. Only works with
+	* item size `3`.
+	*
+	* @param {Matrix4} m - The matrix to apply.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	applyMatrix4(m) {
+		for (let i = 0, l = this.data.count; i < l; i++) {
+			_vector$8.fromBufferAttribute(this, i);
+			_vector$8.applyMatrix4(m);
+			this.setXYZ(i, _vector$8.x, _vector$8.y, _vector$8.z);
+		}
+		return this;
+	}
+	/**
+	* Applies the given 3x3 normal matrix to the given attribute. Only works with
+	* item size `3`.
+	*
+	* @param {Matrix3} m - The normal matrix to apply.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	applyNormalMatrix(m) {
+		for (let i = 0, l = this.count; i < l; i++) {
+			_vector$8.fromBufferAttribute(this, i);
+			_vector$8.applyNormalMatrix(m);
+			this.setXYZ(i, _vector$8.x, _vector$8.y, _vector$8.z);
+		}
+		return this;
+	}
+	/**
+	* Applies the given 4x4 matrix to the given attribute. Only works with
+	* item size `3` and with direction vectors.
+	*
+	* @param {Matrix4} m - The matrix to apply.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	transformDirection(m) {
+		for (let i = 0, l = this.count; i < l; i++) {
+			_vector$8.fromBufferAttribute(this, i);
+			_vector$8.transformDirection(m);
+			this.setXYZ(i, _vector$8.x, _vector$8.y, _vector$8.z);
+		}
+		return this;
+	}
+	/**
+	* Returns the given component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} component - The component index.
+	* @return {number} The returned value.
+	*/
+	getComponent(index, component) {
+		let value = this.array[index * this.data.stride + this.offset + component];
+		if (this.normalized) value = this._denormalize(value);
+		return value;
+	}
+	/**
+	* Sets the given value to the given component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} component - The component index.
+	* @param {number} value - The value to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setComponent(index, component, value) {
+		if (this.normalized) value = this._normalize(value);
+		this.data.array[index * this.data.stride + this.offset + component] = value;
+		return this;
+	}
+	/**
+	* Sets the x component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} x - The value to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setX(index, x) {
+		if (this.normalized) x = this._normalize(x);
+		this.data.array[index * this.data.stride + this.offset] = x;
+		return this;
+	}
+	/**
+	* Sets the y component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} y - The value to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setY(index, y) {
+		if (this.normalized) y = this._normalize(y);
+		this.data.array[index * this.data.stride + this.offset + 1] = y;
+		return this;
+	}
+	/**
+	* Sets the z component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} z - The value to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setZ(index, z) {
+		if (this.normalized) z = this._normalize(z);
+		this.data.array[index * this.data.stride + this.offset + 2] = z;
+		return this;
+	}
+	/**
+	* Sets the w component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} w - The value to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setW(index, w) {
+		if (this.normalized) w = this._normalize(w);
+		this.data.array[index * this.data.stride + this.offset + 3] = w;
+		return this;
+	}
+	/**
+	* Returns the x component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @return {number} The x component.
+	*/
+	getX(index) {
+		let x = this.data.array[index * this.data.stride + this.offset];
+		if (this.normalized) x = this._denormalize(x);
+		return x;
+	}
+	/**
+	* Returns the y component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @return {number} The y component.
+	*/
+	getY(index) {
+		let y = this.data.array[index * this.data.stride + this.offset + 1];
+		if (this.normalized) y = this._denormalize(y);
+		return y;
+	}
+	/**
+	* Returns the z component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @return {number} The z component.
+	*/
+	getZ(index) {
+		let z = this.data.array[index * this.data.stride + this.offset + 2];
+		if (this.normalized) z = this._denormalize(z);
+		return z;
+	}
+	/**
+	* Returns the w component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @return {number} The w component.
+	*/
+	getW(index) {
+		let w = this.data.array[index * this.data.stride + this.offset + 3];
+		if (this.normalized) w = this._denormalize(w);
+		return w;
+	}
+	/**
+	* Sets the x and y component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} x - The value for the x component to set.
+	* @param {number} y - The value for the y component to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setXY(index, x, y) {
+		index = index * this.data.stride + this.offset;
+		if (this.normalized) {
+			x = this._normalize(x);
+			y = this._normalize(y);
+		}
+		this.data.array[index + 0] = x;
+		this.data.array[index + 1] = y;
+		return this;
+	}
+	/**
+	* Sets the x, y and z component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} x - The value for the x component to set.
+	* @param {number} y - The value for the y component to set.
+	* @param {number} z - The value for the z component to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setXYZ(index, x, y, z) {
+		index = index * this.data.stride + this.offset;
+		if (this.normalized) {
+			x = this._normalize(x);
+			y = this._normalize(y);
+			z = this._normalize(z);
+		}
+		this.data.array[index + 0] = x;
+		this.data.array[index + 1] = y;
+		this.data.array[index + 2] = z;
+		return this;
+	}
+	/**
+	* Sets the x, y, z and w component of the vector at the given index.
+	*
+	* @param {number} index - The index into the buffer attribute.
+	* @param {number} x - The value for the x component to set.
+	* @param {number} y - The value for the y component to set.
+	* @param {number} z - The value for the z component to set.
+	* @param {number} w - The value for the w component to set.
+	* @return {InterleavedBufferAttribute} A reference to this instance.
+	*/
+	setXYZW(index, x, y, z, w) {
+		index = index * this.data.stride + this.offset;
+		if (this.normalized) {
+			x = this._normalize(x);
+			y = this._normalize(y);
+			z = this._normalize(z);
+			w = this._normalize(w);
+		}
+		this.data.array[index + 0] = x;
+		this.data.array[index + 1] = y;
+		this.data.array[index + 2] = z;
+		this.data.array[index + 3] = w;
+		return this;
+	}
+	/**
+	* Returns a new buffer attribute with copied values from this instance.
+	*
+	* If no parameter is provided, cloning an interleaved buffer attribute will de-interleave buffer data.
+	*
+	* @param {Object} [data] - An object with interleaved buffers that allows to retain the interleaved property.
+	* @return {BufferAttribute|InterleavedBufferAttribute} A clone of this instance.
+	*/
+	clone(data) {
+		if (data === void 0) {
+			log("InterleavedBufferAttribute.clone(): Cloning an interleaved buffer attribute will de-interleave buffer data.");
+			const array = [];
+			for (let i = 0; i < this.count; i++) {
+				const index = i * this.data.stride + this.offset;
+				for (let j = 0; j < this.itemSize; j++) array.push(this.data.array[index + j]);
+			}
+			return new BufferAttribute(new this.array.constructor(array), this.itemSize, this.normalized);
+		} else {
+			if (data.interleavedBuffers === void 0) data.interleavedBuffers = {};
+			if (data.interleavedBuffers[this.data.uuid] === void 0) data.interleavedBuffers[this.data.uuid] = this.data.clone(data);
+			return new InterleavedBufferAttribute(data.interleavedBuffers[this.data.uuid], this.itemSize, this.offset, this.normalized);
+		}
+	}
+	/**
+	* Serializes the buffer attribute into JSON.
+	*
+	* If no parameter is provided, cloning an interleaved buffer attribute will de-interleave buffer data.
+	*
+	* @param {Object} [data] - An optional value holding meta information about the serialization.
+	* @return {Object} A JSON object representing the serialized buffer attribute.
+	*/
+	toJSON(data) {
+		if (data === void 0) {
+			log("InterleavedBufferAttribute.toJSON(): Serializing an interleaved buffer attribute will de-interleave buffer data.");
+			const array = [];
+			for (let i = 0; i < this.count; i++) {
+				const index = i * this.data.stride + this.offset;
+				for (let j = 0; j < this.itemSize; j++) array.push(this.data.array[index + j]);
+			}
+			return {
+				itemSize: this.itemSize,
+				type: this.array.constructor.name,
+				array,
+				normalized: this.normalized
+			};
+		} else {
+			if (data.interleavedBuffers === void 0) data.interleavedBuffers = {};
+			if (data.interleavedBuffers[this.data.uuid] === void 0) data.interleavedBuffers[this.data.uuid] = this.data.toJSON(data);
+			return {
+				isInterleavedBufferAttribute: true,
+				itemSize: this.itemSize,
+				data: this.data.uuid,
+				offset: this.offset,
+				normalized: this.normalized
+			};
+		}
+	}
+	/**
+	* Denormalizes the value using cached normalization factor.
+	*
+	* @private
+	*/
+	_denormalize(value) {
+		const scale = this._normalizationScale;
+		return scale !== void 0 ? Math.max(value / scale, -1) : denormalize(value, this.data.array);
+	}
+	/**
+	* Normalizes the value using cached normalization factor.
+	*
+	* @private
+	*/
+	_normalize(value) {
+		const scale = this._normalizationScale;
+		return scale !== void 0 ? Math.round(value * scale) : normalize(value, this.data.array);
+	}
+};
 var _vector1 = /*@__PURE__*/ new Vector3();
 var _vector2 = /*@__PURE__*/ new Vector3();
 var _normalMatrix = /*@__PURE__*/ new Matrix3();
@@ -30965,6 +31845,307 @@ var Material = class extends EventDispatcher {
 		if (value === true) this.version++;
 	}
 };
+/**
+* A material for rendering instances of {@link Sprite}.
+*
+* ```js
+* const map = new THREE.TextureLoader().load( 'textures/sprite.png' );
+* const material = new THREE.SpriteMaterial( { map: map, color: 0xffffff } );
+*
+* const sprite = new THREE.Sprite( material );
+* sprite.scale.set(200, 200, 1)
+* scene.add( sprite );
+* ```
+*
+* @augments Material
+*/
+var SpriteMaterial = class extends Material {
+	/**
+	* Constructs a new sprite material.
+	*
+	* @param {Object} [parameters] - An object with one or more properties
+	* defining the material's appearance. Any property of the material
+	* (including any property from inherited materials) can be passed
+	* in here. Color values can be passed any type of value accepted
+	* by {@link Color#set}.
+	*/
+	constructor(parameters) {
+		super();
+		/**
+		* This flag can be used for type testing.
+		*
+		* @type {boolean}
+		* @readonly
+		* @default true
+		*/
+		this.isSpriteMaterial = true;
+		this.type = "SpriteMaterial";
+		/**
+		* Color of the material.
+		*
+		* @type {Color}
+		* @default (1,1,1)
+		*/
+		this.color = new Color(0xffffff);
+		/**
+		* The color map. May optionally include an alpha channel, typically combined
+		* with {@link Material#transparent} or {@link Material#alphaTest}. The texture map
+		* color is modulated by the diffuse `color`.
+		*
+		* `map` represents color data, and the texture must be assigned a
+		* {@link Texture#colorSpace}. Most `map` textures set
+		* `texture.colorSpace = SRGBColorSpace`.
+		*
+		* @type {?Texture}
+		* @default null
+		*/
+		this.map = null;
+		/**
+		* The alpha map is a grayscale texture that controls the opacity across the
+		* surface (black: fully transparent; white: fully opaque).
+		*
+		* Only the color of the texture is used, ignoring the alpha channel if one
+		* exists. For RGB and RGBA textures, the renderer will use the green channel
+		* when sampling this texture due to the extra bit of precision provided for
+		* green in DXT-compressed and uncompressed RGB 565 formats. Luminance-only and
+		* luminance/alpha textures will also still work as expected.
+		*
+		* `alphaMap` represents non-color data. Any texture assigned must have
+		* `texture.colorSpace = NoColorSpace` (default).
+		*
+		* @type {?Texture}
+		* @default null
+		*/
+		this.alphaMap = null;
+		/**
+		* The rotation of the sprite in radians.
+		*
+		* @type {number}
+		* @default 0
+		*/
+		this.rotation = 0;
+		/**
+		* Specifies whether size of the sprite is attenuated by the camera depth (perspective camera only).
+		*
+		* @type {boolean}
+		* @default true
+		*/
+		this.sizeAttenuation = true;
+		/**
+		* Overwritten since sprite materials are transparent
+		* by default.
+		*
+		* @type {boolean}
+		* @default true
+		*/
+		this.transparent = true;
+		/**
+		* Whether the material is affected by fog or not.
+		*
+		* @type {boolean}
+		* @default true
+		*/
+		this.fog = true;
+		this.setValues(parameters);
+	}
+	copy(source) {
+		super.copy(source);
+		this.color.copy(source.color);
+		this.map = source.map;
+		this.alphaMap = source.alphaMap;
+		this.rotation = source.rotation;
+		this.sizeAttenuation = source.sizeAttenuation;
+		this.fog = source.fog;
+		return this;
+	}
+};
+var _geometry;
+var _intersectPoint = /*@__PURE__*/ new Vector3();
+var _worldScale = /*@__PURE__*/ new Vector3();
+var _mvPosition = /*@__PURE__*/ new Vector3();
+var _alignedPosition = /*@__PURE__*/ new Vector2();
+var _rotatedPosition = /*@__PURE__*/ new Vector2();
+var _viewWorldMatrix = /*@__PURE__*/ new Matrix4();
+var _vA$1 = /*@__PURE__*/ new Vector3();
+var _vB$1 = /*@__PURE__*/ new Vector3();
+var _vC$1 = /*@__PURE__*/ new Vector3();
+var _uvA = /*@__PURE__*/ new Vector2();
+var _uvB = /*@__PURE__*/ new Vector2();
+var _uvC = /*@__PURE__*/ new Vector2();
+/**
+* A sprite is a plane that always faces towards the camera, generally with a
+* partially transparent texture applied.
+*
+* Sprites do not cast shadows, setting {@link Object3D#castShadow} to `true` will
+* have no effect.
+*
+* ```js
+* const map = new THREE.TextureLoader().load( 'sprite.png' );
+* const material = new THREE.SpriteMaterial( { map: map } );
+*
+* const sprite = new THREE.Sprite( material );
+* scene.add( sprite );
+* ```
+*
+* @augments Object3D
+*/
+var Sprite = class extends Object3D {
+	/**
+	* Constructs a new sprite.
+	*
+	* @param {(SpriteMaterial|SpriteNodeMaterial)} [material] - The sprite material.
+	*/
+	constructor(material = new SpriteMaterial()) {
+		super();
+		/**
+		* This flag can be used for type testing.
+		*
+		* @type {boolean}
+		* @readonly
+		* @default true
+		*/
+		this.isSprite = true;
+		this.type = "Sprite";
+		if (_geometry === void 0) {
+			_geometry = new BufferGeometry();
+			const interleavedBuffer = new InterleavedBuffer(new Float32Array([
+				-.5,
+				-.5,
+				0,
+				0,
+				0,
+				.5,
+				-.5,
+				0,
+				1,
+				0,
+				.5,
+				.5,
+				0,
+				1,
+				1,
+				-.5,
+				.5,
+				0,
+				0,
+				1
+			]), 5);
+			_geometry.setIndex([
+				0,
+				1,
+				2,
+				0,
+				2,
+				3
+			]);
+			_geometry.setAttribute("position", new InterleavedBufferAttribute(interleavedBuffer, 3, 0, false));
+			_geometry.setAttribute("uv", new InterleavedBufferAttribute(interleavedBuffer, 2, 3, false));
+		}
+		/**
+		* The sprite geometry.
+		*
+		* @type {BufferGeometry}
+		*/
+		this.geometry = _geometry;
+		/**
+		* The sprite material.
+		*
+		* @type {(SpriteMaterial|SpriteNodeMaterial)}
+		*/
+		this.material = material;
+		/**
+		* The sprite's anchor point, and the point around which the sprite rotates.
+		* A value of `(0.5, 0.5)` corresponds to the midpoint of the sprite. A value
+		* of `(0, 0)` corresponds to the lower left corner of the sprite.
+		*
+		* @type {Vector2}
+		* @default (0.5,0.5)
+		*/
+		this.center = new Vector2(.5, .5);
+		/**
+		* The number of instances of this sprite.
+		* Can only be used with {@link WebGPURenderer}.
+		*
+		* @type {number}
+		* @default 1
+		*/
+		this.count = 1;
+	}
+	/**
+	* Returns `true` if this sprite intersects the given frustum.
+	*
+	* @param {Frustum|FrustumArray} frustum - The frustum to test.
+	* @return {boolean} Whether this sprite intersects the given frustum or not.
+	*/
+	intersectsFrustum(frustum) {
+		return frustum.intersectsSprite(this);
+	}
+	/**
+	* Computes intersection points between a casted ray and this sprite.
+	*
+	* @param {Raycaster} raycaster - The raycaster.
+	* @param {Array<Object>} intersects - The target array that holds the intersection points.
+	*/
+	raycast(raycaster, intersects) {
+		if (raycaster.camera === null) error("Sprite: \"Raycaster.camera\" needs to be set in order to raycast against sprites.");
+		_worldScale.setFromMatrixScale(this.matrixWorld);
+		_viewWorldMatrix.copy(raycaster.camera.matrixWorld);
+		this.modelViewMatrix.multiplyMatrices(raycaster.camera.matrixWorldInverse, this.matrixWorld);
+		_mvPosition.setFromMatrixPosition(this.modelViewMatrix);
+		if (raycaster.camera.isPerspectiveCamera && this.material.sizeAttenuation === false) _worldScale.multiplyScalar(-_mvPosition.z);
+		const rotation = this.material.rotation;
+		let sin, cos;
+		if (rotation !== 0) {
+			cos = Math.cos(rotation);
+			sin = Math.sin(rotation);
+		}
+		const center = this.center;
+		transformVertex(_vA$1.set(-.5, -.5, 0), _mvPosition, center, _worldScale, sin, cos);
+		transformVertex(_vB$1.set(.5, -.5, 0), _mvPosition, center, _worldScale, sin, cos);
+		transformVertex(_vC$1.set(.5, .5, 0), _mvPosition, center, _worldScale, sin, cos);
+		_uvA.set(0, 0);
+		_uvB.set(1, 0);
+		_uvC.set(1, 1);
+		let intersect = raycaster.ray.intersectTriangle(_vA$1, _vB$1, _vC$1, false, _intersectPoint);
+		if (intersect === null) {
+			transformVertex(_vB$1.set(-.5, .5, 0), _mvPosition, center, _worldScale, sin, cos);
+			_uvB.set(0, 1);
+			intersect = raycaster.ray.intersectTriangle(_vA$1, _vC$1, _vB$1, false, _intersectPoint);
+			if (intersect === null) return;
+		}
+		const distance = raycaster.ray.origin.distanceTo(_intersectPoint);
+		if (distance < raycaster.near || distance > raycaster.far) return;
+		intersects.push({
+			distance,
+			point: _intersectPoint.clone(),
+			uv: Triangle.getInterpolation(_intersectPoint, _vA$1, _vB$1, _vC$1, _uvA, _uvB, _uvC, new Vector2()),
+			face: null,
+			object: this
+		});
+	}
+	copy(source, recursive) {
+		super.copy(source, recursive);
+		if (source.center !== void 0) this.center.copy(source.center);
+		this.material = source.material;
+		return this;
+	}
+	toJSON(meta) {
+		const data = super.toJSON(meta);
+		data.object.center = this.center.toArray();
+		return data;
+	}
+};
+function transformVertex(vertexPosition, mvPosition, center, scale, sin, cos) {
+	_alignedPosition.subVectors(vertexPosition, center).addScalar(.5).multiply(scale);
+	if (sin !== void 0) {
+		_rotatedPosition.x = cos * _alignedPosition.x - sin * _alignedPosition.y;
+		_rotatedPosition.y = sin * _alignedPosition.x + cos * _alignedPosition.y;
+	} else _rotatedPosition.copy(_alignedPosition);
+	vertexPosition.copy(mvPosition);
+	vertexPosition.x += _rotatedPosition.x;
+	vertexPosition.y += _rotatedPosition.y;
+	vertexPosition.applyMatrix4(_viewWorldMatrix);
+}
 var _vector$7 = /*@__PURE__*/ new Vector3();
 var _segCenter = /*@__PURE__*/ new Vector3();
 var _segDir = /*@__PURE__*/ new Vector3();
@@ -55278,7 +56459,7 @@ var INITIAL_BLUEPRINT = {
 	color: "#dc2626",
 	accentColor: "#f8fafc"
 };
-var TIME_OPTIONS = [
+var TIME_OPTIONS$1 = [
 	{
 		id: "auto",
 		label: "Auto Pista"
@@ -55300,7 +56481,7 @@ var TIME_OPTIONS = [
 		label: "Noche"
 	}
 ];
-function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEditor, onUpdateSave, onBack, onStartRace }) {
+function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEditor, onOpenOnline, onUpdateSave, onBack, onStartRace }) {
 	const [rightTab, setRightTab] = import_react.useState("cars");
 	const [tuningSubTab, setTuningSubTab] = import_react.useState("aesthetics");
 	const [carFilter, setCarFilter] = import_react.useState("all");
@@ -55548,21 +56729,34 @@ function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEdit
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 		className: "w-full h-full flex flex-col bg-[#090d11] text-[#eef2f5] overflow-hidden",
 		children: [/* @__PURE__ */ import_jsx_runtime.jsxs("header", {
-			className: "flex items-center justify-between gap-2 px-3 sm:px-5 py-2.5 border-b border-white/10 bg-[#0d131a] shrink-0 overflow-x-auto racing-scroll",
+			className: "flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 safe-x safe-top pb-2 border-b border-white/10 bg-[#0d131a] shrink-0",
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "flex items-center gap-2.5 shrink-0",
+				className: "flex items-center gap-2 min-w-0",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 					type: "button",
 					onClick: onBack,
-					className: "flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-xs font-semibold cursor-pointer whitespace-nowrap",
-					children: [/* @__PURE__ */ import_jsx_runtime.jsx(ArrowLeft, { className: "w-3.5 h-3.5" }), "Inicio"]
+					className: "flex items-center gap-1 px-2 py-1.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-xs font-semibold cursor-pointer whitespace-nowrap shrink-0",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx(ArrowLeft, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+						className: "hidden sm:inline",
+						children: "Inicio"
+					})]
 				}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-					className: "font-display text-lg sm:text-2xl font-extrabold tracking-tight uppercase whitespace-nowrap",
+					className: "font-display text-base sm:text-2xl font-extrabold tracking-tight uppercase truncate",
 					children: "Garaje y Tienda"
 				})]
 			}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "flex items-center gap-1.5 sm:gap-2 shrink-0",
 				children: [
+					/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						onClick: onOpenOnline,
+						title: "Jugar online con otras personas y ver marcadores",
+						className: "flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#0b2a3c] hover:bg-[#113d57] border border-[#38bdf8]/60 text-xs font-extrabold text-[#e0f2fe] cursor-pointer whitespace-nowrap",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Users, { className: "w-3.5 h-3.5 text-[#38bdf8]" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+							className: "hidden sm:inline",
+							children: "Online"
+						})]
+					}),
 					/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 						type: "button",
 						onClick: onOpenLayoutEditor,
@@ -55610,9 +56804,9 @@ function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEdit
 		}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 			className: "flex-1 min-h-0 flex flex-col lg:flex-row [@media(max-height:540px)_and_(min-width:540px)]:flex-row overflow-hidden",
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("section", {
-				className: "lg:w-[44%] [@media(max-height:540px)_and_(min-width:540px)]:w-[42%] flex flex-col border-b lg:border-b-0 lg:border-r [@media(max-height:540px)_and_(min-width:540px)]:border-b-0 [@media(max-height:540px)_and_(min-width:540px)]:border-r border-white/10 shrink-0 lg:shrink bg-[#090d11] max-h-[44dvh] lg:max-h-none [@media(max-height:540px)_and_(min-width:540px)]:max-h-none overflow-y-auto racing-scroll",
+				className: "lg:w-[44%] [@media(max-height:540px)_and_(min-width:540px)]:w-[40%] flex flex-col border-b lg:border-b-0 lg:border-r [@media(max-height:540px)_and_(min-width:540px)]:border-b-0 [@media(max-height:540px)_and_(min-width:540px)]:border-r border-white/10 shrink-0 lg:shrink bg-[#090d11] max-h-[41dvh] lg:max-h-none [@media(max-height:540px)_and_(min-width:540px)]:max-h-none overflow-y-auto racing-scroll",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: "relative h-[155px] sm:h-[210px] lg:flex-1 lg:min-h-[210px] [@media(max-height:540px)_and_(min-width:540px)]:flex-1 [@media(max-height:540px)_and_(min-width:540px)]:min-h-[140px] shrink-0",
+					className: "relative h-[132px] sm:h-[200px] lg:flex-1 lg:min-h-[210px] [@media(max-height:540px)_and_(min-width:540px)]:flex-1 [@media(max-height:540px)_and_(min-width:540px)]:min-h-[120px] shrink-0",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Showroom3DCanvas, {
 						carId: showroomCar.id,
 						carDef: showroomCar,
@@ -55671,7 +56865,7 @@ function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEdit
 							children: showroomCar.description
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "grid grid-cols-4 gap-2 sm:gap-3 text-xs",
+							className: "grid grid-cols-2 sm:grid-cols-4 gap-x-3 gap-y-1.5 sm:gap-3 text-xs",
 							children: [
 								/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 									className: "flex justify-between text-[10px] sm:text-[11px] text-[#eef2f5]/65 mb-0.5",
@@ -56578,7 +57772,7 @@ function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEdit
 												children: [/* @__PURE__ */ import_jsx_runtime.jsx(Clock$1, { className: "w-3.5 h-3.5 text-[#f59e0b]" }), "Horario"]
 											}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 												className: "flex flex-wrap items-center gap-1",
-												children: TIME_OPTIONS.map((opt) => /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+												children: TIME_OPTIONS$1.map((opt) => /* @__PURE__ */ import_jsx_runtime.jsx("button", {
 													type: "button",
 													onClick: () => setTimeOfDay(opt.id),
 													className: `px-2.5 py-1 rounded-md text-xs font-semibold cursor-pointer ${timeOfDay === opt.id ? "bg-[#f59e0b] text-[#090d11]" : "bg-[#090d11] text-[#eef2f5]/70 hover:text-white border border-white/10"}`,
@@ -56612,9 +57806,9 @@ function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEdit
 						]
 					}),
 					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "px-3 sm:px-5 py-2.5 sm:py-3 border-t border-white/10 bg-[#0d131a] flex flex-wrap items-center justify-between gap-2 shrink-0",
+						className: "safe-x safe-bottom pt-2 border-t border-white/10 bg-[#0d131a] flex flex-wrap items-center justify-between gap-2 shrink-0",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "text-xs text-[#eef2f5]/75 min-w-0",
+							className: "text-xs text-[#eef2f5]/75 min-w-0 flex-1 basis-[140px]",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 								className: "font-semibold text-[#eef2f5] truncate",
 								children: [
@@ -56636,7 +57830,7 @@ function GarageScreen({ save, isFullscreen, onToggleFullscreen, onOpenLayoutEdit
 								]
 							})]
 						}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center gap-2 shrink-0",
+							className: "flex items-center justify-end gap-2 shrink-0 ml-auto",
 							children: [rightTab !== "tracks" && /* @__PURE__ */ import_jsx_runtime.jsx("button", {
 								type: "button",
 								onClick: () => setRightTab("tracks"),
@@ -56673,10 +57867,33 @@ var WIDGET_IDS$1 = [
 	"pedals"
 ];
 function HudLayoutModal({ layout, onSave, onClose }) {
-	const [draft, setDraft] = import_react.useState(() => structuredClone(layout));
+	const [stageSize, setStageSize] = import_react.useState(() => ({
+		w: typeof window !== "undefined" ? window.innerWidth : 1280,
+		h: typeof window !== "undefined" ? window.innerHeight : 720
+	}));
+	const [draft, setDraft] = import_react.useState(() => structuredClone(resolveResponsiveHudLayout(layout, typeof window !== "undefined" ? window.innerWidth : 1280, typeof window !== "undefined" ? window.innerHeight : 720)));
 	const [selectedId, setSelectedId] = import_react.useState("steering");
 	const stageRef = import_react.useRef(null);
 	const dragRef = import_react.useRef(null);
+	import_react.useEffect(() => {
+		const updateSize = () => {
+			const stage = stageRef.current;
+			const w = stage?.clientWidth || window.innerWidth;
+			const h = stage?.clientHeight || window.innerHeight;
+			setStageSize({
+				w,
+				h
+			});
+		};
+		updateSize();
+		window.addEventListener("resize", updateSize);
+		window.addEventListener("orientationchange", updateSize);
+		return () => {
+			window.removeEventListener("resize", updateSize);
+			window.removeEventListener("orientationchange", updateSize);
+		};
+	}, []);
+	const viewportFactor = computeHudViewportFactor(stageSize.w, stageSize.h);
 	const selectedCfg = draft[selectedId];
 	const handlePointerDownWidget = (id, e) => {
 		e.stopPropagation();
@@ -56848,7 +58065,7 @@ function HudLayoutModal({ layout, onSave, onClose }) {
 		className: "fixed inset-0 z-50 flex flex-col bg-[#090d11] text-[#eef2f5] overflow-hidden",
 		children: [
 			/* @__PURE__ */ import_jsx_runtime.jsxs("header", {
-				className: "flex flex-wrap items-center justify-between gap-2 px-3 sm:px-5 py-2.5 border-b border-white/10 bg-[#0d131a] shrink-0",
+				className: "flex flex-wrap items-center justify-between gap-2 safe-x safe-top pb-2 border-b border-white/10 bg-[#0d131a] shrink-0",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: "flex items-center gap-2 min-w-0",
 					children: [
@@ -56901,16 +58118,19 @@ function HudLayoutModal({ layout, onSave, onClose }) {
 				}), WIDGET_IDS$1.map((id) => {
 					const cfg = draft[id];
 					const isSelected = selectedId === id;
+					const clampedX = Math.max(0, Math.min(100, cfg.xPct));
+					const clampedY = Math.max(0, Math.min(100, cfg.yPct));
+					const effectiveScale = Math.min(1.5, Math.max(.45, cfg.scale * viewportFactor));
 					return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 						onPointerDown: (e) => handlePointerDownWidget(id, e),
 						onPointerMove: (e) => handlePointerMoveWidget(id, e),
 						onPointerUp: () => handlePointerUpWidget(id),
 						onPointerCancel: () => handlePointerUpWidget(id),
 						style: {
-							left: `${cfg.xPct}%`,
-							top: `${cfg.yPct}%`,
-							transform: `translate(-${cfg.xPct}%, -${cfg.yPct}%) scale(${cfg.scale})`,
-							transformOrigin: `${cfg.xPct}% ${cfg.yPct}%`
+							left: `${clampedX}%`,
+							top: `${clampedY}%`,
+							transform: `translate(-${clampedX}%, -${clampedY}%) scale(${effectiveScale})`,
+							transformOrigin: `${clampedX}% ${clampedY}%`
 						},
 						className: `absolute cursor-move touch-none rounded-xl p-1 transition-opacity ${isSelected ? "ring-2 ring-[#f59e0b] z-20 bg-[#f59e0b]/10" : "ring-1 ring-white/25 z-10 hover:ring-[#38bdf8]"} ${cfg.visible ? "opacity-100" : "opacity-35"}`,
 						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -56934,16 +58154,16 @@ function HudLayoutModal({ layout, onSave, onClose }) {
 				})]
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsx("footer", {
-				className: "border-t border-white/10 bg-[#0d131a] px-3 sm:px-5 py-2.5 shrink-0 overflow-x-auto racing-scroll",
+				className: "border-t border-white/10 bg-[#0d131a] safe-x safe-bottom pt-2 shrink-0 overflow-hidden",
 				children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: "flex flex-wrap items-center justify-between gap-3 min-w-max sm:min-w-0",
+					className: "flex flex-wrap items-center justify-between gap-2 w-full",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "flex items-center gap-3",
+						className: "flex flex-wrap items-center gap-2 min-w-0 max-w-full",
 						children: [
 							/* @__PURE__ */ import_jsx_runtime.jsx("select", {
 								value: selectedId,
 								onChange: (e) => setSelectedId(e.target.value),
-								className: "bg-[#16202a] border border-white/15 rounded-lg px-2.5 py-1.5 text-xs font-bold text-[#eef2f5] cursor-pointer",
+								className: "bg-[#16202a] border border-white/15 rounded-lg px-2 py-1.5 text-xs font-bold text-[#eef2f5] cursor-pointer max-w-[170px]",
 								children: WIDGET_IDS$1.map((id) => /* @__PURE__ */ import_jsx_runtime.jsx("option", {
 									value: id,
 									children: HUD_WIDGET_LABELS[id]
@@ -56976,14 +58196,14 @@ function HudLayoutModal({ layout, onSave, onClose }) {
 							})
 						]
 					}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "flex items-center gap-1.5",
+						className: "flex items-center gap-1.5 overflow-x-auto racing-scroll max-w-full pb-0.5",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-							className: "text-[11px] text-[#eef2f5]/60 mr-1",
+							className: "text-[11px] text-[#eef2f5]/60 mr-0.5 shrink-0",
 							children: "Diseños:"
 						}), Object.entries(HUD_LAYOUT_PRESETS).map(([key, preset]) => /* @__PURE__ */ import_jsx_runtime.jsx("button", {
 							type: "button",
-							onClick: () => setDraft(structuredClone(preset.layout)),
-							className: "px-2.5 py-1 rounded-md bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[11px] font-semibold cursor-pointer whitespace-nowrap",
+							onClick: () => setDraft(structuredClone(resolveResponsiveHudLayout(preset.layout, stageSize.w, stageSize.h))),
+							className: "px-2.5 py-1 rounded-md bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[11px] font-semibold cursor-pointer whitespace-nowrap shrink-0",
 							children: preset.label
 						}, key))]
 					})]
@@ -57075,12 +58295,1089 @@ function OfflineIndicator() {
 		children: [/* @__PURE__ */ import_jsx_runtime.jsx(WifiOff, { className: "w-3.5 h-3.5 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "Sin conexión · Modo local activo" })]
 	});
 }
+// src/game/multiplayerClient.ts
+var NICKNAME_KEY = "poligon_racing_nickname";
+var SERVER_URL_KEY = "poligon_racing_server_url";
+function loadSavedNickname() {
+	try {
+		const saved = localStorage.getItem(NICKNAME_KEY);
+		if (saved && saved.trim()) return saved.trim().slice(0, 20);
+	} catch {}
+	return `Piloto${Math.floor(100 + Math.random() * 899)}`;
+}
+function saveNickname(name) {
+	try {
+		localStorage.setItem(NICKNAME_KEY, name.trim().slice(0, 20));
+	} catch {}
+}
+function loadSavedServerUrl() {
+	try {
+		const saved = localStorage.getItem(SERVER_URL_KEY);
+		if (saved && saved.trim()) return saved.trim();
+	} catch {}
+	return "";
+}
+function saveServerUrl(url) {
+	try {
+		const clean = url.trim().replace(/\/+$/, "");
+		if (clean) localStorage.setItem(SERVER_URL_KEY, clean);
+		else localStorage.removeItem(SERVER_URL_KEY);
+	} catch {}
+}
+function resolveHttpBaseUrl() {
+	const custom = loadSavedServerUrl();
+	if (custom) {
+		if (custom.startsWith("ws://")) return `http://${custom.slice(5)}`.replace(/\/ws$/, "");
+		if (custom.startsWith("wss://")) return `https://${custom.slice(6)}`.replace(/\/ws$/, "");
+		return custom.replace(/\/ws$/, "").replace(/\/+$/, "");
+	}
+	if (typeof window !== "undefined" && window.location.origin.startsWith("http")) return window.location.origin;
+	return "";
+}
+function resolveWsUrl() {
+	const custom = loadSavedServerUrl();
+	if (custom) {
+		const clean = custom.replace(/\/+$/, "");
+		if (clean.startsWith("ws://") || clean.startsWith("wss://")) return clean.endsWith("/ws") ? clean : `${clean}/ws`;
+		if (clean.startsWith("http://")) return `ws://${clean.slice(7).replace(/\/ws$/, "")}/ws`;
+		if (clean.startsWith("https://")) return `wss://${clean.slice(8).replace(/\/ws$/, "")}/ws`;
+		return `wss://${clean.replace(/\/ws$/, "")}/ws`;
+	}
+	if (typeof window !== "undefined" && window.location.host) return `${window.location.protocol === "https:" ? "wss:" : "ws:"}//${window.location.host}/ws`;
+	return "";
+}
+async function fetchOnlineLeaderboard(trackId = "all") {
+	const base = resolveHttpBaseUrl();
+	if (!base) return {
+		players: [],
+		matches: [],
+		totalMatches: 0
+	};
+	const qs = encodeURIComponent(trackId || "all");
+	const res = await fetch(`${base}/api/leaderboard?trackId=${qs}`, {
+		method: "GET",
+		headers: { Accept: "application/json" }
+	});
+	if (!res.ok) throw new Error(`HTTP ${res.status}`);
+	return await res.json();
+}
+var MultiplayerClient = class {
+	constructor() {
+		this.ws = null;
+		this.events = {};
+		this.status = "idle";
+		this.playerId = null;
+		this.intentionalClose = false;
+		this.reconnectAttempts = 0;
+		this.reconnectTimer = null;
+		this.pendingMessages = [];
+	}
+	setEvents(events) {
+		this.events = events;
+	}
+	getStatus() {
+		return this.status;
+	}
+	getPlayerId() {
+		return this.playerId;
+	}
+	isConnected() {
+		return this.ws !== null && this.ws.readyState === WebSocket.OPEN;
+	}
+	setStatus(next) {
+		if (this.status === next) return;
+		this.status = next;
+		this.events.onStatus?.(next);
+	}
+	connect() {
+		if (this.ws && (this.ws.readyState === WebSocket.OPEN || this.ws.readyState === WebSocket.CONNECTING)) return;
+		const url = resolveWsUrl();
+		if (!url) {
+			this.setStatus("error");
+			this.events.onError?.("Configura la URL del servidor multijugador para conectar.");
+			return;
+		}
+		this.intentionalClose = false;
+		this.clearReconnectTimer();
+		this.setStatus("connecting");
+		let socket;
+		try {
+			socket = new WebSocket(url);
+		} catch {
+			this.setStatus("error");
+			this.events.onError?.("No se pudo abrir la conexión WebSocket con el servidor.");
+			return;
+		}
+		this.ws = socket;
+		socket.onopen = () => {
+			if (this.ws !== socket) return;
+			this.reconnectAttempts = 0;
+			this.setStatus("connected");
+			while (this.pendingMessages.length > 0 && socket.readyState === WebSocket.OPEN) {
+				const msg = this.pendingMessages.shift();
+				if (msg) socket.send(msg);
+			}
+		};
+		socket.onmessage = (evt) => {
+			if (this.ws !== socket) return;
+			this.handleMessage(typeof evt.data === "string" ? evt.data : "");
+		};
+		socket.onerror = () => {
+			if (this.ws !== socket) return;
+			this.events.onError?.("No hay conexión con el servidor online. Verifica tu red o URL.");
+		};
+		socket.onclose = () => {
+			if (this.ws !== socket) return;
+			this.ws = null;
+			if (this.intentionalClose) {
+				this.setStatus("disconnected");
+				return;
+			}
+			this.setStatus("disconnected");
+			this.scheduleReconnect();
+		};
+	}
+	reconnectNow() {
+		this.disconnect();
+		this.reconnectAttempts = 0;
+		this.connect();
+	}
+	disconnect() {
+		this.intentionalClose = true;
+		this.clearReconnectTimer();
+		this.pendingMessages = [];
+		if (this.ws) {
+			try {
+				this.ws.close();
+			} catch {}
+			this.ws = null;
+		}
+		this.setStatus("disconnected");
+	}
+	clearReconnectTimer() {
+		if (this.reconnectTimer !== null) {
+			window.clearTimeout(this.reconnectTimer);
+			this.reconnectTimer = null;
+		}
+	}
+	scheduleReconnect() {
+		if (this.intentionalClose || this.reconnectAttempts >= 6) return;
+		const delay = Math.min(8e3, 900 * Math.pow(1.6, this.reconnectAttempts));
+		this.reconnectAttempts += 1;
+		this.reconnectTimer = window.setTimeout(() => {
+			this.connect();
+		}, delay);
+	}
+	send(payload, queueIfConnecting = true) {
+		const raw = JSON.stringify(payload);
+		if (this.ws && this.ws.readyState === WebSocket.OPEN) {
+			try {
+				this.ws.send(raw);
+			} catch {}
+			return;
+		}
+		if (queueIfConnecting && this.ws && this.ws.readyState === WebSocket.CONNECTING) {
+			if (this.pendingMessages.length < 16) this.pendingMessages.push(raw);
+		}
+	}
+	handleMessage(raw) {
+		if (!raw) return;
+		let msg;
+		try {
+			const parsed = JSON.parse(raw);
+			if (!parsed || typeof parsed !== "object") return;
+			msg = parsed;
+		} catch {
+			return;
+		}
+		switch (typeof msg.type === "string" ? msg.type : "") {
+			case "welcome":
+				if (typeof msg.playerId === "string") this.playerId = msg.playerId;
+				this.events.onWelcome?.(this.playerId ?? "", Array.isArray(msg.rooms) ? msg.rooms : []);
+				break;
+			case "rooms:list":
+				this.events.onRoomsList?.(Array.isArray(msg.rooms) ? msg.rooms : []);
+				break;
+			case "room:joined":
+				if (typeof msg.playerId === "string") this.playerId = msg.playerId;
+				if (msg.room) this.events.onRoomJoined?.(this.playerId ?? "", msg.room);
+				break;
+			case "room:left":
+				this.events.onRoomLeft?.();
+				break;
+			case "room:state":
+				if (msg.room) this.events.onRoomState?.(msg.room, typeof msg.notice === "string" ? msg.notice : null);
+				break;
+			case "room:returned_lobby":
+				if (msg.room) this.events.onReturnedLobby?.(msg.room);
+				break;
+			case "race:start":
+				if (msg.room && Array.isArray(msg.grid)) this.events.onRaceStart?.({
+					room: msg.room,
+					grid: msg.grid,
+					matchId: typeof msg.matchId === "string" ? msg.matchId : "",
+					startedAtMs: typeof msg.startedAtMs === "number" ? msg.startedAtMs : Date.now()
+				});
+				break;
+			case "race:player_state":
+				if (msg.telemetry) this.events.onRemoteTelemetry?.(msg.telemetry);
+				break;
+			case "race:player_left":
+				if (typeof msg.playerId === "string") this.events.onPlayerLeft?.(msg.playerId, typeof msg.name === "string" ? msg.name : "Piloto");
+				break;
+			case "race:results":
+				if (msg.room) this.events.onRaceResults?.(msg.room, msg.finishedPlayer);
+				break;
+			case "error": if (typeof msg.message === "string") this.events.onError?.(msg.message);
+		}
+	}
+	requestRooms() {
+		this.send({ type: "rooms:request" });
+	}
+	createRoom(player, settings) {
+		this.connect();
+		this.send({
+			type: "room:create",
+			...player,
+			settings
+		});
+	}
+	joinRoom(roomCode, player) {
+		this.connect();
+		this.send({
+			type: "room:join",
+			roomCode: roomCode.trim().toUpperCase(),
+			...player
+		});
+	}
+	quickJoin(player, settings) {
+		this.connect();
+		this.send({
+			type: "room:quick",
+			...player,
+			settings
+		});
+	}
+	leaveRoom() {
+		this.send({ type: "room:leave" }, false);
+	}
+	updatePlayer(player) {
+		this.send({
+			type: "room:update_player",
+			...player
+		}, false);
+	}
+	setReady(ready) {
+		this.send({
+			type: "room:ready",
+			ready
+		}, false);
+	}
+	updateSettings(settings) {
+		this.send({
+			type: "room:update_settings",
+			settings
+		}, false);
+	}
+	startRace() {
+		this.send({ type: "room:start" }, false);
+	}
+	resetLobby() {
+		this.send({ type: "room:reset_lobby" }, false);
+	}
+	sendTelemetry(telemetry) {
+		this.send({
+			type: "race:telemetry",
+			...telemetry
+		}, false);
+	}
+	sendFinish(finishTimeMs, bestLapMs) {
+		this.send({
+			type: "race:finish",
+			finishTimeMs,
+			bestLapMs
+		}, true);
+	}
+};
+// src/components/OnlineModal.tsx
+var TIME_OPTIONS = [
+	{
+		id: "auto",
+		label: "Auto"
+	},
+	{
+		id: "amanecer",
+		label: "Amanecer"
+	},
+	{
+		id: "dia",
+		label: "Día"
+	},
+	{
+		id: "atardecer",
+		label: "Atardecer"
+	},
+	{
+		id: "noche",
+		label: "Noche"
+	}
+];
+function OnlineModal({ initialTab = "rooms", status, error, notice, playerId, nickname, selectedCar, selectedColor, selectedTrackId, rooms, room, onChangeNickname, onClearError, onReconnect, onRefreshRooms, onCreateRoom, onQuickJoin, onJoinRoom, onLeaveRoom, onToggleReady, onUpdateSettings, onStartRace, onClose }) {
+	const [tab, setTab] = import_react.useState(room ? "lobby" : initialTab);
+	const [joinCode, setJoinCode] = import_react.useState("");
+	const [copiedCode, setCopiedCode] = import_react.useState(false);
+	const [showServerConfig, setShowServerConfig] = import_react.useState(false);
+	const [serverUrlDraft, setServerUrlDraft] = import_react.useState(() => loadSavedServerUrl());
+	const [createTrackId, setCreateTrackId] = import_react.useState(selectedTrackId);
+	const [fillWithAi, setFillWithAi] = import_react.useState(true);
+	const [lbTrack, setLbTrack] = import_react.useState("all");
+	const [lbLoading, setLbLoading] = import_react.useState(false);
+	const [lbError, setLbError] = import_react.useState(null);
+	const [lbData, setLbData] = import_react.useState(null);
+	import_react.useEffect(() => {
+		if (room && tab === "rooms") setTab("lobby");
+		else if (!room && tab === "lobby") setTab("rooms");
+	}, [room, tab]);
+	const loadLeaderboard = import_react.useCallback(async (trackFilter) => {
+		setLbLoading(true);
+		setLbError(null);
+		try {
+			const data = await fetchOnlineLeaderboard(trackFilter);
+			setLbData(data);
+		} catch {
+			setLbError("No se pudo cargar el marcador del servidor.");
+		} finally {
+			setLbLoading(false);
+		}
+	}, []);
+	import_react.useEffect(() => {
+		if (tab === "leaderboard") loadLeaderboard(lbTrack);
+	}, [
+		tab,
+		lbTrack,
+		loadLeaderboard
+	]);
+	const myPlayer = room?.players.find((p) => p.id === playerId) ?? null;
+	const isHost = Boolean(room && playerId && room.hostId === playerId);
+	const activeCount = room ? room.players.filter((p) => p.connected).length : 0;
+	const allReady = room ? room.players.filter((p) => p.connected).every((p) => p.ready || p.isHost) : false;
+	const trackLabel = (id) => RACING_TRACKS.find((t) => t.id === id)?.name ?? id;
+	const handleCopyCode = async () => {
+		if (!room) return;
+		try {
+			await navigator.clipboard.writeText(room.code);
+			setCopiedCode(true);
+			window.setTimeout(() => setCopiedCode(false), 1600);
+		} catch {}
+	};
+	const handleSaveServerUrl = () => {
+		saveServerUrl(serverUrlDraft);
+		onReconnect();
+		if (tab === "leaderboard") loadLeaderboard(lbTrack);
+		setShowServerConfig(false);
+	};
+	const buildDefaultSettings = () => ({
+		trackId: createTrackId,
+		mode: "race",
+		timeOfDay: "auto",
+		weather: "despejado",
+		fillWithAi
+	});
+	return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+		className: "fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/88 safe-pad sm:p-4 overflow-y-auto racing-scroll",
+		children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+			className: "w-full max-w-3xl max-h-[calc(100dvh-1rem)] sm:max-h-[90dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up",
+			children: [
+				/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "px-4 sm:px-5 py-3 border-b border-white/10 bg-[#141d28] flex flex-wrap items-center justify-between gap-2 shrink-0",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "flex items-center gap-2.5 min-w-0",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Users, { className: "w-5 h-5 text-[#f59e0b] shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "min-w-0",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+								className: "flex items-center gap-2",
+								children: [/* @__PURE__ */ import_jsx_runtime.jsx("h2", {
+									className: "font-display text-xl sm:text-2xl font-extrabold uppercase tracking-tight leading-none truncate",
+									children: "Multijugador Online"
+								}), status === "connected" ? /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+									className: "flex items-center gap-1 px-2 py-0.5 rounded bg-[#052e16] border border-[#22c55e]/50 text-[10px] font-mono font-bold text-[#86efac]",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(Wifi, { className: "w-3 h-3" }), "EN LÍNEA"]
+								}) : status === "connecting" ? /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+									className: "flex items-center gap-1 px-2 py-0.5 rounded bg-[#451a03] border border-[#f59e0b]/50 text-[10px] font-mono font-bold text-[#fde68a]",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(RefreshCw, { className: "w-3 h-3 animate-spin" }), "CONECTANDO"]
+								}) : /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+									className: "flex items-center gap-1 px-2 py-0.5 rounded bg-[#450a0a] border border-[#ef4444]/50 text-[10px] font-mono font-bold text-[#fca5a5]",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(WifiOff, { className: "w-3 h-3" }), "SIN CONEXIÓN"]
+								})]
+							}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+								className: "text-[11px] font-mono text-[#eef2f5]/60 truncate mt-0.5",
+								children: ["Auto activo: ", selectedCar.name]
+							})]
+						})]
+					}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+						type: "button",
+						onClick: onClose,
+						"aria-label": "Cerrar online",
+						className: "p-2 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[#eef2f5] cursor-pointer shrink-0",
+						children: /* @__PURE__ */ import_jsx_runtime.jsx(X, { className: "w-4 h-4" })
+					})]
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "px-3 sm:px-5 py-2 border-b border-white/10 bg-[#0d131a] flex items-center gap-1.5 overflow-x-auto racing-scroll shrink-0",
+					children: [
+						/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							onClick: () => setTab("rooms"),
+							className: `flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer whitespace-nowrap shrink-0 ${tab === "rooms" ? "bg-[#f59e0b] text-[#090d11]" : "bg-[#16202a] text-[#eef2f5]/80 hover:text-white"}`,
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsx(Flag, { className: "w-3.5 h-3.5" }),
+								"Salas en Vivo (",
+								rooms.length,
+								")"
+							]
+						}),
+						/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							disabled: !room,
+							onClick: () => room && setTab("lobby"),
+							className: `flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap shrink-0 ${tab === "lobby" ? "bg-[#38bdf8] text-[#090d11] cursor-pointer" : room ? "bg-[#16202a] text-[#eef2f5]/80 hover:text-white cursor-pointer" : "bg-[#111820] text-[#eef2f5]/30 cursor-not-allowed"}`,
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsx(Users, { className: "w-3.5 h-3.5" }),
+								"Sala ",
+								room ? `${room.code} (${activeCount}/${room.maxPlayers})` : ""
+							]
+						}),
+						/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							onClick: () => setTab("leaderboard"),
+							className: `flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer whitespace-nowrap shrink-0 ${tab === "leaderboard" ? "bg-[#22c55e] text-[#090d11]" : "bg-[#16202a] text-[#eef2f5]/80 hover:text-white"}`,
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Trophy, { className: "w-3.5 h-3.5" }), "Marcadores"]
+						}),
+						/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							onClick: () => setShowServerConfig((v) => !v),
+							title: "Configurar URL del servidor para APK",
+							className: "ml-auto flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[11px] font-mono text-[#eef2f5]/75 cursor-pointer whitespace-nowrap shrink-0",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Server, { className: "w-3.5 h-3.5 text-[#f59e0b]" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+								className: "hidden sm:inline",
+								children: "Servidor"
+							})]
+						})
+					]
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "flex-1 min-h-0 overflow-y-auto racing-scroll p-3 sm:p-5 space-y-4",
+					children: [
+						error && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-[#450a0a]/90 border border-[#ef4444]/70 text-xs text-[#fecaca]",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: error }), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+								type: "button",
+								onClick: onClearError,
+								className: "text-[#fca5a5] hover:text-white cursor-pointer",
+								"aria-label": "Ocultar error",
+								children: /* @__PURE__ */ import_jsx_runtime.jsx(X, { className: "w-3.5 h-3.5" })
+							})]
+						}),
+						showServerConfig && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "p-3 rounded-lg bg-[#0b1016] border border-[#f59e0b]/40 space-y-2",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "text-xs font-bold text-[#f59e0b]",
+									children: "URL del Servidor Multijugador (Opcional para APK Android)"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("p", {
+									className: "text-[11px] text-[#eef2f5]/65",
+									children: [
+										"Déjalo vacío para usar el mismo servidor donde está abierto el juego. En APK puedes poner por ejemplo ",
+										/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "font-mono text-[#38bdf8]",
+											children: "https://tu-servidor.com"
+										}),
+										"."
+									]
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "flex flex-wrap gap-2",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx("input", {
+										type: "text",
+										value: serverUrlDraft,
+										onChange: (e) => setServerUrlDraft(e.target.value),
+										placeholder: "https://tu-servidor.com (o vacío = automático)",
+										className: "flex-1 min-w-[200px] px-3 py-1.5 rounded-lg bg-[#16202a] border border-white/15 text-xs font-mono text-[#eef2f5] focus:outline-none focus:border-[#f59e0b]"
+									}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+										type: "button",
+										onClick: handleSaveServerUrl,
+										className: "px-3.5 py-1.5 rounded-lg bg-[#f59e0b] text-[#090d11] text-xs font-extrabold cursor-pointer",
+										children: "Guardar y Conectar"
+									})]
+								})
+							]
+						}),
+						tab === "rooms" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "space-y-4",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "p-3.5 rounded-xl bg-[#0b1016] border border-white/10 space-y-3",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
+											className: "block text-[11px] font-semibold text-[#eef2f5]/70 mb-1",
+											children: "Tu nombre de piloto"
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("input", {
+											type: "text",
+											maxLength: 20,
+											value: nickname,
+											onChange: (e) => onChangeNickname(e.target.value),
+											placeholder: "Tu apodo",
+											className: "w-full px-3 py-2 rounded-lg bg-[#16202a] border border-white/15 text-sm font-bold text-[#eef2f5] focus:outline-none focus:border-[#f59e0b]"
+										})] }), /* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
+											className: "block text-[11px] font-semibold text-[#eef2f5]/70 mb-1",
+											children: "Pista inicial (si creas sala)"
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("select", {
+											value: createTrackId,
+											onChange: (e) => setCreateTrackId(e.target.value),
+											className: "w-full px-3 py-2 rounded-lg bg-[#16202a] border border-white/15 text-sm font-semibold text-[#eef2f5] focus:outline-none focus:border-[#f59e0b] cursor-pointer",
+											children: RACING_TRACKS.map((t) => /* @__PURE__ */ import_jsx_runtime.jsx("option", {
+												value: t.id,
+												children: t.name
+											}, t.id))
+										})] })]
+									}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "flex flex-wrap items-center justify-between gap-2 pt-1",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsxs("label", {
+											className: "flex items-center gap-2 text-xs text-[#eef2f5]/80 cursor-pointer",
+											children: [/* @__PURE__ */ import_jsx_runtime.jsx("input", {
+												type: "checkbox",
+												checked: fillWithAi,
+												onChange: (e) => setFillWithAi(e.target.checked),
+												className: "accent-[#f59e0b] w-4 h-4 cursor-pointer"
+											}), "Completar parrilla con IA hasta 6 autos"]
+										}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+											className: "flex flex-wrap items-center gap-2",
+											children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+												type: "button",
+												onClick: () => onQuickJoin(buildDefaultSettings()),
+												className: "flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#22c55e] hover:bg-[#4ade80] text-[#090d11] text-xs font-extrabold cursor-pointer",
+												children: [/* @__PURE__ */ import_jsx_runtime.jsx(Zap, { className: "w-3.5 h-3.5" }), "Partida Rápida"]
+											}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+												type: "button",
+												onClick: () => onCreateRoom(buildDefaultSettings()),
+												className: "flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#f59e0b] hover:bg-[#fbbf24] text-[#090d11] text-xs font-extrabold cursor-pointer",
+												children: [/* @__PURE__ */ import_jsx_runtime.jsx(Plus, { className: "w-3.5 h-3.5" }), "Crear Sala"]
+											})]
+										})]
+									})]
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "p-3 rounded-xl bg-[#0b1016] border border-white/10 flex flex-wrap items-center gap-2",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx("input", {
+										type: "text",
+										maxLength: 8,
+										value: joinCode,
+										onChange: (e) => setJoinCode(e.target.value.toUpperCase()),
+										placeholder: "CÓDIGO DE SALA (EJ: A7K9P)",
+										className: "flex-1 min-w-[160px] px-3 py-2 rounded-lg bg-[#16202a] border border-white/15 text-xs font-mono font-bold tracking-widest uppercase text-[#eef2f5] focus:outline-none focus:border-[#38bdf8]"
+									}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+										type: "button",
+										disabled: joinCode.trim().length < 4,
+										onClick: () => onJoinRoom(joinCode.trim()),
+										className: `flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-extrabold ${joinCode.trim().length >= 4 ? "bg-[#38bdf8] hover:bg-[#7dd3fc] text-[#090d11] cursor-pointer" : "bg-[#1a222d] text-[#64748b] cursor-not-allowed"}`,
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx(LogIn, { className: "w-3.5 h-3.5" }), "Unirse"]
+									})]
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "space-y-2",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "flex items-center justify-between",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "text-xs font-extrabold uppercase tracking-wider text-[#f59e0b]",
+											children: "Salas Abiertas"
+										}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+											type: "button",
+											onClick: () => {
+												onReconnect();
+												onRefreshRooms();
+											},
+											className: "flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-[11px] font-semibold cursor-pointer",
+											children: [/* @__PURE__ */ import_jsx_runtime.jsx(RefreshCw, { className: "w-3 h-3" }), "Actualizar"]
+										})]
+									}), rooms.length === 0 ? /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "p-5 rounded-xl bg-[#0b1016] border border-dashed border-white/15 text-center text-xs text-[#eef2f5]/60",
+										children: [
+											"No hay salas activas ahora mismo. Crea una sala o pulsa ",
+											/* @__PURE__ */ import_jsx_runtime.jsx("strong", {
+												className: "text-[#4ade80]",
+												children: "Partida Rápida"
+											}),
+											" para esperar a otros pilotos."
+										]
+									}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+										className: "grid grid-cols-1 sm:grid-cols-2 gap-2.5",
+										children: rooms.map((rm) => {
+											const canJoin = rm.phase === "lobby" && rm.playerCount < rm.maxPlayers;
+											return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+												className: "p-3 rounded-xl bg-[#0b1016] border border-white/10 flex flex-col justify-between gap-2.5",
+												children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+													className: "flex items-start justify-between gap-2",
+													children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+														className: "min-w-0",
+														children: [
+															/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+																className: "flex items-center gap-2",
+																children: [/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+																	className: "font-mono text-sm font-extrabold text-[#f59e0b] tracking-wider",
+																	children: ["#", rm.code]
+																}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+																	className: `px-1.5 py-0.5 rounded text-[9px] font-mono font-bold ${rm.phase === "lobby" ? "bg-[#052e16] text-[#86efac]" : "bg-[#451a03] text-[#fde68a]"}`,
+																	children: rm.phase === "lobby" ? "ESPERANDO" : "EN CARRERA"
+																})]
+															}),
+															/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+																className: "text-xs font-bold text-[#eef2f5] truncate mt-0.5",
+																children: trackLabel(rm.trackId)
+															}),
+															/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+																className: "text-[11px] text-[#eef2f5]/60 truncate",
+																children: [
+																	"Host: ",
+																	rm.hostName,
+																	" · ",
+																	rm.playerCount,
+																	"/",
+																	rm.maxPlayers,
+																	" jugadores"
+																]
+															})
+														]
+													})
+												}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+													type: "button",
+													disabled: !canJoin,
+													onClick: () => onJoinRoom(rm.code),
+													className: `w-full py-1.5 rounded-lg text-xs font-extrabold ${canJoin ? "bg-[#38bdf8] hover:bg-[#7dd3fc] text-[#090d11] cursor-pointer" : "bg-[#1a222d] text-[#64748b] cursor-not-allowed"}`,
+													children: canJoin ? "Entrar a la Sala" : rm.phase === "lobby" ? "Sala Llena" : "Carrera en Curso"
+												})]
+											}, rm.code);
+										})
+									})]
+								})
+							]
+						}),
+						tab === "lobby" && room && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "space-y-4",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "p-3.5 rounded-xl bg-[#0b1016] border border-[#38bdf8]/40 flex flex-wrap items-center justify-between gap-3",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+										className: "text-[10px] font-mono uppercase tracking-wider text-[#38bdf8]",
+										children: "Código para invitar amigos"
+									}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "flex items-center gap-2 mt-0.5",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "font-mono text-2xl sm:text-3xl font-extrabold tracking-[0.2em] text-[#f59e0b]",
+											children: room.code
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+											type: "button",
+											onClick: handleCopyCode,
+											className: "flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-xs font-bold cursor-pointer",
+											children: copiedCode ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(Check, { className: "w-3.5 h-3.5 text-[#4ade80]" }), "Copiado"] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(Copy, { className: "w-3.5 h-3.5 text-[#f59e0b]" }), "Copiar"] })
+										})]
+									})] }), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+										className: "flex items-center gap-2",
+										children: /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+											type: "button",
+											onClick: onLeaveRoom,
+											className: "flex items-center gap-1.5 px-3 py-2 rounded-lg bg-[#1c1114] hover:bg-[#2b171b] border border-[#ef4444]/40 text-xs font-bold text-[#fca5a5] cursor-pointer",
+											children: [/* @__PURE__ */ import_jsx_runtime.jsx(LogOut, { className: "w-3.5 h-3.5" }), "Salir"]
+										})
+									})]
+								}),
+								notice && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "px-3 py-2 rounded-lg bg-[#16202a] border border-white/10 text-xs font-mono text-[#38bdf8]",
+									children: notice
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "space-y-2",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "flex items-center justify-between",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+											className: "text-xs font-extrabold uppercase tracking-wider text-[#f59e0b]",
+											children: [
+												"Pilotos Unidos (",
+												activeCount,
+												"/",
+												room.maxPlayers,
+												")"
+											]
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "text-[11px] font-mono text-[#eef2f5]/60",
+											children: allReady ? "Todos listos para arrancar" : "Esperando que todos confirmen..."
+										})]
+									}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+										className: "grid grid-cols-1 sm:grid-cols-2 gap-2.5",
+										children: room.players.filter((p) => p.connected).map((p, idx) => {
+											const isMe = p.id === playerId;
+											return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+												className: `p-3 rounded-xl border flex items-center justify-between gap-2 ${isMe ? "bg-[#172230] border-[#f59e0b]/70" : "bg-[#0b1016] border-white/10"}`,
+												children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+													className: "flex items-center gap-2.5 min-w-0",
+													children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+														className: "w-4 h-4 rounded-full border border-white/30 shrink-0",
+														style: { backgroundColor: p.color }
+													}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+														className: "min-w-0",
+														children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+															className: "flex items-center gap-1.5 min-w-0",
+															children: [
+																/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+																	className: "text-xs sm:text-sm font-extrabold text-[#eef2f5] truncate",
+																	children: [
+																		"#",
+																		idx + 1,
+																		" ",
+																		p.name
+																	]
+																}),
+																isMe && /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+																	className: "px-1.5 py-0.5 rounded bg-[#f59e0b]/20 text-[#f59e0b] text-[9px] font-mono font-bold shrink-0",
+																	children: "TÚ"
+																}),
+																p.isHost && /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+																	title: "Anfitrión",
+																	className: "flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-[#38bdf8]/20 text-[#38bdf8] text-[9px] font-mono font-bold shrink-0",
+																	children: [/* @__PURE__ */ import_jsx_runtime.jsx(Crown, { className: "w-2.5 h-2.5" }), "HOST"]
+																})
+															]
+														}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+															className: "text-[11px] text-[#eef2f5]/60 truncate",
+															children: p.carName
+														})]
+													})]
+												}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+													className: `px-2 py-1 rounded text-[10px] font-mono font-bold shrink-0 ${p.ready || p.isHost ? "bg-[#052e16] border border-[#22c55e]/60 text-[#86efac]" : "bg-[#1e293b] border border-white/10 text-[#94a3b8]"}`,
+													children: p.isHost ? "LISTO" : p.ready ? "LISTO" : "ESPERANDO"
+												})]
+											}, p.id);
+										})
+									})]
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "p-3.5 rounded-xl bg-[#0b1016] border border-white/10 space-y-3",
+									children: [
+										/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+											className: "text-xs font-extrabold uppercase tracking-wider text-[#eef2f5]/80",
+											children: ["Configuración de Carrera ", isHost ? "(Tú controlas la sala)" : "(Controla el Host)"]
+										}),
+										/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+											className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5",
+											children: [
+												/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
+													className: "block text-[10px] text-[#eef2f5]/60 mb-1",
+													children: "Pista"
+												}), /* @__PURE__ */ import_jsx_runtime.jsx("select", {
+													disabled: !isHost,
+													value: room.settings.trackId,
+													onChange: (e) => onUpdateSettings({ trackId: e.target.value }),
+													className: "w-full px-2.5 py-1.5 rounded-lg bg-[#16202a] border border-white/15 text-xs font-semibold text-[#eef2f5] disabled:opacity-60 cursor-pointer",
+													children: RACING_TRACKS.map((t) => /* @__PURE__ */ import_jsx_runtime.jsx("option", {
+														value: t.id,
+														children: t.name
+													}, t.id))
+												})] }),
+												/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
+													className: "block text-[10px] text-[#eef2f5]/60 mb-1",
+													children: "Modo"
+												}), /* @__PURE__ */ import_jsx_runtime.jsxs("select", {
+													disabled: !isHost,
+													value: room.settings.mode,
+													onChange: (e) => onUpdateSettings({ mode: e.target.value }),
+													className: "w-full px-2.5 py-1.5 rounded-lg bg-[#16202a] border border-white/15 text-xs font-semibold text-[#eef2f5] disabled:opacity-60 cursor-pointer",
+													children: [/* @__PURE__ */ import_jsx_runtime.jsx("option", {
+														value: "race",
+														children: "Carrera"
+													}), /* @__PURE__ */ import_jsx_runtime.jsx("option", {
+														value: "time_trial",
+														children: "Contrarreloj"
+													})]
+												})] }),
+												/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
+													className: "block text-[10px] text-[#eef2f5]/60 mb-1",
+													children: "Horario"
+												}), /* @__PURE__ */ import_jsx_runtime.jsx("select", {
+													disabled: !isHost,
+													value: room.settings.timeOfDay,
+													onChange: (e) => onUpdateSettings({ timeOfDay: e.target.value }),
+													className: "w-full px-2.5 py-1.5 rounded-lg bg-[#16202a] border border-white/15 text-xs font-semibold text-[#eef2f5] disabled:opacity-60 cursor-pointer",
+													children: TIME_OPTIONS.map((o) => /* @__PURE__ */ import_jsx_runtime.jsx("option", {
+														value: o.id,
+														children: o.label
+													}, o.id))
+												})] }),
+												/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("label", {
+													className: "block text-[10px] text-[#eef2f5]/60 mb-1",
+													children: "Clima"
+												}), /* @__PURE__ */ import_jsx_runtime.jsxs("select", {
+													disabled: !isHost,
+													value: room.settings.weather,
+													onChange: (e) => onUpdateSettings({ weather: e.target.value }),
+													className: "w-full px-2.5 py-1.5 rounded-lg bg-[#16202a] border border-white/15 text-xs font-semibold text-[#eef2f5] disabled:opacity-60 cursor-pointer",
+													children: [/* @__PURE__ */ import_jsx_runtime.jsx("option", {
+														value: "despejado",
+														children: "Despejado"
+													}), /* @__PURE__ */ import_jsx_runtime.jsx("option", {
+														value: "lluvia",
+														children: "Lluvia"
+													})]
+												})] })
+											]
+										}),
+										/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+											className: "flex flex-wrap items-center justify-between gap-2 pt-1",
+											children: [/* @__PURE__ */ import_jsx_runtime.jsxs("label", {
+												className: "flex items-center gap-2 text-xs text-[#eef2f5]/80 cursor-pointer",
+												children: [/* @__PURE__ */ import_jsx_runtime.jsx("input", {
+													type: "checkbox",
+													disabled: !isHost,
+													checked: room.settings.fillWithAi,
+													onChange: (e) => onUpdateSettings({ fillWithAi: e.target.checked }),
+													className: "accent-[#f59e0b] w-4 h-4 disabled:opacity-60"
+												}), "Rellenar con autos IA hasta 6"]
+											}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+												className: "flex flex-wrap items-center gap-2",
+												children: [!isHost && /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+													type: "button",
+													onClick: () => onToggleReady(!(myPlayer?.ready ?? false)),
+													className: `flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-extrabold cursor-pointer ${myPlayer?.ready ? "bg-[#22c55e] text-[#090d11]" : "bg-[#16202a] hover:bg-[#1e2c3a] border border-white/15 text-[#eef2f5]"}`,
+													children: [/* @__PURE__ */ import_jsx_runtime.jsx(Check, { className: "w-4 h-4" }), myPlayer?.ready ? "Estoy Listo" : "Marcar Listo"]
+												}), isHost && /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+													type: "button",
+													onClick: onStartRace,
+													className: "flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-[#f59e0b] hover:bg-[#fbbf24] text-[#090d11] text-xs font-extrabold cursor-pointer shadow-lg",
+													children: [
+														/* @__PURE__ */ import_jsx_runtime.jsx(Play, { className: "w-4 h-4 fill-current" }),
+														"Iniciar Carrera (",
+														activeCount,
+														")"
+													]
+												})]
+											})]
+										})
+									]
+								})
+							]
+						}),
+						tab === "leaderboard" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "space-y-4",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "flex flex-wrap items-center justify-between gap-2",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "flex items-center gap-2",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx(Trophy, { className: "w-4 h-4 text-[#f59e0b]" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "text-xs font-extrabold uppercase tracking-wider text-[#f59e0b]",
+											children: "Marcadores Globales de Ganadores"
+										})]
+									}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "flex items-center gap-2",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsxs("select", {
+											value: lbTrack,
+											onChange: (e) => setLbTrack(e.target.value),
+											className: "px-2.5 py-1.5 rounded-lg bg-[#16202a] border border-white/15 text-xs font-semibold text-[#eef2f5] cursor-pointer",
+											children: [/* @__PURE__ */ import_jsx_runtime.jsx("option", {
+												value: "all",
+												children: "Todas las Pistas"
+											}), RACING_TRACKS.map((t) => /* @__PURE__ */ import_jsx_runtime.jsx("option", {
+												value: t.id,
+												children: t.name
+											}, t.id))]
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
+											type: "button",
+											onClick: () => loadLeaderboard(lbTrack),
+											className: "p-1.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 cursor-pointer",
+											"aria-label": "Actualizar marcadores",
+											children: /* @__PURE__ */ import_jsx_runtime.jsx(RefreshCw, { className: `w-3.5 h-3.5 ${lbLoading ? "animate-spin" : ""}` })
+										})]
+									})]
+								}),
+								lbError && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "px-3 py-2 rounded-lg bg-[#450a0a]/80 border border-[#ef4444]/60 text-xs text-[#fecaca]",
+									children: lbError
+								}),
+								lbLoading && !lbData ? /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "p-6 text-center text-xs text-[#eef2f5]/60",
+									children: "Cargando marcadores..."
+								}) : !lbData || lbData.players.length === 0 ? /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "p-6 rounded-xl bg-[#0b1016] border border-dashed border-white/15 text-center text-xs text-[#eef2f5]/60",
+									children: "Aún no hay carreras registradas en este marcador. ¡Crea una sala online y sé el primer campeón!"
+								}) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "rounded-xl bg-[#0b1016] border border-white/10 overflow-x-auto racing-scroll",
+									children: /* @__PURE__ */ import_jsx_runtime.jsxs("table", {
+										className: "w-full text-xs text-left min-w-[440px]",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx("thead", {
+											className: "bg-[#141d28] text-[10px] font-mono uppercase text-[#eef2f5]/65 border-b border-white/10",
+											children: /* @__PURE__ */ import_jsx_runtime.jsxs("tr", { children: [
+												/* @__PURE__ */ import_jsx_runtime.jsx("th", {
+													className: "px-3 py-2",
+													children: "#"
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsx("th", {
+													className: "px-3 py-2",
+													children: "Piloto"
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsx("th", {
+													className: "px-3 py-2 text-center",
+													children: "Victorias"
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsx("th", {
+													className: "px-3 py-2 text-center",
+													children: "Podios"
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsx("th", {
+													className: "px-3 py-2 text-center",
+													children: "Carreras"
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsx("th", {
+													className: "px-3 py-2 text-right",
+													children: "Mejor Tiempo"
+												})
+											] })
+										}), /* @__PURE__ */ import_jsx_runtime.jsx("tbody", {
+											className: "divide-y divide-white/10",
+											children: lbData.players.map((p, idx) => /* @__PURE__ */ import_jsx_runtime.jsxs("tr", {
+												className: idx === 0 ? "bg-[#f59e0b]/10" : "",
+												children: [
+													/* @__PURE__ */ import_jsx_runtime.jsxs("td", {
+														className: "px-3 py-2 font-mono font-bold text-[#f59e0b]",
+														children: [idx + 1, "°"]
+													}),
+													/* @__PURE__ */ import_jsx_runtime.jsx("td", {
+														className: "px-3 py-2",
+														children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+															className: "flex items-center gap-2 min-w-0",
+															children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+																className: "w-2.5 h-2.5 rounded-full shrink-0",
+																style: { backgroundColor: p.lastColor }
+															}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+																className: "min-w-0",
+																children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+																	className: "font-bold text-[#eef2f5] truncate",
+																	children: p.name
+																}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+																	className: "text-[10px] text-[#eef2f5]/50 truncate",
+																	children: p.lastCarName
+																})]
+															})]
+														})
+													}),
+													/* @__PURE__ */ import_jsx_runtime.jsx("td", {
+														className: "px-3 py-2 text-center font-mono font-extrabold text-[#4ade80]",
+														children: p.wins
+													}),
+													/* @__PURE__ */ import_jsx_runtime.jsx("td", {
+														className: "px-3 py-2 text-center font-mono text-[#eef2f5]/80",
+														children: p.podiums
+													}),
+													/* @__PURE__ */ import_jsx_runtime.jsx("td", {
+														className: "px-3 py-2 text-center font-mono text-[#eef2f5]/70",
+														children: p.races
+													}),
+													/* @__PURE__ */ import_jsx_runtime.jsx("td", {
+														className: "px-3 py-2 text-right font-mono tabular-nums text-[#38bdf8]",
+														children: formatRaceTime(p.bestTimeMs)
+													})
+												]
+											}, `${p.name}-${idx}`))
+										})]
+									})
+								}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "space-y-2",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+										className: "text-xs font-extrabold uppercase tracking-wider text-[#eef2f5]/75",
+										children: [
+											"Últimas Carreras (",
+											lbData.totalMatches,
+											")"
+										]
+									}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+										className: "space-y-2",
+										children: lbData.matches.slice(0, 10).map((m) => /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+											className: "p-3 rounded-xl bg-[#0b1016] border border-white/10 space-y-2",
+											children: [
+												/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+													className: "flex flex-wrap items-center justify-between gap-2",
+													children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+														className: "flex items-center gap-2 min-w-0",
+														children: [
+															/* @__PURE__ */ import_jsx_runtime.jsx(Trophy, { className: "w-3.5 h-3.5 text-[#f59e0b] shrink-0" }),
+															/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+																className: "text-xs font-extrabold text-[#eef2f5] truncate",
+																children: ["Ganador: ", m.winnerName]
+															}),
+															/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+																className: "text-[10px] text-[#eef2f5]/55 truncate hidden sm:inline",
+																children: ["· ", m.winnerCarName]
+															})
+														]
+													}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+														className: "font-mono text-xs font-bold text-[#4ade80] tabular-nums",
+														children: formatRaceTime(m.winnerTimeMs)
+													})]
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+													className: "flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] font-mono text-[#eef2f5]/60",
+													children: [
+														/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: trackLabel(m.trackId) }),
+														/* @__PURE__ */ import_jsx_runtime.jsxs("span", { children: ["Sala #", m.roomCode] }),
+														/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: new Date(m.playedAt).toLocaleString("es-MX", {
+															dateStyle: "short",
+															timeStyle: "short"
+														}) })
+													]
+												}),
+												/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+													className: "flex flex-wrap gap-1.5",
+													children: m.participants.map((pt) => /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+														className: `inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono border ${pt.position === 1 && pt.finished ? "bg-[#f59e0b]/15 border-[#f59e0b]/50 text-[#fde68a]" : "bg-[#16202a] border-white/10 text-[#eef2f5]/80"}`,
+														children: [
+															/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+																className: "w-2 h-2 rounded-full",
+																style: { backgroundColor: pt.color }
+															}),
+															pt.position,
+															"° ",
+															pt.name,
+															pt.finished ? ` (${formatRaceTime(pt.finishTimeMs)})` : " (DNF)"
+														]
+													}, `${m.matchId}-${pt.playerId}`))
+												})
+											]
+										}, m.matchId))
+									})]
+								})] })
+							]
+						})
+					]
+				}),
+				/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "px-4 py-2 border-t border-white/10 bg-[#0d131a] flex items-center justify-between text-[10px] font-mono text-[#eef2f5]/50 shrink-0",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "Color actual:" }), /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+						className: "flex items-center gap-1.5 text-[#eef2f5]/80",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+							className: "w-3 h-3 rounded-full border border-white/30",
+							style: { backgroundColor: selectedColor }
+						}), selectedCar.name]
+					})]
+				})
+			]
+		})
+	});
+}
 // src/components/PauseModal.tsx
 function PauseModal({ trackName, carName, trans, sfxEnabled, showTouchControls, isFullscreen, hasUpdate, onResume, onRestart, onToggleTrans, onToggleSound, onToggleTouch, onToggleFullscreen, onOpenLayoutEditor, onOpenUpdates, onExitToGarage }) {
 	return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-		className: "fixed inset-0 z-40 flex items-center justify-center bg-[#090d11]/82 p-3 sm:p-4 overflow-y-auto racing-scroll",
+		className: "fixed inset-0 z-40 flex items-center justify-center bg-[#090d11]/82 safe-pad sm:p-4 overflow-y-auto racing-scroll",
 		children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-			className: "w-full max-w-md max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up",
+			className: "w-full max-w-md max-h-[calc(100dvh-1rem)] sm:max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up",
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "px-5 py-3.5 border-b border-white/10 bg-[#141d28] shrink-0",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -57350,9 +59647,9 @@ function PitStopModal({ hud, carName, onReplaceTire, onRefuel, onRepairBody, onP
 		3
 	].filter((i) => hud.puncturedTires[i] || hud.tires[i] < 65).length;
 	return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-		className: "fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/92 p-2 sm:p-4 text-[#eef2f5]",
+		className: "fixed inset-0 z-50 flex items-center justify-center bg-[#090d11]/92 safe-pad sm:p-4 text-[#eef2f5]",
 		children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-			className: "w-full max-w-4xl max-h-[96dvh] flex flex-col rounded-2xl bg-[#0e151d] border border-[#f59e0b]/45 shadow-2xl overflow-hidden",
+			className: "w-full max-w-4xl max-h-[calc(100dvh-1rem)] sm:max-h-[95dvh] flex flex-col rounded-2xl bg-[#0e151d] border border-[#f59e0b]/45 shadow-2xl overflow-hidden",
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("header", {
 				className: "flex flex-wrap items-center justify-between gap-2 px-4 py-3 bg-[#121c26] border-b border-white/10 shrink-0",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -57436,11 +59733,11 @@ function PitStopModal({ hud, carName, onReplaceTire, onRefuel, onRepairBody, onP
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							className: "rounded-xl bg-[#111922] border border-white/10 p-3 flex flex-col sm:flex-row items-center gap-4",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "relative w-48 h-48 sm:w-52 sm:h-52 shrink-0 flex items-center justify-center select-none",
+								className: "relative w-40 h-40 sm:w-52 sm:h-52 shrink-0 flex items-center justify-center select-none",
 								children: currentWheel.stage === "dismounted" ? /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 									type: "button",
 									onClick: handleMountNew,
-									className: "relative w-40 h-40 rounded-full bg-[#1e293b] border-4 border-dashed border-[#38bdf8] flex items-center justify-center cursor-pointer hover:bg-[#243447] transition-colors",
+									className: "relative w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-[#1e293b] border-4 border-dashed border-[#38bdf8] flex items-center justify-center cursor-pointer hover:bg-[#243447] transition-colors",
 									title: "Clic para montar llanta nueva",
 									children: [
 										/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "absolute -right-2 top-1/2 -translate-y-1/2 w-7 h-16 rounded-r-lg bg-[#dc2626] border border-[#fca5a5]/40 shadow" }),
@@ -57461,9 +59758,9 @@ function PitStopModal({ hud, carName, onReplaceTire, onRefuel, onRepairBody, onP
 										})
 									]
 								}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-									className: `relative w-46 h-46 rounded-full flex items-center justify-center shadow-2xl ${currentWheel.stage === "mounted_old" && curPunctured ? "bg-[#1a1515] ring-4 ring-[#ef4444]/60" : currentWheel.stage === "mounted_new" ? "bg-[#111317] ring-4 ring-[#22c55e]/60" : "bg-[#14171c] ring-2 ring-white/15"}`,
+									className: `relative w-38 h-38 sm:w-46 sm:h-46 rounded-full flex items-center justify-center shadow-2xl ${currentWheel.stage === "mounted_old" && curPunctured ? "bg-[#1a1515] ring-4 ring-[#ef4444]/60" : currentWheel.stage === "mounted_new" ? "bg-[#111317] ring-4 ring-[#22c55e]/60" : "bg-[#14171c] ring-2 ring-white/15"}`,
 									children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-										className: "w-34 h-34 rounded-full bg-[#1e293b] border-[10px] border-[#0b0e12] flex items-center justify-center relative",
+										className: "w-30 h-30 sm:w-34 sm:h-34 rounded-full bg-[#1e293b] border-[9px] sm:border-[10px] border-[#0b0e12] flex items-center justify-center relative",
 										children: [
 											/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "absolute inset-2 rounded-full border-2 border-[#475569]/70 pointer-events-none" }),
 											/* @__PURE__ */ import_jsx_runtime.jsx("div", {
@@ -57665,12 +59962,14 @@ function PitStopModal({ hud, carName, onReplaceTire, onRefuel, onRepairBody, onP
 	});
 }
 // src/components/RaceFinishModal.tsx
-function RaceFinishModal({ trackName, mode, position, raceTimeMs, bestLapMs, isNewRecord, prizeEarned, standings, onRetry, onNextTrack, onBackToGarage }) {
-	const isPodium = position <= 3;
+function RaceFinishModal({ trackName, mode, position, raceTimeMs, bestLapMs, isNewRecord, prizeEarned, standings, isOnline = false, isHost = false, localPlayerId = null, onlineResults, onReturnToLobby, onOpenLeaderboard, onRetry, onNextTrack, onBackToGarage }) {
+	const onlineWinner = isOnline && onlineResults ? onlineResults.find((r) => r.finished && r.position === 1) : null;
+	const effectivePos = isOnline && onlineResults && localPlayerId ? onlineResults.find((r) => r.playerId === localPlayerId && r.finished)?.position ?? position : position;
+	const isPodium = effectivePos <= 3;
 	return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-		className: "fixed inset-0 z-40 flex items-center justify-center bg-[#090d11]/86 p-3 sm:p-4 overflow-y-auto racing-scroll",
+		className: "fixed inset-0 z-40 flex items-center justify-center bg-[#090d11]/86 safe-pad sm:p-4 overflow-y-auto racing-scroll",
 		children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-			className: "w-full max-w-lg max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up",
+			className: "w-full max-w-lg max-h-[calc(100dvh-1rem)] sm:max-h-[92dvh] flex flex-col rounded-xl bg-[#101720] border border-white/15 shadow-2xl overflow-hidden animate-race-fade-up",
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "px-5 py-4 border-b border-white/10 bg-[#141d28] flex items-center justify-between gap-4 shrink-0",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -57678,54 +59977,104 @@ function RaceFinishModal({ trackName, mode, position, raceTimeMs, bestLapMs, isN
 					children: [
 						trackName,
 						" · ",
-						mode === "race" ? "Carrera" : "Contrarreloj"
+						isOnline ? "Carrera Online" : mode === "race" ? "Carrera" : "Contrarreloj"
 					]
 				}), /* @__PURE__ */ import_jsx_runtime.jsx("h2", {
 					className: "font-display text-2xl sm:text-4xl font-extrabold uppercase tracking-tight mt-0.5",
-					children: mode === "time_trial" ? "Contrarreloj Completado" : position === 1 ? "¡Victoria en Meta!" : `${position}° Lugar Final`
+					children: onlineWinner ? `¡Ganó ${onlineWinner.name}!` : mode === "time_trial" ? "Contrarreloj Completado" : effectivePos === 1 ? "¡Victoria en Meta!" : `${effectivePos}° Lugar Final`
 				})] }), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 					className: `w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center border shrink-0 ${isPodium ? "bg-[#f59e0b]/15 border-[#f59e0b] text-[#f59e0b]" : "bg-white/5 border-white/15 text-[#eef2f5]/70"}`,
 					children: /* @__PURE__ */ import_jsx_runtime.jsx(Trophy, { className: "w-6 h-6 sm:w-7 sm:h-7" })
 				})]
 			}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "p-4 sm:p-6 space-y-4 overflow-y-auto racing-scroll",
+				className: "p-3 sm:p-6 space-y-3 sm:space-y-4 overflow-y-auto racing-scroll",
 				children: [
 					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "grid grid-cols-3 gap-3 text-center",
+						className: "grid grid-cols-3 gap-1.5 sm:gap-3 text-center",
 						children: [
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "p-3 rounded-lg bg-[#0b1016] border border-white/10",
+								className: "p-2 sm:p-3 rounded-lg bg-[#0b1016] border border-white/10 min-w-0",
 								children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-									className: "text-[11px] text-[#eef2f5]/60",
+									className: "text-[10px] sm:text-[11px] text-[#eef2f5]/60 truncate",
 									children: "Tiempo Total"
 								}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-									className: "font-mono text-sm sm:text-base font-bold text-[#eef2f5] tabular-nums mt-0.5",
+									className: "font-mono text-xs sm:text-base font-bold text-[#eef2f5] tabular-nums mt-0.5 truncate",
 									children: formatRaceTime(raceTimeMs)
 								})]
 							}),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "p-3 rounded-lg bg-[#0b1016] border border-white/10",
+								className: "p-2 sm:p-3 rounded-lg bg-[#0b1016] border border-white/10 min-w-0",
 								children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-									className: "text-[11px] text-[#eef2f5]/60",
-									children: ["Mejor Vuelta ", isNewRecord ? "· Récord" : ""]
+									className: "text-[10px] sm:text-[11px] text-[#eef2f5]/60 truncate",
+									children: ["Mejor ", isNewRecord ? "· Récord" : "Vuelta"]
 								}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-									className: "font-mono text-sm sm:text-base font-bold text-[#4ade80] tabular-nums mt-0.5",
+									className: "font-mono text-xs sm:text-base font-bold text-[#4ade80] tabular-nums mt-0.5 truncate",
 									children: formatRaceTime(bestLapMs)
 								})]
 							}),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "p-3 rounded-lg bg-[#0b1016] border border-white/10",
+								className: "p-2 sm:p-3 rounded-lg bg-[#0b1016] border border-white/10 min-w-0",
 								children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-									className: "text-[11px] text-[#eef2f5]/60",
+									className: "text-[10px] sm:text-[11px] text-[#eef2f5]/60 truncate",
 									children: "Premio"
 								}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-									className: "font-mono text-sm sm:text-base font-bold text-[#f59e0b] tabular-nums mt-0.5",
+									className: "font-mono text-xs sm:text-base font-bold text-[#f59e0b] tabular-nums mt-0.5 truncate",
 									children: ["+$", prizeEarned.toLocaleString("es-MX")]
 								})]
 							})
 						]
 					}),
-					mode === "race" && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+					isOnline && onlineResults && onlineResults.length > 0 && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "space-y-1.5",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "flex items-center justify-between text-[11px] font-mono text-[#38bdf8]",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+								className: "flex items-center gap-1.5 font-bold uppercase",
+								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Users, { className: "w-3.5 h-3.5" }), "Marcador Online en Vivo"]
+							}), /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+								className: "text-[#eef2f5]/60",
+								children: [
+									onlineResults.filter((r) => r.finished).length,
+									"/",
+									onlineResults.length,
+									" en meta"
+								]
+							})]
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+							className: "rounded-lg bg-[#0b1016] border border-[#38bdf8]/40 divide-y divide-white/10",
+							children: onlineResults.map((row) => /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+								className: `flex items-center justify-between gap-3 px-3.5 py-2 text-xs ${row.finished && row.position === 1 ? "bg-[#f59e0b]/15 font-extrabold text-[#eef2f5]" : "text-[#eef2f5]/85"}`,
+								children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "flex items-center gap-2.5 min-w-0",
+									children: [
+										/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+											className: "font-mono font-bold w-5 text-[#f59e0b] tabular-nums",
+											children: [row.position, "°"]
+										}),
+										/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "w-2.5 h-2.5 rounded-full shrink-0",
+											style: { backgroundColor: row.color }
+										}),
+										/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+											className: "truncate",
+											children: row.name
+										}),
+										/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+											className: "text-[#eef2f5]/50 truncate hidden sm:inline",
+											children: ["· ", row.carName]
+										})
+									]
+								}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "font-mono tabular-nums shrink-0 text-[#4ade80]",
+									children: row.finished ? formatRaceTime(row.finishTimeMs) : /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+										className: "text-[#eef2f5]/50",
+										children: "En carrera..."
+									})
+								})]
+							}, row.playerId))
+						})]
+					}),
+					mode === "race" && (!isOnline || standings.length > (onlineResults?.length ?? 0)) && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 						className: "rounded-lg bg-[#0b1016] border border-white/10 divide-y divide-white/10",
 						children: standings.map((row) => /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							className: `flex items-center justify-between gap-3 px-3.5 py-2 text-xs ${row.isPlayer ? "bg-[#f59e0b]/12 font-bold text-[#eef2f5]" : "text-[#eef2f5]/80"}`,
@@ -57740,9 +60089,9 @@ function RaceFinishModal({ trackName, mode, position, raceTimeMs, bestLapMs, isN
 										className: "w-2.5 h-2.5 rounded-full shrink-0",
 										style: { backgroundColor: row.color }
 									}),
-									/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
 										className: "truncate",
-										children: row.name
+										children: [row.name, row.isRemote ? " (ONLINE)" : ""]
 									}),
 									/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
 										className: "text-[#eef2f5]/50 truncate hidden sm:inline",
@@ -57762,9 +60111,19 @@ function RaceFinishModal({ trackName, mode, position, raceTimeMs, bestLapMs, isN
 							onClick: onBackToGarage,
 							className: "flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/10 text-xs font-bold cursor-pointer",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Car, { className: "w-4 h-4 text-[#f59e0b]" }), "Garaje"]
-						}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center gap-2",
-							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+							className: "flex flex-wrap items-center justify-end gap-2 ml-auto",
+							children: isOnline ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [onOpenLeaderboard && /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+								type: "button",
+								onClick: onOpenLeaderboard,
+								className: "flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-[#22c55e]/50 text-xs font-bold text-[#86efac] cursor-pointer",
+								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Trophy, { className: "w-3.5 h-3.5" }), "Ranking Global"]
+							}), onReturnToLobby && /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+								type: "button",
+								onClick: onReturnToLobby,
+								className: "flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-[#38bdf8] hover:bg-[#7dd3fc] text-[#090d11] text-xs font-extrabold cursor-pointer",
+								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Users, { className: "w-4 h-4" }), isHost ? "Volver a la Sala" : "Sala Online"]
+							})] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 								type: "button",
 								onClick: onRetry,
 								className: "flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#16202a] hover:bg-[#1e2c3a] border border-white/15 text-xs font-bold cursor-pointer",
@@ -57774,7 +60133,7 @@ function RaceFinishModal({ trackName, mode, position, raceTimeMs, bestLapMs, isN
 								onClick: onNextTrack,
 								className: "flex items-center gap-1.5 px-5 py-2.5 rounded-lg bg-[#f59e0b] hover:bg-[#fbbf24] text-[#090d11] text-xs font-extrabold cursor-pointer",
 								children: ["Siguiente Pista", /* @__PURE__ */ import_jsx_runtime.jsx(ArrowRight, { className: "w-4 h-4" })]
-							})]
+							})] })
 						})]
 					})
 				]
@@ -57920,7 +60279,7 @@ function SteeringWheelControl({ onSteer }) {
 		onPointerUp: handlePointerRelease,
 		onPointerCancel: handlePointerRelease,
 		onLostPointerCapture: forceRelease,
-		className: `relative w-[162px] h-[162px] sm:w-[196px] sm:h-[196px] [@media(max-height:460px)]:w-[138px] [@media(max-height:460px)]:h-[138px] rounded-full flex items-center justify-center pointer-events-auto touch-none select-none cursor-grab active:cursor-grabbing ${active ? "drop-shadow-[0_0_14px_rgba(245,184,65,0.5)]" : "drop-shadow-[0_8px_18px_rgba(0,0,0,0.72)]"}`,
+		className: `relative w-[134px] h-[134px] sm:w-[188px] sm:h-[188px] [@media(max-height:460px)]:w-[126px] [@media(max-height:460px)]:h-[126px] rounded-full flex items-center justify-center pointer-events-auto touch-none select-none cursor-grab active:cursor-grabbing ${active ? "drop-shadow-[0_0_14px_rgba(245,184,65,0.5)]" : "drop-shadow-[0_8px_18px_rgba(0,0,0,0.72)]"}`,
 		children: [
 			/* @__PURE__ */ import_jsx_runtime.jsx("span", {
 				className: "pointer-events-none absolute -top-1.5 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80",
@@ -58188,7 +60547,7 @@ function GearShifterControl({ gear, maxGears = 6, trans, onToggleTrans, onSetGea
 				"aria-valuemin": -1,
 				"aria-valuemax": maxGears,
 				"aria-valuenow": activeIdx >= 0 ? gearsList[activeIdx].value : 0,
-				className: "relative flex flex-col justify-between bg-[#06090c] border border-white/15 rounded-lg p-0.5 h-[116px] sm:h-[130px] [@media(max-height:460px)]:h-[100px] w-7 sm:w-8 touch-none cursor-ns-resize",
+				className: "relative flex flex-col justify-between bg-[#06090c] border border-white/15 rounded-lg p-0.5 h-[112px] sm:h-[130px] [@media(max-height:460px)]:h-[96px] [@media(max-height:380px)]:h-[84px] w-7 sm:w-8 touch-none cursor-ns-resize",
 				children: [
 					/* @__PURE__ */ import_jsx_runtime.jsx("span", {
 						className: "pointer-events-none absolute left-1/2 -translate-x-1/2 w-[3px] top-2 bottom-2 bg-white/15 rounded-full",
@@ -58297,7 +60656,7 @@ function PedalsControl({ trans, onGas, onBrake }) {
 			onPointerUp: (e) => releaseBrake(e.pointerId),
 			onPointerCancel: (e) => releaseBrake(e.pointerId),
 			onLostPointerCapture: () => releaseBrake(),
-			className: `relative w-[56px] sm:w-[66px] h-[74px] sm:h-[86px] [@media(max-height:460px)]:w-[50px] [@media(max-height:460px)]:h-[64px] rounded-xl border-2 flex flex-col items-center justify-between py-2 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${brakePressed ? "bg-[#3b1216]/95 border-[#ff595e] scale-95 translate-y-1" : "bg-[#1a1d22]/90 border-[#ef4444]/70"}`,
+			className: `relative w-[52px] sm:w-[66px] h-[68px] sm:h-[86px] [@media(max-height:460px)]:w-[48px] [@media(max-height:460px)]:h-[60px] [@media(max-height:380px)]:h-[52px] rounded-xl border-2 flex flex-col items-center justify-between py-2 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${brakePressed ? "bg-[#3b1216]/95 border-[#ff595e] scale-95 translate-y-1" : "bg-[#1a1d22]/90 border-[#ef4444]/70"}`,
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "w-full flex flex-col gap-1.5 opacity-70 pointer-events-none",
 				children: [
@@ -58325,7 +60684,7 @@ function PedalsControl({ trans, onGas, onBrake }) {
 			onPointerUp: (e) => releaseGas(e.pointerId),
 			onPointerCancel: (e) => releaseGas(e.pointerId),
 			onLostPointerCapture: () => releaseGas(),
-			className: `relative w-[54px] sm:w-[64px] h-[106px] sm:h-[124px] [@media(max-height:460px)]:w-[50px] [@media(max-height:460px)]:h-[90px] rounded-xl border-2 flex flex-col items-center justify-between py-2.5 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${gasPressed ? "bg-[#103820]/95 border-[#4ade80] scale-95 translate-y-1" : "bg-[#1a1d22]/90 border-[#22c55e]/75"}`,
+			className: `relative w-[50px] sm:w-[64px] h-[98px] sm:h-[124px] [@media(max-height:460px)]:w-[48px] [@media(max-height:460px)]:h-[84px] [@media(max-height:380px)]:h-[74px] rounded-xl border-2 flex flex-col items-center justify-between py-2.5 px-1.5 shadow-xl touch-none transition-transform cursor-pointer ${gasPressed ? "bg-[#103820]/95 border-[#4ade80] scale-95 translate-y-1" : "bg-[#1a1d22]/90 border-[#22c55e]/75"}`,
 			children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "w-full flex flex-col gap-2 opacity-75 pointer-events-none",
 				children: [
@@ -58490,25 +60849,40 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 	const stageRef = import_react.useRef(null);
 	const [draftLayout, setDraftLayout] = import_react.useState(hudLayout);
 	const [selectedWidget, setSelectedWidget] = import_react.useState("steering");
-	const [viewportFactor, setViewportFactor] = import_react.useState(1);
+	const [viewportSize, setViewportSize] = import_react.useState(() => ({
+		w: typeof window !== "undefined" ? window.innerWidth : 1280,
+		h: typeof window !== "undefined" ? window.innerHeight : 720
+	}));
 	const dragRef = import_react.useRef(null);
 	import_react.useEffect(() => {
-		if (editingLayout) setDraftLayout(structuredClone(hudLayout));
-	}, [editingLayout, hudLayout]);
+		if (editingLayout) setDraftLayout(structuredClone(resolveResponsiveHudLayout(hudLayout, viewportSize.w, viewportSize.h)));
+	}, [
+		editingLayout,
+		hudLayout,
+		viewportSize.w,
+		viewportSize.h
+	]);
 	import_react.useEffect(() => {
-		const updateScale = () => {
-			const w = window.innerWidth;
-			const h = window.innerHeight;
-			if (w < 430) setViewportFactor(.76);
-			else if (h < 440) setViewportFactor(.78);
-			else if (w < 768 || h < 540) setViewportFactor(.86);
-			else setViewportFactor(1);
+		const updateViewport = () => {
+			const stage = stageRef.current;
+			const w = stage?.clientWidth || window.innerWidth;
+			const h = stage?.clientHeight || window.innerHeight;
+			setViewportSize({
+				w,
+				h
+			});
 		};
-		updateScale();
-		window.addEventListener("resize", updateScale);
-		return () => window.removeEventListener("resize", updateScale);
+		updateViewport();
+		window.addEventListener("resize", updateViewport);
+		window.addEventListener("orientationchange", updateViewport);
+		return () => {
+			window.removeEventListener("resize", updateViewport);
+			window.removeEventListener("orientationchange", updateViewport);
+		};
 	}, []);
-	const activeLayout = editingLayout ? draftLayout : hudLayout;
+	const isPortraitPhone = viewportSize.w < 640 && viewportSize.h >= viewportSize.w;
+	const viewportFactor = computeHudViewportFactor(viewportSize.w, viewportSize.h);
+	const activeLayout = editingLayout ? draftLayout : resolveResponsiveHudLayout(hudLayout, viewportSize.w, viewportSize.h);
 	import_react.useEffect(() => {
 		const canvas = mapCanvasRef.current;
 		if (!canvas || hud.trackOutline.length < 3) return;
@@ -58648,18 +61022,21 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 	};
 	const widgetWrapperProps = (id, extraClass = "") => {
 		const cfg = activeLayout[id];
-		const effectiveScale = cfg.scale * viewportFactor;
+		const effectiveScale = Math.min(1.5, Math.max(.45, cfg.scale * viewportFactor));
 		const isSel = editingLayout && selectedWidget === id;
+		const clampedX = Math.max(0, Math.min(100, cfg.xPct));
+		const clampedY = Math.max(0, Math.min(100, cfg.yPct));
 		return {
 			onPointerDown: (e) => handleWidgetDragStart(id, e),
 			onPointerMove: (e) => handleWidgetDragMove(id, e),
 			onPointerUp: () => handleWidgetDragEnd(id),
 			onPointerCancel: () => handleWidgetDragEnd(id),
 			style: {
-				left: `${cfg.xPct}%`,
-				top: `${cfg.yPct}%`,
-				transform: `translate(-${cfg.xPct}%, -${cfg.yPct}%) scale(${effectiveScale})`,
-				transformOrigin: `${cfg.xPct}% ${cfg.yPct}%`
+				left: `${clampedX}%`,
+				top: `${clampedY}%`,
+				transform: `translate(-${clampedX}%, -${clampedY}%) scale(${effectiveScale})`,
+				transformOrigin: `${clampedX}% ${clampedY}%`,
+				maxWidth: "calc(100% - 4px)"
 			},
 			className: `absolute ${editingLayout ? `pointer-events-auto cursor-move touch-none rounded-xl p-1 ${isSel ? "ring-2 ring-[#f59e0b] bg-[#f59e0b]/12 z-40" : "ring-1 ring-white/35 z-30 hover:ring-[#38bdf8]"} ${cfg.visible ? "opacity-100" : "opacity-40"}` : "pointer-events-auto"} ${extraClass}`
 		};
@@ -58677,7 +61054,7 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 	const selectedCfg = draftLayout[selectedWidget];
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 		ref: stageRef,
-		className: `fixed inset-0 z-20 select-none overflow-hidden ${editingLayout ? "bg-[#090d11]/45 pointer-events-auto" : "pointer-events-none"}`,
+		className: `fixed safe-stage z-20 select-none overflow-hidden ${editingLayout ? "bg-[#090d11]/45 pointer-events-auto" : "pointer-events-none"}`,
 		children: [
 			!editingLayout && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				className: "absolute inset-0 flex flex-col items-center justify-center gap-2 pointer-events-none px-4",
@@ -58736,67 +61113,77 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Move, { className: "w-2.5 h-2.5" }), "Posición / Tiempos"]
 				}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: `bg-[#090d11]/86 border border-white/15 rounded-xl px-3 py-2 shadow-lg ${editingLayout ? "pointer-events-none" : ""}`,
-					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "flex items-baseline gap-2.5",
-						children: [
-							/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "text-[9px] font-semibold text-[#eef2f5]/60 uppercase",
-								children: "Posición"
-							}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#f59e0b] tabular-nums",
-								children: [
-									hud.position,
-									"°",
-									/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+					children: [
+						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "flex items-baseline gap-2.5",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "text-[9px] font-semibold text-[#eef2f5]/60 uppercase",
+									children: "Posición"
+								}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#f59e0b] tabular-nums",
+									children: [
+										hud.position,
+										"°",
+										/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+											className: "text-sm text-[#eef2f5]/50 font-bold",
+											children: ["/", hud.totalRacers]
+										})
+									]
+								})] }),
+								/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "h-7 w-px bg-white/15" }),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "text-[9px] font-semibold text-[#eef2f5]/60 uppercase",
+									children: hud.trackClosed ? "Vuelta" : "Ruta"
+								}), hud.trackClosed ? /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+									className: "font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#eef2f5] tabular-nums",
+									children: [hud.lap, /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
 										className: "text-sm text-[#eef2f5]/50 font-bold",
-										children: ["/", hud.totalRacers]
-									})
-								]
-							})] }),
-							/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "h-7 w-px bg-white/15" }),
-							/* @__PURE__ */ import_jsx_runtime.jsxs("div", { children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "text-[9px] font-semibold text-[#eef2f5]/60 uppercase",
-								children: hud.trackClosed ? "Vuelta" : "Ruta"
-							}), hud.trackClosed ? /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "font-display text-2xl sm:text-3xl font-extrabold leading-none text-[#eef2f5] tabular-nums",
-								children: [hud.lap, /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
-									className: "text-sm text-[#eef2f5]/50 font-bold",
-									children: ["/", hud.totalLaps]
-								})]
-							}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "font-display text-xl sm:text-2xl font-extrabold leading-none text-[#38bdf8] tabular-nums",
-								children: "A→B"
-							})] })
-						]
-					}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "mt-1.5 pt-1.5 border-t border-white/10 grid grid-cols-2 gap-x-2.5 gap-y-0.5 text-[10px] font-mono tabular-nums",
-						children: [
-							/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "text-[#eef2f5]/60",
-								children: "Total"
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "text-right font-bold text-[#eef2f5]",
-								children: formatRaceTime(hud.raceTimeMs)
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "text-[#eef2f5]/60",
-								children: hud.trackClosed ? "Vuelta" : "Tramo"
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "text-right text-[#38bdf8]",
-								children: formatRaceTime(hud.currentLapMs)
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "text-[#eef2f5]/60",
-								children: "Mejor"
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-								className: "text-right text-[#4ade80]",
-								children: formatRaceTime(hud.bestLapMs)
-							})
-						]
-					})]
+										children: ["/", hud.totalLaps]
+									})]
+								}) : /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+									className: "font-display text-xl sm:text-2xl font-extrabold leading-none text-[#38bdf8] tabular-nums",
+									children: "A→B"
+								})] })
+							]
+						}),
+						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "mt-1.5 pt-1.5 border-t border-white/10 grid grid-cols-2 gap-x-2.5 gap-y-0.5 text-[10px] font-mono tabular-nums",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "text-[#eef2f5]/60",
+									children: "Total"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "text-right font-bold text-[#eef2f5]",
+									children: formatRaceTime(hud.raceTimeMs)
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "text-[#eef2f5]/60",
+									children: hud.trackClosed ? "Vuelta" : "Tramo"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "text-right text-[#38bdf8]",
+									children: formatRaceTime(hud.currentLapMs)
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "text-[#eef2f5]/60",
+									children: "Mejor"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("span", {
+									className: "text-right text-[#4ade80]",
+									children: formatRaceTime(hud.bestLapMs)
+								})
+							]
+						}),
+						hud.standings.some((s) => s.isRemote) && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "mt-1 pt-1 border-t border-white/10 flex items-center justify-between text-[9px] font-mono font-bold text-[#38bdf8]",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
+								className: "flex items-center gap-1",
+								children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", { className: "w-1.5 h-1.5 rounded-full bg-[#22c55e] animate-pulse" }), "EN LÍNEA"]
+							}), /* @__PURE__ */ import_jsx_runtime.jsxs("span", { children: [hud.standings.filter((s) => s.isPlayer || s.isRemote).length, " pilotos"] })]
+						})
+					]
 				})]
 			}),
 			shouldRenderWidget("minimap") && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -58820,7 +61207,7 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 					className: "pointer-events-none flex items-center gap-1 px-1.5 py-0.5 mb-1 rounded bg-[#090d11]/90 text-[9px] font-mono font-bold text-[#f59e0b]",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Move, { className: "w-2.5 h-2.5" }), "Botones Superiores"]
 				}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: `flex flex-wrap items-center justify-end gap-1.5 ${editingLayout ? "pointer-events-none" : ""}`,
+					className: `flex flex-wrap items-center justify-end gap-1 sm:gap-1.5 ${isPortraitPhone ? "max-w-[148px]" : "max-w-[60vw]"} ${editingLayout ? "pointer-events-none" : ""}`,
 					children: [
 						/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 							type: "button",
@@ -58930,7 +61317,7 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 					className: "pointer-events-none flex items-center gap-1 px-1.5 py-0.5 mb-1 rounded bg-[#090d11]/90 text-[9px] font-mono font-bold text-[#f59e0b]",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Move, { className: "w-2.5 h-2.5" }), "Nitro / Drift"]
 				}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: `flex flex-col gap-2 ${editingLayout ? "pointer-events-none" : ""}`,
+					className: `flex gap-1.5 sm:gap-2 ${isPortraitPhone ? "flex-row" : "flex-col"} ${editingLayout ? "pointer-events-none" : ""}`,
 					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 						type: "button",
 						onPointerDown: (e) => {
@@ -58960,7 +61347,7 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 					className: "pointer-events-none flex items-center gap-1 px-1.5 py-0.5 mb-1 rounded bg-[#090d11]/90 text-[9px] font-mono font-bold text-[#f59e0b]",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx(Move, { className: "w-2.5 h-2.5" }), "Velocímetro"]
 				}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: `bg-[#090d11]/88 border border-white/15 rounded-xl px-3 py-2 shadow-xl min-w-[186px] sm:min-w-[228px] ${editingLayout ? "pointer-events-none" : ""}`,
+					className: `bg-[#090d11]/88 border border-white/15 rounded-xl px-2.5 py-1.5 sm:px-3 sm:py-2 shadow-xl ${isPortraitPhone ? "min-w-[168px]" : "min-w-[186px] sm:min-w-[228px]"} ${editingLayout ? "pointer-events-none" : ""}`,
 					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 						className: "flex items-center gap-2.5",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -59098,7 +61485,7 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 			}),
 			editingLayout && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 				onPointerDown: (e) => e.stopPropagation(),
-				className: "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[min(94vw,520px)] rounded-xl bg-[#0d131a]/96 border border-[#f59e0b]/60 shadow-2xl p-3 sm:p-4 space-y-2.5 pointer-events-auto",
+				className: "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[min(94vw,520px)] max-h-[82dvh] overflow-y-auto racing-scroll rounded-xl bg-[#0d131a]/96 border border-[#f59e0b]/60 shadow-2xl p-3 sm:p-4 space-y-2.5 pointer-events-auto",
 				children: [
 					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 						className: "flex items-center justify-between gap-2",
@@ -59355,7 +61742,7 @@ function PWAInstallButton({ variant = "hero" }) {
 	})] });
 }
 // src/components/TitleScreen.tsx
-function TitleScreen({ selectedCarId, carDef, selectedColor, tuning, credits, totalWins, totalCars, totalTracks, isFullscreen, hasUpdate, onToggleFullscreen, onOpenUpdates, onEnterGarage, onQuickRace }) {
+function TitleScreen({ selectedCarId, carDef, selectedColor, tuning, credits, totalWins, totalCars, totalTracks, isFullscreen, hasUpdate, onToggleFullscreen, onOpenUpdates, onEnterGarage, onQuickRace, onOpenOnline }) {
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 		className: "relative w-full h-full overflow-hidden bg-[#090d11]",
 		children: [
@@ -59377,7 +61764,7 @@ function TitleScreen({ selectedCarId, carDef, selectedColor, tuning, credits, to
 			/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "absolute inset-0 bg-gradient-to-r from-[#090d11]/95 via-[#090d11]/65 to-transparent pointer-events-none" }),
 			/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "absolute inset-0 bg-gradient-to-t from-[#090d11]/90 via-transparent to-[#090d11]/70 pointer-events-none" }),
 			/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "relative z-10 h-full flex flex-col justify-between px-4 py-3 sm:px-10 sm:py-7 md:px-16 md:py-10 overflow-y-auto racing-scroll gap-4",
+				className: "relative z-10 h-full flex flex-col justify-between safe-pad sm:px-10 sm:py-7 md:px-16 md:py-10 overflow-y-auto racing-scroll gap-3 sm:gap-4 [@media(max-height:460px)]:gap-2",
 				children: [
 					/* @__PURE__ */ import_jsx_runtime.jsxs("header", {
 						className: "flex flex-wrap items-center justify-between gap-2 sm:gap-4 border-b border-white/10 pb-2.5 shrink-0",
@@ -59464,7 +61851,7 @@ function TitleScreen({ selectedCarId, carDef, selectedColor, tuning, credits, to
 							}),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("h1", {
 								className: "font-display font-extrabold leading-[0.88] tracking-tight text-[#eef2f5] uppercase",
-								style: { fontSize: "clamp(2.3rem, min(9vw, 13dvh), 6.5rem)" },
+								style: { fontSize: "clamp(2rem, min(10vw, 13dvh), 6.2rem)" },
 								children: [
 									"Poligon",
 									/* @__PURE__ */ import_jsx_runtime.jsx("br", {}),
@@ -59490,6 +61877,12 @@ function TitleScreen({ selectedCarId, carDef, selectedColor, tuning, credits, to
 										onClick: onQuickRace,
 										className: "flex items-center gap-2 bg-[#f59e0b] hover:bg-[#fbbf24] text-[#090d11] font-extrabold text-xs sm:text-sm px-5 py-2.5 sm:px-6 sm:py-3 rounded-lg transition-colors cursor-pointer whitespace-nowrap shadow-lg",
 										children: [/* @__PURE__ */ import_jsx_runtime.jsx(Play, { className: "w-4 h-4 fill-current" }), "Carrera Rápida"]
+									}),
+									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+										type: "button",
+										onClick: onOpenOnline,
+										className: "flex items-center gap-2 bg-[#0b2a3c] hover:bg-[#113d57] text-[#e0f2fe] border border-[#38bdf8]/60 font-extrabold text-xs sm:text-sm px-4 py-2.5 sm:px-5 sm:py-3 rounded-lg transition-colors cursor-pointer whitespace-nowrap shadow-lg",
+										children: [/* @__PURE__ */ import_jsx_runtime.jsx(Users, { className: "w-4 h-4 text-[#38bdf8]" }), "Online y Marcadores"]
 									}),
 									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 										type: "button",
@@ -61106,7 +63499,7 @@ function detectSoftwareWebGL() {
 	}
 }
 var RacingEngine3D = class {
-	constructor(mountEl, setup, audio, onHud, onContextLost) {
+	constructor(mountEl, setup, audio, onHud, onContextLost, onLocalFinish) {
 		this.envRT = null;
 		this.racers = [];
 		this.trafficCars = [];
@@ -61185,6 +63578,7 @@ var RacingEngine3D = class {
 		this.audio = audio;
 		this.onHud = onHud;
 		this.onContextLostCb = onContextLost;
+		this.onLocalFinishCb = onLocalFinish;
 		this.transMode = setup.trans;
 		this.trackDef = RACING_TRACKS.find((t) => t.id === setup.trackId) ?? RACING_TRACKS[0];
 		const pal = TIME_PALETTES[setup.timeOfDay === "auto" ? this.trackDef.defaultTime : setup.timeOfDay];
@@ -61253,23 +63647,112 @@ var RacingEngine3D = class {
 		this.clock.start();
 		this.scheduleNextTick();
 	}
+	createNameplateSprite(name, colorHex) {
+		const canvas = document.createElement("canvas");
+		canvas.width = 256;
+		canvas.height = 64;
+		const ctx = canvas.getContext("2d");
+		if (ctx) {
+			ctx.clearRect(0, 0, 256, 64);
+			ctx.fillStyle = "rgba(9, 13, 17, 0.84)";
+			ctx.strokeStyle = colorHex || "#f59e0b";
+			ctx.lineWidth = 4;
+			ctx.beginPath();
+			if (typeof ctx.roundRect === "function") ctx.roundRect(12, 10, 232, 44, 12);
+			else ctx.rect(12, 10, 232, 44);
+			ctx.fill();
+			ctx.stroke();
+			ctx.fillStyle = "#eef2f5";
+			ctx.font = "bold 24px sans-serif";
+			ctx.textAlign = "center";
+			ctx.textBaseline = "middle";
+			ctx.fillText(name.slice(0, 16), 128, 33);
+		}
+		const texture = new CanvasTexture(canvas);
+		texture.colorSpace = SRGBColorSpace;
+		const sprite = new Sprite(new SpriteMaterial({
+			map: texture,
+			transparent: true,
+			depthTest: true,
+			depthWrite: false
+		}));
+		sprite.scale.set(3.2, .8, 1);
+		return sprite;
+	}
 	spawnGrid(nightMode) {
 		const playerDef = this.setup.carDef ?? RACING_CARS.find((c) => c.id === this.setup.carId) ?? RACING_CARS[0];
-		const totalCount = this.setup.mode === "race" ? 6 : 1;
-		const candidates = RACING_CARS.filter((c) => c.id !== playerDef.id);
-		candidates.sort((a, b) => Math.abs(a.maxKmh - playerDef.maxKmh) - Math.abs(b.maxKmh - playerDef.maxKmh));
-		const aiPool = candidates.slice(0, 10);
+		const online = this.setup.online;
+		const N = this.builtTrack.samples.length;
+		const isClosed = this.builtTrack.closed;
 		const personalities = [
 			"aggressive",
 			"clean",
 			"technical"
 		];
-		const N = this.builtTrack.samples.length;
-		const isClosed = this.builtTrack.closed;
-		for (let slot = 0; slot < totalCount; slot++) {
-			const isPlayer = slot === totalCount - 1;
-			const carDef = isPlayer ? playerDef : aiPool[slot * 2 % aiPool.length];
-			const color = isPlayer ? this.setup.carColor : PAINT_SWATCHES[(slot * 2 + 1) % PAINT_SWATCHES.length].hex;
+		const candidates = RACING_CARS.filter((c) => c.id !== playerDef.id);
+		candidates.sort((a, b) => Math.abs(a.maxKmh - playerDef.maxKmh) - Math.abs(b.maxKmh - playerDef.maxKmh));
+		const aiPool = candidates.slice(0, 10);
+		const entries = [];
+		if (online && online.grid.length > 0) {
+			const sortedGrid = [...online.grid].sort((a, b) => a.slot - b.slot);
+			for (const g of sortedGrid) {
+				const isLocal = g.playerId === online.playerId;
+				const resolvedDef = isLocal ? playerDef : RACING_CARS.find((c) => c.id === g.carId) ?? RACING_CARS[0];
+				entries.push({
+					id: isLocal ? "player" : `remote_${g.playerId}`,
+					name: g.name,
+					isPlayer: isLocal,
+					isRemoteHuman: !isLocal,
+					remoteId: isLocal ? void 0 : g.playerId,
+					carDef: resolvedDef,
+					color: isLocal ? this.setup.carColor : g.color,
+					slot: g.slot
+				});
+			}
+			if (!entries.some((e) => e.isPlayer)) entries.push({
+				id: "player",
+				name: online.playerName || "Tú",
+				isPlayer: true,
+				isRemoteHuman: false,
+				carDef: playerDef,
+				color: this.setup.carColor,
+				slot: entries.length
+			});
+			if (online.fillWithAi && this.setup.mode === "race") {
+				let aiIdx = 0;
+				while (entries.length < 6) {
+					const slot = entries.length;
+					entries.push({
+						id: `ai_${slot}`,
+						name: AI_NAMES[aiIdx % AI_NAMES.length],
+						isPlayer: false,
+						isRemoteHuman: false,
+						carDef: aiPool[aiIdx * 2 % aiPool.length],
+						color: PAINT_SWATCHES[(slot * 2 + 1) % PAINT_SWATCHES.length].hex,
+						slot
+					});
+					aiIdx += 1;
+				}
+			}
+		} else {
+			const totalCount = this.setup.mode === "race" ? 6 : 1;
+			for (let slot = 0; slot < totalCount; slot++) {
+				const isPlayer = slot === totalCount - 1;
+				entries.push({
+					id: isPlayer ? "player" : `ai_${slot}`,
+					name: isPlayer ? "Tú" : AI_NAMES[slot % AI_NAMES.length],
+					isPlayer,
+					isRemoteHuman: false,
+					carDef: isPlayer ? playerDef : aiPool[slot * 2 % aiPool.length],
+					color: isPlayer ? this.setup.carColor : PAINT_SWATCHES[(slot * 2 + 1) % PAINT_SWATCHES.length].hex,
+					slot
+				});
+			}
+		}
+		for (let i = 0; i < entries.length; i++) {
+			const entry = entries[i];
+			const slot = i;
+			const { isPlayer, isRemoteHuman, carDef, color } = entry;
 			const row = Math.floor(slot / 2);
 			const col = slot % 2 === 0 ? -1 : 1;
 			const sampleOffset = (row * 9 + slot % 2 * 4 + 5) % N;
@@ -61285,16 +63768,25 @@ var RacingEngine3D = class {
 				isPlayer,
 				isSoftwareGl: this.isSoftwareGl,
 				nightMode,
-				helmetColor: isPlayer ? "#f59e0b" : "#e2e8f0",
+				helmetColor: isPlayer ? "#f59e0b" : isRemoteHuman ? "#38bdf8" : "#e2e8f0",
 				tuning: racerTuning
 			});
 			built.group.position.set(x, y, z);
 			built.group.rotation.y = -yaw;
+			let remoteNameSprite;
+			if (isRemoteHuman) {
+				remoteNameSprite = this.createNameplateSprite(entry.name, color);
+				remoteNameSprite.position.set(0, carDef.shape === "truck" ? 3.8 : 2.35, 0);
+				built.group.add(remoteNameSprite);
+			}
 			this.scene.add(built.group);
 			const racer = {
-				id: isPlayer ? "player" : `ai_${slot}`,
-				name: isPlayer ? "Tú" : AI_NAMES[slot % AI_NAMES.length],
+				id: entry.id,
+				name: entry.name,
 				isPlayer,
+				isRemoteHuman,
+				remoteId: entry.remoteId,
+				remoteNameSprite,
 				carDef,
 				tunedStats: computeTunedStats(carDef, racerTuning),
 				color,
@@ -61329,7 +63821,7 @@ var RacingEngine3D = class {
 				aiPersonality: personalities[slot % personalities.length],
 				aiNeedPit: false,
 				tripMeters: 0,
-				fuelPct: isPlayer ? 100 : 72 + slot % 3 * 9,
+				fuelPct: isPlayer || isRemoteHuman ? 100 : 72 + slot % 3 * 9,
 				tires: [
 					100,
 					100,
@@ -61735,16 +64227,19 @@ var RacingEngine3D = class {
 		for (const r of this.racers) {
 			if (r.hazardCooldown > 0) r.hazardCooldown -= dt;
 			if (r.damageCooldown > 0) r.damageCooldown -= dt;
-			if (r.isPlayer && !r.finished) this.updatePlayerPhysics(r, dt);
+			if (r.isRemoteHuman) this.updateRemoteHuman(r, dt);
+			else if (r.isPlayer && !r.finished) this.updatePlayerPhysics(r, dt);
 			else this.updateAiPhysics(r, dt);
 		}
 		this.updateTraffic(dt);
 		this.resolveCarCollisions();
 		this.resolveCarCollisions();
 		for (const r of this.racers) {
-			this.clampRacerInsideWalls(r);
+			if (!r.isRemoteHuman) {
+				this.clampRacerInsideWalls(r);
+				this.updateRacerProgress(r);
+			}
 			this.updateRacerVisuals(r, dt);
-			this.updateRacerProgress(r);
 		}
 		this.syncTrafficVisuals();
 		this.updateSmoke(dt);
@@ -62334,10 +64829,14 @@ var RacingEngine3D = class {
 				const { nx, nz, overlap } = hit;
 				const totalM = a.carDef.mass + b.carDef.mass;
 				const sep = overlap + .025;
-				a.x -= nx * sep * (b.carDef.mass / totalM);
-				a.z -= nz * sep * (b.carDef.mass / totalM);
-				b.x += nx * sep * (a.carDef.mass / totalM);
-				b.z += nz * sep * (a.carDef.mass / totalM);
+				const aRemote = Boolean(a.isRemoteHuman);
+				const bRemote = Boolean(b.isRemoteHuman);
+				const sepScaleA = aRemote ? 0 : bRemote ? 1 : b.carDef.mass / totalM;
+				const sepScaleB = bRemote ? 0 : aRemote ? 1 : a.carDef.mass / totalM;
+				a.x -= nx * sep * sepScaleA;
+				a.z -= nz * sep * sepScaleA;
+				b.x += nx * sep * sepScaleB;
+				b.z += nz * sep * sepScaleB;
 				const afx = Math.cos(a.yaw);
 				const afz = Math.sin(a.yaw);
 				const bfx = Math.cos(b.yaw);
@@ -62353,12 +64852,12 @@ var RacingEngine3D = class {
 					const dvaz = -(jImp / a.carDef.mass) * nz;
 					const dvbx = jImp / b.carDef.mass * nx;
 					const dvbz = jImp / b.carDef.mass * nz;
-					a.speed = (vax + dvax) * afx + (vaz + dvaz) * afz;
-					b.speed = (vbx + dvbx) * bfx + (vbz + dvbz) * bfz;
+					if (!aRemote) a.speed = (vax + dvax) * afx + (vaz + dvaz) * afz;
+					if (!bRemote) b.speed = (vbx + dvbx) * bfx + (vbz + dvbz) * bfz;
 					const sideA = dvax * -afz + dvaz * afx;
 					const sideB = dvbx * -bfz + dvbz * bfx;
-					a.yaw += MathUtils.clamp(sideA * .0045, -.14, .14);
-					b.yaw += MathUtils.clamp(sideB * .0045, -.14, .14);
+					if (!aRemote) a.yaw += MathUtils.clamp(sideA * .0045, -.14, .14);
+					if (!bRemote) b.yaw += MathUtils.clamp(sideB * .0045, -.14, .14);
 				}
 				const relSpeed = Math.abs(relVn) + Math.abs(a.speed - b.speed) * .25;
 				if (relSpeed > 9) {
@@ -62475,11 +64974,95 @@ var RacingEngine3D = class {
 		} else if (sector === r.checkpointQuarter + 1) r.checkpointQuarter = sector;
 		r.totalProgress = r.lap - 1 + t;
 	}
+	updateRemoteHuman(r, dt) {
+		const t = r.remoteTarget;
+		if (!t) return;
+		const ageSec = Math.min(.22, Math.max(0, (performance.now() - t.receivedAt) / 1e3));
+		const predX = t.x + Math.cos(t.yaw) * t.speed * ageSec * .72;
+		const predZ = t.z + Math.sin(t.yaw) * t.speed * ageSec * .72;
+		if (Math.hypot(predX - r.x, predZ - r.z) > 40) {
+			r.x = t.x;
+			r.y = t.y;
+			r.z = t.z;
+			r.yaw = t.yaw;
+		} else {
+			const k = 1 - Math.exp(-12 * dt);
+			r.x = MathUtils.lerp(r.x, predX, k);
+			r.y = MathUtils.lerp(r.y, t.y, k);
+			r.z = MathUtils.lerp(r.z, predZ, k);
+			let dyaw = t.yaw - r.yaw;
+			while (dyaw > Math.PI) dyaw -= Math.PI * 2;
+			while (dyaw < -Math.PI) dyaw += Math.PI * 2;
+			r.yaw += dyaw * k;
+		}
+		r.speed = MathUtils.lerp(r.speed, t.speed, Math.min(1, dt * 10));
+		r.steerAngle = MathUtils.lerp(r.steerAngle, t.steerAngle, Math.min(1, dt * 12));
+		r.driftAngle = MathUtils.lerp(r.driftAngle, t.driftAngle, Math.min(1, dt * 10));
+		r.gear = t.gear;
+		r.nitroActive = t.nitroActive;
+		r.lap = t.lap;
+		r.sampleIdx = t.sampleIdx;
+		if (!r.finished) r.totalProgress = t.totalProgress;
+		r.punctured = [...t.punctured];
+		r.bodyHealth = t.bodyHealth;
+		r.built.beamGroup.visible = t.lightsOn;
+	}
+	getLocalTelemetry() {
+		const p = this.playerRacer;
+		return {
+			x: Number(p.x.toFixed(2)),
+			y: Number(p.y.toFixed(2)),
+			z: Number(p.z.toFixed(2)),
+			yaw: Number(p.yaw.toFixed(4)),
+			speed: Number(p.speed.toFixed(2)),
+			steerAngle: Number(p.steerAngle.toFixed(3)),
+			driftAngle: Number(p.driftAngle.toFixed(3)),
+			gear: p.gear,
+			nitroActive: p.nitroActive || p.boostTimer > 0,
+			lap: p.lap,
+			sampleIdx: p.sampleIdx,
+			totalProgress: Number(p.totalProgress.toFixed(4)),
+			punctured: [...p.punctured],
+			bodyHealth: Math.round(p.bodyHealth),
+			lightsOn: p.built.beamGroup.visible,
+			sirenOn: Boolean(p.built.sirenRedMat)
+		};
+	}
+	applyRemoteState(t) {
+		const r = this.racers.find((x) => x.remoteId === t.playerId);
+		if (!r) return;
+		r.remoteTarget = {
+			...t,
+			receivedAt: performance.now()
+		};
+	}
+	markRemoteFinished(playerId, finishTimeMs, bestLapMs) {
+		const r = this.racers.find((x) => x.remoteId === playerId);
+		if (!r) return;
+		r.finished = true;
+		r.finishTimeMs = finishTimeMs;
+		if (bestLapMs !== null) r.bestLapMs = bestLapMs;
+		r.totalProgress = this.builtTrack.closed ? this.trackDef.laps + 1 : 1.5 + Math.max(0, 1 - finishTimeMs / 1e7);
+		this.emitHud();
+	}
+	removeRemotePlayer(playerId) {
+		const idx = this.racers.findIndex((x) => x.remoteId === playerId);
+		if (idx < 0) return;
+		const [removed] = this.racers.splice(idx, 1);
+		this.scene.remove(removed.built.group);
+		if (removed.remoteNameSprite) {
+			const mat = removed.remoteNameSprite.material;
+			mat.map?.dispose();
+			mat.dispose();
+		}
+		this.emitHud();
+	}
 	finishPlayerRace() {
 		this.phase = "finished";
 		const pos = this.getSortedStandings().findIndex((s) => s.isPlayer) + 1;
 		this.audio.playFinish(pos <= 3);
 		this.showBanner(pos === 1 ? "¡1° LUGAR! ¡CAMPEÓN!" : `Meta · ${pos}° Lugar`, 4);
+		this.onLocalFinishCb?.(Math.round(this.raceTimeMs), this.playerRacer.bestLapMs ? Math.round(this.playerRacer.bestLapMs) : null);
 		this.emitHud();
 	}
 	updateRacerVisuals(r, dt) {
@@ -62669,6 +65252,7 @@ var RacingEngine3D = class {
 			id: r.id,
 			name: r.name,
 			isPlayer: r.isPlayer,
+			isRemote: Boolean(r.isRemoteHuman),
 			color: r.color,
 			position: i + 1,
 			lap: r.lap,
@@ -62764,10 +65348,11 @@ var RacingEngine3D = class {
 		this.scene.traverse((obj) => {
 			const m = obj;
 			if (m.geometry) m.geometry.dispose();
-			if (m.material) {
-				if (Array.isArray(m.material)) m.material.forEach((mat) => mat.dispose());
-				else m.material.dispose();
-			}
+			if (m.material) (Array.isArray(m.material) ? m.material : [m.material]).forEach((mat) => {
+				const sp = mat;
+				if (sp.isSpriteMaterial && sp.map) sp.map.dispose();
+				mat.dispose();
+			});
 		});
 		this.envRT?.dispose();
 		this.renderer.dispose();
@@ -62790,12 +65375,23 @@ function App() {
 	const [updateModalOpen, setUpdateModalOpen] = import_react.useState(false);
 	const [availableUpdate, setAvailableUpdate] = import_react.useState(null);
 	const [finishInfo, setFinishInfo] = import_react.useState(null);
+	const [onlineOpen, setOnlineOpen] = import_react.useState(false);
+	const [onlineInitialTab, setOnlineInitialTab] = import_react.useState("rooms");
+	const [onlineStatus, setOnlineStatus] = import_react.useState("idle");
+	const [onlineError, setOnlineError] = import_react.useState(null);
+	const [onlineNotice, setOnlineNotice] = import_react.useState(null);
+	const [onlinePlayerId, setOnlinePlayerId] = import_react.useState(null);
+	const [onlineRooms, setOnlineRooms] = import_react.useState([]);
+	const [onlineRoom, setOnlineRoom] = import_react.useState(null);
+	const [nickname, setNickname] = import_react.useState(() => loadSavedNickname());
 	const raceMountRef = import_react.useRef(null);
 	const engineRef = import_react.useRef(null);
 	const audioRef = import_react.useRef(null);
+	const mpRef = import_react.useRef(null);
 	const rewardClaimedRef = import_react.useRef(false);
 	const committedTripKmRef = import_react.useRef(0);
 	if (!audioRef.current) audioRef.current = new RacingAudio();
+	if (!mpRef.current) mpRef.current = new MultiplayerClient();
 	import_react.useEffect(() => {
 		setIsTouchDevice("ontouchstart" in window || navigator.maxTouchPoints > 0);
 		const onFsChange = () => {
@@ -62920,12 +65516,122 @@ function App() {
 		save,
 		startRace
 	]);
+	const latestCarRef = import_react.useRef(selectedCar);
+	const latestColorRef = import_react.useRef(selectedColor);
+	const latestTuningRef = import_react.useRef(selectedTuning);
+	const latestSaveRef = import_react.useRef(save);
+	const latestNicknameRef = import_react.useRef(nickname);
+	const latestStartRaceRef = import_react.useRef(startRace);
+	latestCarRef.current = selectedCar;
+	latestColorRef.current = selectedColor;
+	latestTuningRef.current = selectedTuning;
+	latestSaveRef.current = save;
+	latestNicknameRef.current = nickname;
+	latestStartRaceRef.current = startRace;
+	import_react.useEffect(() => {
+		const client = mpRef.current;
+		if (!client) return;
+		client.setEvents({
+			onStatus: (st) => setOnlineStatus(st),
+			onWelcome: (pid, rooms) => {
+				if (pid) setOnlinePlayerId(pid);
+				setOnlineRooms(rooms);
+			},
+			onRoomsList: (rooms) => setOnlineRooms(rooms),
+			onRoomJoined: (pid, room) => {
+				if (pid) setOnlinePlayerId(pid);
+				setOnlineRoom(room);
+				setOnlineError(null);
+			},
+			onRoomLeft: () => {
+				setOnlineRoom(null);
+				setOnlineNotice(null);
+			},
+			onRoomState: (room, notice) => {
+				setOnlineRoom(room);
+				if (notice) setOnlineNotice(notice);
+			},
+			onReturnedLobby: (room) => {
+				setOnlineRoom(room);
+				setOnlineNotice("De vuelta en la sala de espera.");
+				setPaused(false);
+				setEditingRaceLayout(false);
+				setOnlineInitialTab("lobby");
+				setOnlineOpen(true);
+				setScreen("garage");
+			},
+			onRaceStart: ({ room, grid, matchId }) => {
+				const car = latestCarRef.current;
+				const color = latestColorRef.current;
+				const tuning = latestTuningRef.current;
+				const curSave = latestSaveRef.current;
+				const myId = client.getPlayerId() ?? "";
+				const trans = curSave.preferredTransByCar[car.id] ?? car.defaultTrans;
+				setOnlineRoom(room);
+				setOnlineError(null);
+				setOnlineOpen(false);
+				latestStartRaceRef.current({
+					carId: car.id,
+					carDef: car,
+					carColor: color,
+					tuning,
+					trans,
+					trackId: room.settings.trackId,
+					mode: room.settings.mode,
+					timeOfDay: room.settings.timeOfDay,
+					weather: room.settings.weather,
+					initialOdometerKm: curSave.odometerKmByCar[car.id] ?? 0,
+					online: {
+						roomCode: room.code,
+						matchId,
+						playerId: myId,
+						playerName: latestNicknameRef.current,
+						grid,
+						fillWithAi: room.settings.fillWithAi
+					}
+				});
+			},
+			onRemoteTelemetry: (telemetry) => {
+				engineRef.current?.applyRemoteState(telemetry);
+			},
+			onPlayerLeft: (pid, name) => {
+				engineRef.current?.removeRemotePlayer(pid);
+				setOnlineNotice(`${name} abandonó la carrera.`);
+			},
+			onRaceResults: (room, finishedPlayer) => {
+				setOnlineRoom(room);
+				if (finishedPlayer && finishedPlayer.playerId !== client.getPlayerId()) engineRef.current?.markRemoteFinished(finishedPlayer.playerId, finishedPlayer.finishTimeMs, finishedPlayer.bestLapMs);
+			},
+			onError: (msg) => setOnlineError(msg)
+		});
+		return () => {
+			client.disconnect();
+		};
+	}, []);
+	import_react.useEffect(() => {
+		if (!onlineRoom || onlineRoom.phase !== "lobby") return;
+		mpRef.current?.updatePlayer({
+			name: nickname,
+			carId: selectedCar.id,
+			carName: selectedCar.name,
+			color: selectedColor
+		});
+	}, [
+		nickname,
+		selectedCar.id,
+		selectedCar.name,
+		selectedColor,
+		onlineRoom?.code,
+		onlineRoom?.phase
+	]);
 	import_react.useEffect(() => {
 		if (screen !== "race" || !raceSetup) return;
 		const el = raceMountRef.current;
 		const audio = audioRef.current;
 		if (!el || !audio) return;
-		const engine = new RacingEngine3D(el, raceSetup, audio, (snap) => setHud(snap), () => setContextLost(true));
+		const engine = new RacingEngine3D(el, raceSetup, audio, (snap) => setHud(snap), () => setContextLost(true), raceSetup.online ? (finishTimeMs, bestLapMs) => {
+			mpRef.current?.sendFinish(finishTimeMs, bestLapMs);
+		} : void 0);
 		engineRef.current = engine;
 		return () => {
 			engine.dispose();
@@ -62937,6 +65643,15 @@ function App() {
 		raceSetup,
 		raceSessionKey
 	]);
+	import_react.useEffect(() => {
+		if (screen !== "race" || !raceSetup?.online) return;
+		const id = window.setInterval(() => {
+			const engine = engineRef.current;
+			if (!engine) return;
+			mpRef.current?.sendTelemetry(engine.getLocalTelemetry());
+		}, 66);
+		return () => window.clearInterval(id);
+	}, [screen, raceSetup]);
 	import_react.useEffect(() => {
 		if (!hud || hud.phase !== "finished" || !raceSetup || rewardClaimedRef.current) return;
 		rewardClaimedRef.current = true;
@@ -63054,8 +65769,75 @@ function App() {
 			trackId: nextTrack.id
 		});
 	};
+	const handleOpenOnline = import_react.useCallback((tab = "rooms") => {
+		setOnlineInitialTab(onlineRoom && tab === "rooms" ? "lobby" : tab);
+		setOnlineError(null);
+		setOnlineOpen(true);
+		mpRef.current?.connect();
+		mpRef.current?.requestRooms();
+	}, [onlineRoom]);
+	const handleChangeNickname = import_react.useCallback((name) => {
+		const clean = name.slice(0, 20);
+		setNickname(clean);
+		saveNickname(clean);
+	}, []);
+	const getPlayerIdentity = import_react.useCallback(() => ({
+		name: nickname.trim() || "Piloto",
+		carId: selectedCar.id,
+		carName: selectedCar.name,
+		color: selectedColor
+	}), [
+		nickname,
+		selectedCar.id,
+		selectedCar.name,
+		selectedColor
+	]);
+	const handleCreateOnlineRoom = import_react.useCallback((settings) => {
+		setOnlineError(null);
+		mpRef.current?.createRoom(getPlayerIdentity(), settings);
+	}, [getPlayerIdentity]);
+	const handleQuickOnlineJoin = import_react.useCallback((settings) => {
+		setOnlineError(null);
+		mpRef.current?.quickJoin(getPlayerIdentity(), settings);
+	}, [getPlayerIdentity]);
+	const handleJoinOnlineRoom = import_react.useCallback((code) => {
+		setOnlineError(null);
+		mpRef.current?.joinRoom(code, getPlayerIdentity());
+	}, [getPlayerIdentity]);
+	const handleLeaveOnlineRoom = import_react.useCallback(() => {
+		mpRef.current?.leaveRoom();
+		setOnlineRoom(null);
+		setOnlineNotice(null);
+	}, []);
+	const handleExitRaceToGarage = import_react.useCallback(() => {
+		commitOdometer();
+		if (raceSetup?.online) {
+			mpRef.current?.leaveRoom();
+			setOnlineRoom(null);
+		}
+		setPaused(false);
+		setEditingRaceLayout(false);
+		setScreen("garage");
+	}, [commitOdometer, raceSetup?.online]);
+	const handleReturnOnlineToLobby = import_react.useCallback(() => {
+		commitOdometer();
+		if (Boolean(onlineRoom && onlinePlayerId && onlineRoom.hostId === onlinePlayerId)) mpRef.current?.resetLobby();
+		else {
+			setOnlineInitialTab("lobby");
+			setOnlineOpen(true);
+			setPaused(false);
+			setEditingRaceLayout(false);
+			setScreen("garage");
+		}
+	}, [
+		commitOdometer,
+		onlineRoom,
+		onlinePlayerId
+	]);
 	const activeRaceCar = raceSetup ? raceSetup.carDef ?? allCars.find((c) => c.id === raceSetup.carId) ?? selectedCar : selectedCar;
 	const activeRaceTrack = raceSetup ? RACING_TRACKS.find((t) => t.id === raceSetup.trackId) ?? RACING_TRACKS[0] : RACING_TRACKS[0];
+	const isOnlineRace = Boolean(raceSetup?.online);
+	const isOnlineHost = Boolean(onlineRoom && onlinePlayerId && onlineRoom.hostId === onlinePlayerId);
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 		className: "relative w-full h-full overflow-hidden bg-[#090d11]",
 		children: [
@@ -63073,13 +65855,15 @@ function App() {
 				onToggleFullscreen: toggleFullscreen,
 				onOpenUpdates: () => setUpdateModalOpen(true),
 				onEnterGarage: () => setScreen("garage"),
-				onQuickRace: handleQuickRace
+				onQuickRace: handleQuickRace,
+				onOpenOnline: () => handleOpenOnline("rooms")
 			}),
 			screen === "garage" && /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(GarageScreen, {
 				save,
 				isFullscreen,
 				onToggleFullscreen: toggleFullscreen,
 				onOpenLayoutEditor: () => setGarageLayoutOpen(true),
+				onOpenOnline: () => handleOpenOnline("rooms"),
 				onUpdateSave: updateSave,
 				onBack: () => setScreen("title"),
 				onStartRace: (opts) => startRace({
@@ -63177,12 +65961,7 @@ function App() {
 						engineRef.current?.setPaused(true);
 					},
 					onOpenUpdates: () => setUpdateModalOpen(true),
-					onExitToGarage: () => {
-						commitOdometer();
-						setPaused(false);
-						setEditingRaceLayout(false);
-						setScreen("garage");
-					}
+					onExitToGarage: handleExitRaceToGarage
 				}),
 				hud?.phase === "finished" && finishInfo && /* @__PURE__ */ import_jsx_runtime.jsx(RaceFinishModal, {
 					trackName: activeRaceTrack.name,
@@ -63193,13 +65972,15 @@ function App() {
 					isNewRecord: finishInfo.isNewRecord,
 					prizeEarned: finishInfo.prizeEarned,
 					standings: hud.standings,
+					isOnline: isOnlineRace,
+					isHost: isOnlineHost,
+					localPlayerId: onlinePlayerId,
+					onlineResults: isOnlineRace ? onlineRoom?.results : void 0,
+					onReturnToLobby: isOnlineRace ? handleReturnOnlineToLobby : void 0,
+					onOpenLeaderboard: isOnlineRace ? () => handleOpenOnline("leaderboard") : void 0,
 					onRetry: () => startRace(raceSetup),
 					onNextTrack: handleNextTrack,
-					onBackToGarage: () => {
-						commitOdometer();
-						setEditingRaceLayout(false);
-						setScreen("garage");
-					}
+					onBackToGarage: handleExitRaceToGarage
 				}),
 				contextLost && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: "fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#090d11]/95 p-6 text-center",
@@ -63225,6 +66006,31 @@ function App() {
 				initialRelease: availableUpdate,
 				onReleaseFound: setAvailableUpdate,
 				onClose: () => setUpdateModalOpen(false)
+			}),
+			onlineOpen && /* @__PURE__ */ import_jsx_runtime.jsx(OnlineModal, {
+				initialTab: onlineInitialTab,
+				status: onlineStatus,
+				error: onlineError,
+				notice: onlineNotice,
+				playerId: onlinePlayerId,
+				nickname,
+				selectedCar,
+				selectedColor,
+				selectedTrackId: save.selectedTrackId,
+				rooms: onlineRooms,
+				room: onlineRoom,
+				onChangeNickname: handleChangeNickname,
+				onClearError: () => setOnlineError(null),
+				onReconnect: () => mpRef.current?.reconnectNow(),
+				onRefreshRooms: () => mpRef.current?.requestRooms(),
+				onCreateRoom: handleCreateOnlineRoom,
+				onQuickJoin: handleQuickOnlineJoin,
+				onJoinRoom: handleJoinOnlineRoom,
+				onLeaveRoom: handleLeaveOnlineRoom,
+				onToggleReady: (ready) => mpRef.current?.setReady(ready),
+				onUpdateSettings: (settings) => mpRef.current?.updateSettings(settings),
+				onStartRace: () => mpRef.current?.startRace(),
+				onClose: () => setOnlineOpen(false)
 			}),
 			/* @__PURE__ */ import_jsx_runtime.jsx(OfflineIndicator, {})
 		]

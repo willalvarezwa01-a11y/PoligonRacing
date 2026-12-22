@@ -1,4 +1,4 @@
-import { Car, Flag, Gauge, Maximize2, Minimize2, Play, RefreshCw, Trophy } from 'lucide-react';
+import { Car, Gauge, Maximize2, Minimize2, Play, RefreshCw, Trophy } from 'lucide-react';
 import { CarDef, CarTuning } from '../game/racingTypes';
 import { PWAInstallButton } from './PWAInstallButton';
 import { Showroom3DCanvas } from './Showroom3DCanvas';
@@ -58,8 +58,13 @@ export function TitleScreen({
       <div className="relative z-10 h-full flex flex-col justify-between px-4 py-3 sm:px-10 sm:py-7 md:px-16 md:py-10 overflow-y-auto racing-scroll gap-4">
         {/* Quiet top bar */}
         <header className="flex flex-wrap items-center justify-between gap-2 sm:gap-4 border-b border-white/10 pb-2.5 shrink-0">
-          <div className="flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-[#eef2f5]/85 font-semibold whitespace-nowrap">
-            <Flag className="w-4 h-4 text-[#f59e0b]" />
+          <div className="flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-[#eef2f5]/90 font-semibold whitespace-nowrap">
+            <img
+              src="/pwa-192x192.png"
+              alt="Poligon Racing"
+              referrerPolicy="no-referrer"
+              className="w-7 h-7 rounded-md border border-white/15 object-cover shadow"
+            />
             <span>Poligon Racing</span>
           </div>
           <div className="flex flex-wrap items-center gap-2.5 sm:gap-4 text-xs font-mono tabular-nums text-[#eef2f5]/80">

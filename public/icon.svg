@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <rect width="128" height="128" rx="22" fill="#0b1014"/>
-  <path d="M40 24h48l6 10 10 5v32c0 21-18 33-40 39-22-6-40-18-40-39V39l10-5 6-10Z" fill="#f5b841"/>
-  <path d="M36 44l28 24 28-24v26c0 14-12 24-28 30-16-6-28-16-28-30V44Z" fill="#0b1014" opacity="0.16"/>
-  <path d="M29 73l14-18 11 12 10-20 14 20 8-10 13 16H29Z" fill="#0b1014"/>
-  <path d="M58 75h12l9 26H49l9-26Z" fill="#0b1014"/>
-  <path d="M62.5 78h3l1 9h-5l1-9Zm-.5 13h4l1 8h-6l1-8Z" fill="#f5b841"/>
-  <text x="64" y="47" text-anchor="middle" fill="#0b1014" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="22" letter-spacing="1.5">GTM</text>
+  <rect width="128" height="128" rx="28" fill="#071218"/>
+  <polygon points="64,12 108,38 108,90 64,116 20,90 20,38" fill="#0d1b24" stroke="#5b6f7e" stroke-width="5"/>
+  <polygon points="34,74 44,50 84,48 98,64 94,78 36,80" fill="#2c3d4a" stroke="#90a4b4" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="50,52 78,51 86,62 46,64" fill="#071218"/>
+  <line x1="60" y1="51" x2="54" y2="79" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="68" y1="51" x2="62" y2="79" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="36,68 48,66 44,74 34,74" fill="#fbbf24"/>
+  <polygon points="84,65 96,64 94,72 82,73" fill="#f59e0b"/>
+  <circle cx="48" cy="80" r="8" fill="#071218" stroke="#f59e0b" stroke-width="2.5"/>
+  <circle cx="84" cy="78" r="8" fill="#071218" stroke="#f59e0b" stroke-width="2.5"/>
 </svg>

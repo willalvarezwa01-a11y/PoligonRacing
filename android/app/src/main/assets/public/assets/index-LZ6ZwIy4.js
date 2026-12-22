@@ -13315,12 +13315,14 @@ var REPO_STORAGE_KEY = "poligon_racing_github_repo";
 var REPO_PATTERN = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
 function getBuiltInVersion() {
 	try {
-		return "1.0.0".trim();
+		return "Murat20".trim();
 	} catch {
 		return "1.0.0";
 	}
 }
 function getBuiltInGithubRepo() {
+	const envRepo = "Murat20";
+	if (REPO_PATTERN.test(envRepo.trim())) return envRepo.trim();
 	return "";
 }
 function getSavedGithubRepo() {
@@ -59380,8 +59382,13 @@ function TitleScreen({ selectedCarId, carDef, selectedColor, tuning, credits, to
 					/* @__PURE__ */ import_jsx_runtime.jsxs("header", {
 						className: "flex flex-wrap items-center justify-between gap-2 sm:gap-4 border-b border-white/10 pb-2.5 shrink-0",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-[#eef2f5]/85 font-semibold whitespace-nowrap",
-							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Flag, { className: "w-4 h-4 text-[#f59e0b]" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "Poligon Racing" })]
+							className: "flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-[#eef2f5]/90 font-semibold whitespace-nowrap",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx("img", {
+								src: "/pwa-192x192.png",
+								alt: "Poligon Racing",
+								referrerPolicy: "no-referrer",
+								className: "w-7 h-7 rounded-md border border-white/15 object-cover shadow"
+							}), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: "Poligon Racing" })]
 						}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							className: "flex flex-wrap items-center gap-2.5 sm:gap-4 text-xs font-mono tabular-nums text-[#eef2f5]/80",
 							children: [

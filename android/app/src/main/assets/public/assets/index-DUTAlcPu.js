@@ -61056,38 +61056,41 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 		ref: stageRef,
 		className: `fixed safe-stage z-20 select-none overflow-hidden ${editingLayout ? "bg-[#090d11]/45 pointer-events-auto" : "pointer-events-none"}`,
 		children: [
-			!editingLayout && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+			!editingLayout && hud.phase === "countdown" && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 				className: "absolute inset-0 flex flex-col items-center justify-center gap-2 pointer-events-none px-4",
+				children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "flex flex-col items-center",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "font-display font-extrabold text-[#f59e0b] drop-shadow-[0_6px_24px_rgba(0,0,0,0.9)] tabular-nums",
+						style: { fontSize: "clamp(3.6rem, 11vw, 6.8rem)" },
+						children: hud.countdownText
+					}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "text-[11px] sm:text-xs font-mono text-[#eef2f5]/85 bg-[#090d11]/82 px-3 py-1 rounded border border-white/15 text-center",
+						children: transLabel === "manual" ? "Modo Manual · Usa ▲/▼ o E/Q para cambiar marchas" : "Modo Automático · Presiona T en cualquier momento para Manual"
+					})]
+				})
+			}),
+			!editingLayout && hud.phase !== "countdown" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+				className: "absolute top-1.5 sm:top-2.5 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center gap-1 pointer-events-none w-full max-w-[min(86vw,340px)] px-2",
 				children: [
-					hud.phase === "countdown" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "flex flex-col items-center",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "font-display font-extrabold text-[#f59e0b] drop-shadow-[0_6px_24px_rgba(0,0,0,0.9)] tabular-nums",
-							style: { fontSize: "clamp(3.6rem, 11vw, 6.8rem)" },
-							children: hud.countdownText
-						}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "text-[11px] sm:text-xs font-mono text-[#eef2f5]/85 bg-[#090d11]/82 px-3 py-1 rounded border border-white/15 text-center",
-							children: transLabel === "manual" ? "Modo Manual · Usa ▲/▼ o E/Q para cambiar marchas" : "Modo Automático · Presiona T en cualquier momento para Manual"
-						})]
-					}),
-					hud.banner && hud.phase !== "countdown" && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "px-4 py-1.5 sm:px-5 sm:py-2 rounded-lg bg-[#090d11]/88 border border-[#f59e0b]/60 font-display text-xl sm:text-3xl font-extrabold uppercase tracking-wide text-[#f59e0b] shadow-xl animate-race-fade-up text-center",
+					hud.banner && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "px-2.5 py-1 sm:px-3 sm:py-1 rounded-md bg-[#090d11]/82 border border-[#f59e0b]/45 text-[11px] sm:text-xs font-mono font-bold tracking-wide text-[#fde68a] shadow-lg animate-race-fade-up text-center leading-tight max-w-full",
 						children: hud.banner
 					}),
 					hud.wrongWay && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "px-5 py-2 rounded-lg bg-[#450a0a]/92 border border-[#ef4444] font-display text-xl sm:text-2xl font-extrabold uppercase text-[#fca5a5] shadow-xl",
+						className: "px-3 py-1 rounded-md bg-[#450a0a]/90 border border-[#ef4444]/80 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-[#fecaca] shadow-lg text-center",
 						children: "¡Sentido Contrario!"
 					}),
 					hud.inPitZone && hud.pitProgress > 0 && hud.pitProgress < 1 && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "w-[min(86vw,340px)] px-4 py-2.5 rounded-xl bg-[#064e3b]/92 border border-[#22c55e] shadow-2xl",
+						className: "w-[min(76vw,215px)] px-2.5 py-1.5 rounded-lg bg-[#064e3b]/90 border border-[#22c55e]/80 shadow-lg",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center justify-between text-xs font-mono font-bold text-[#86efac]",
+							className: "flex items-center justify-between text-[10px] font-mono font-bold text-[#86efac] leading-none",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
-								className: "flex items-center gap-1.5",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Fuel, { className: "w-3.5 h-3.5" }), "GASOLINERA · SERVICIO PITS"]
+								className: "flex items-center gap-1",
+								children: [/* @__PURE__ */ import_jsx_runtime.jsx(Fuel, { className: "w-3 h-3" }), "PITS"]
 							}), /* @__PURE__ */ import_jsx_runtime.jsxs("span", { children: [Math.round(hud.pitProgress * 100), "%"] })]
 						}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "h-2 mt-1.5 rounded bg-[#090d11] overflow-hidden",
+							className: "h-1.5 mt-1 rounded bg-[#090d11] overflow-hidden",
 							children: /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 								className: "h-full bg-[#22c55e] transition-[width] duration-75",
 								style: { width: `${Math.round(hud.pitProgress * 100)}%` }
@@ -61097,11 +61100,11 @@ function RaceHud({ hud, maxGears, radioLabel, showTouchControls, steerMode, isFu
 					hud.needsPitAssist && /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 						type: "button",
 						...fastTapProps("hud-tow", onCallPitTow),
-						className: "pointer-events-auto flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#7f1d1d]/94 hover:bg-[#991b1b] border border-[#f87171] text-xs font-mono font-bold text-white shadow-xl cursor-pointer",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Truck, { className: "w-4 h-4 text-[#fbbf24]" }), /* @__PURE__ */ import_jsx_runtime.jsxs("span", { children: [
-							hud.totaled ? "AUTO DESTRUIDO" : hud.fuelPct <= 0 ? "SIN GASOLINA" : hud.bodyHealth < 25 ? "MOTOR DAÑADO" : "LLANTA PONCHADA",
+						className: "pointer-events-auto flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-[#7f1d1d]/92 hover:bg-[#991b1b] border border-[#f87171]/80 text-[10px] sm:text-[11px] font-mono font-bold text-white shadow-lg cursor-pointer leading-tight",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(Truck, { className: "w-3.5 h-3.5 text-[#fbbf24] shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsxs("span", { children: [
+							hud.totaled ? "DESTRUIDO" : hud.fuelPct <= 0 ? "SIN GAS" : hud.bodyHealth < 25 ? "DAÑADO" : "PONCHADA",
 							" ",
-							"· Grúa a Pits (+4s)"
+							"· Grúa (+4s)"
 						] })]
 					})
 				]
@@ -64272,24 +64275,24 @@ var RacingEngine3D = class {
 			r.aiNeedPit = true;
 			if (r.isPlayer) {
 				this.audio.playPuncture();
-				this.showBanner("Auto destruido · Llama Grúa a Pits", 2.4);
+				this.showBanner("Auto destruido · Grúa", 2);
 			}
 		}
 	}
-	triggerTirePuncture(r, wheelIdx, reason) {
+	triggerTirePuncture(r, wheelIdx, _reason) {
 		if (r.punctured[wheelIdx]) return;
 		r.punctured[wheelIdx] = true;
 		r.tires[wheelIdx] = 0;
 		r.speed *= .78;
 		if (r.isPlayer) {
 			const names = [
-				"Delantera Izq.",
-				"Delantera Der.",
-				"Trasera Izq.",
-				"Trasera Der."
+				"DI",
+				"DD",
+				"TI",
+				"TD"
 			];
 			this.audio.playPuncture();
-			this.showBanner(`¡LLANTA PONCHADA (${names[wheelIdx]})! ${reason}`, 2.4);
+			this.showBanner(`Llanta ${names[wheelIdx]} ponchada`, 2);
 		}
 	}
 	updateFuelAndTires(r, dt, throttle, isDrifting, steerInput) {
@@ -64305,7 +64308,7 @@ var RacingEngine3D = class {
 			if (r.fuelPct < 20 && !r.lowFuelAlerted) {
 				r.lowFuelAlerted = true;
 				this.audio.playLowFuelBeep();
-				this.showBanner("GASOLINA BAJA · Entra a la Gasolinera / Pits", 2.4);
+				this.showBanner("Gasolina baja · Pits", 2);
 			} else if (r.fuelPct >= 30) r.lowFuelAlerted = false;
 		}
 		if (absSpeed > 6) {
@@ -64345,11 +64348,11 @@ var RacingEngine3D = class {
 				this.paused = true;
 				this.audio.stopEngine();
 				this.emitHud();
-			} else if (r.pitProgress === 0) this.showBanner("Frena aquí para entrar al Taller de Pits", 1.2);
+			} else if (r.pitProgress === 0) this.showBanner("Frena para entrar a Pits", 1.1);
 			return;
 		}
 		if (Math.abs(r.speed) < 20) {
-			if (r.pitProgress === 0 && !this.banner) this.showBanner(`${r.name} entró a Pits`, 1.3);
+			if (r.pitProgress === 0 && !this.banner) this.showBanner(`${r.name} · Pits`, 1.2);
 			r.pitProgress = Math.min(1, r.pitProgress + dt / 1.9);
 			r.fuelPct = Math.min(100, r.fuelPct + 54 * dt);
 			r.bodyHealth = Math.min(100, r.bodyHealth + 54 * dt);

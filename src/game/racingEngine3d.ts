@@ -1193,20 +1193,20 @@ export class RacingEngine3D {
       r.aiNeedPit = true;
       if (r.isPlayer) {
         this.audio.playPuncture();
-        this.showBanner('Auto destruido · Llama Grúa a Pits', 2.4);
+        this.showBanner('Auto destruido · Grúa', 2.0);
       }
     }
   }
 
-  private triggerTirePuncture(r: RacerState, wheelIdx: number, reason: string) {
+  private triggerTirePuncture(r: RacerState, wheelIdx: number, _reason: string) {
     if (r.punctured[wheelIdx]) return;
     r.punctured[wheelIdx] = true;
     r.tires[wheelIdx] = 0;
     r.speed *= 0.78;
     if (r.isPlayer) {
-      const names = ['Delantera Izq.', 'Delantera Der.', 'Trasera Izq.', 'Trasera Der.'];
+      const names = ['DI', 'DD', 'TI', 'TD'];
       this.audio.playPuncture();
-      this.showBanner(`¡LLANTA PONCHADA (${names[wheelIdx]})! ${reason}`, 2.4);
+      this.showBanner(`Llanta ${names[wheelIdx]} ponchada`, 2.0);
     }
   }
 
@@ -1235,7 +1235,7 @@ export class RacingEngine3D {
       if (r.fuelPct < 20 && !r.lowFuelAlerted) {
         r.lowFuelAlerted = true;
         this.audio.playLowFuelBeep();
-        this.showBanner('GASOLINA BAJA · Entra a la Gasolinera / Pits', 2.4);
+        this.showBanner('Gasolina baja · Pits', 2.0);
       } else if (r.fuelPct >= 30) {
         r.lowFuelAlerted = false;
       }
@@ -1294,7 +1294,7 @@ export class RacingEngine3D {
         this.audio.stopEngine();
         this.emitHud();
       } else if (r.pitProgress === 0) {
-        this.showBanner('Frena aquí para entrar al Taller de Pits', 1.2);
+        this.showBanner('Frena para entrar a Pits', 1.1);
       }
       return;
     }
@@ -1302,7 +1302,7 @@ export class RacingEngine3D {
     // AI Pit Service (automated crew — works for all rivals!)
     if (Math.abs(r.speed) < 20) {
       if (r.pitProgress === 0 && !this.banner) {
-        this.showBanner(`${r.name} entró a Pits`, 1.3);
+        this.showBanner(`${r.name} · Pits`, 1.2);
       }
       r.pitProgress = Math.min(1, r.pitProgress + dt / 1.9);
       r.fuelPct = Math.min(100, r.fuelPct + 54 * dt);
